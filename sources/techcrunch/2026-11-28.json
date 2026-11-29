@@ -3,6 +3,50 @@
   "source": "techcrunch",
   "articles": [
     {
+      "id": "https://techcrunch.com/?p=3192861",
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "description": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "publishedAt": "2026-11-28T22:28:01.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Anthony Ha",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3192857",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "description": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "publishedAt": "2026-11-28T20:45:00.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Anthony Ha",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3192854",
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "description": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "publishedAt": "2026-11-28T17:46:47.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Anthony Ha",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3192465",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "description": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "publishedAt": "2026-11-28T16:43:39.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Lauren Forristal",
+      "tags": []
+    },
+    {
       "id": "https://techcrunch.com/?p=3192694",
       "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
       "description": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",

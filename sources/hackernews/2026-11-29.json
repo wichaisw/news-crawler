@@ -1,0 +1,237 @@
+{
+  "date": "2026-11-29",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "92yzm2",
+      "title": "Netflix viewers to pay BBC license fee even if they don't watch BBC",
+      "description": "Score: 15 | Comments: 26 | Posted by avancemos",
+      "url": "https://www.theguardian.com/politics/live/2026/nov/29/labour-bbc-iplayer-licence-fee-netflix-disney-amazon-prime-education-misinformation-curriculum-latest-news-updates",
+      "publishedAt": "2026-11-29T14:14:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "avancemos",
+      "tags": []
+    },
+    {
+      "id": "l8hmas",
+      "title": "Show HN: A free online PDF editor that runs in the browser",
+      "description": "Score: 8 | Comments: 1 | Posted by ulicaki8991",
+      "url": "https://pdfbop.com/",
+      "publishedAt": "2026-11-29T14:06:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ulicaki8991",
+      "tags": []
+    },
+    {
+      "id": "us5yn6",
+      "title": "Google account banned due to Gemini usage",
+      "description": "Score: 169 | Comments: 101 | Posted by tarr11",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "publishedAt": "2026-11-29T14:01:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tarr11",
+      "tags": []
+    },
+    {
+      "id": "lqltzf",
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "description": "Score: 57 | Comments: 45 | Posted by whatisthiseven",
+      "url": "https://pequalnp.com/pnp",
+      "publishedAt": "2026-11-29T13:43:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "whatisthiseven",
+      "tags": []
+    },
+    {
+      "id": "vxu4v",
+      "title": "Your family should have a shared two-factor authentication code",
+      "description": "Score: 19 | Comments: 6 | Posted by robin_reala",
+      "url": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/",
+      "publishedAt": "2026-11-29T13:02:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "robin_reala",
+      "tags": []
+    },
+    {
+      "id": "sro1x6",
+      "title": "Statement by the Cryptography Incident Review Group",
+      "description": "Score: 12 | Comments: 3 | Posted by jbegley",
+      "url": "https://cirg.org/statements/1/",
+      "publishedAt": "2026-11-29T12:58:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jbegley",
+      "tags": []
+    },
+    {
+      "id": "bttx0b",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "description": "Score: 58 | Comments: 13 | Posted by frostbyte7",
+      "url": "https://github.com/abedegno/borland-reborn",
+      "publishedAt": "2026-11-29T12:51:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "frostbyte7",
+      "tags": []
+    },
+    {
+      "id": "qxnc2h",
+      "title": "So You Want to Build a Mainstream Formally Verifiable Language",
+      "description": "Score: 30 | Comments: 9 | Posted by mpweiher",
+      "url": "https://danilafe.com/blog/verifiable_language/",
+      "publishedAt": "2026-11-29T11:37:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mpweiher",
+      "tags": []
+    },
+    {
+      "id": "tf3mk6",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "description": "Score: 301 | Comments: 136 | Posted by bloopernova",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "publishedAt": "2026-11-29T10:46:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bloopernova",
+      "tags": []
+    },
+    {
+      "id": "dfi0cu",
+      "title": "Domes",
+      "description": "Score: 25 | Comments: 8 | Posted by tosh",
+      "url": "https://www.shelterpub.com/domes",
+      "publishedAt": "2026-11-29T10:27:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "6kabbn",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "description": "Score: 333 | Comments: 267 | Posted by Alien1Being",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "publishedAt": "2026-11-29T08:41:43.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Alien1Being",
+      "tags": []
+    },
+    {
+      "id": "3wnap5",
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "description": "Score: 100 | Comments: 52 | Posted by romania1",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "publishedAt": "2026-11-29T08:37:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "romania1",
+      "tags": []
+    },
+    {
+      "id": "5t5ie1",
+      "title": "AI wiki clones are hurting your favourite wiki",
+      "description": "Score: 7 | Comments: 0 | Posted by enews01",
+      "url": "https://wiki.arenatech.dev/ai-wiki-clones/",
+      "publishedAt": "2026-11-29T08:25:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "enews01",
+      "tags": []
+    },
+    {
+      "id": "5b6ykc",
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "description": "Score: 158 | Comments: 47 | Posted by peter_d_sherman",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "publishedAt": "2026-11-29T06:58:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "peter_d_sherman",
+      "tags": []
+    },
+    {
+      "id": "js8coq",
+      "title": "Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]",
+      "description": "Score: 73 | Comments: 27 | Posted by xenophonf",
+      "url": "http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf",
+      "publishedAt": "2026-11-29T05:43:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xenophonf",
+      "tags": []
+    },
+    {
+      "id": "m1b7fm",
+      "title": "Show HN: RK3588 QEMU emulator running unmodified Armbian images",
+      "description": "Score: 48 | Comments: 18 | Posted by petabyt",
+      "url": "https://github.com/petabyt/clanker-rkqemu",
+      "publishedAt": "2026-11-29T04:52:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "petabyt",
+      "tags": []
+    },
+    {
+      "id": "qbnuj9",
+      "title": "Hacker Laws",
+      "description": "Score: 89 | Comments: 14 | Posted by Olshansky",
+      "url": "https://github.com/dwmkerr/hacker-laws",
+      "publishedAt": "2026-11-29T03:42:13.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Olshansky",
+      "tags": []
+    },
+    {
+      "id": "7m81jw",
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "description": "Score: 403 | Comments: 104 | Posted by ChrisArchitect",
+      "url": "https://www.attentionshoppers.net/",
+      "publishedAt": "2026-11-29T02:24:23.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ChrisArchitect",
+      "tags": []
+    },
+    {
+      "id": "twvk2a",
+      "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+      "description": "Score: 196 | Comments: 90 | Posted by xadz",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "publishedAt": "2026-11-29T01:14:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xadz",
+      "tags": []
+    },
+    {
+      "id": "f9k84x",
+      "title": "Cryptography Incident Review Group",
+      "description": "Score: 102 | Comments: 46 | Posted by heavensteeth",
+      "url": "https://cirg.org/",
+      "publishedAt": "2026-11-29T01:10:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "heavensteeth",
+      "tags": []
+    },
+    {
+      "id": "4ymkfc",
+      "title": "Lua as a Query Language",
+      "description": "Score: 96 | Comments: 19 | Posted by remywang",
+      "url": "https://remy.wang/blog/lua-ql.html",
+      "publishedAt": "2026-11-29T00:09:06.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "remywang",
+      "tags": []
+    }
+  ]
+}

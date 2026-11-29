@@ -3,6 +3,105 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "tlun6h",
+      "title": "PocketBase has moved off GitHub",
+      "description": "Score: 370 | Comments: 183 | Posted by p2detar",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "publishedAt": "2026-11-28T22:12:15.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "p2detar",
+      "tags": []
+    },
+    {
+      "id": "78kef6",
+      "title": "The importance of understanding what the fuck is going on",
+      "description": "Score: 493 | Comments: 359 | Posted by notfried",
+      "url": "https://blog.jsbarretto.com/post/understanding",
+      "publishedAt": "2026-11-28T21:41:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "notfried",
+      "tags": []
+    },
+    {
+      "id": "kxvhrj",
+      "title": "Show HN: Archive95, an independent archive of the early web",
+      "description": "Score: 131 | Comments: 17 | Posted by WumboSpasm",
+      "url": "https://archive95.net/",
+      "publishedAt": "2026-11-28T21:17:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "WumboSpasm",
+      "tags": []
+    },
+    {
+      "id": "1j7wt",
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "description": "Score: 94 | Comments: 33 | Posted by simonebrunozzi",
+      "url": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "publishedAt": "2026-11-28T20:47:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "simonebrunozzi",
+      "tags": []
+    },
+    {
+      "id": "lr586p",
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "description": "Score: 511 | Comments: 156 | Posted by eiiot",
+      "url": "https://tinysfo.com/",
+      "publishedAt": "2026-11-28T20:19:37.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "eiiot",
+      "tags": []
+    },
+    {
+      "id": "h7y5tp",
+      "title": "Gmail \"Send as\" ends January 2027",
+      "description": "Score: 513 | Comments: 276 | Posted by tombakerbuilds",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "publishedAt": "2026-11-28T20:07:37.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tombakerbuilds",
+      "tags": []
+    },
+    {
+      "id": "2zow2k",
+      "title": "M 5.0 earthquake - 5 km SW of Manhattan Beach, CA",
+      "description": "Score: 200 | Comments: 135 | Posted by dboreham",
+      "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41581136/executive",
+      "publishedAt": "2026-11-28T17:53:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dboreham",
+      "tags": []
+    },
+    {
+      "id": "bzgybn",
+      "title": "Computer Disease (2020)",
+      "description": "Score: 254 | Comments: 104 | Posted by jvanderbot",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "publishedAt": "2026-11-28T17:12:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jvanderbot",
+      "tags": []
+    },
+    {
+      "id": "ohv4b4",
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "description": "Score: 942 | Comments: 367 | Posted by tosh",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "publishedAt": "2026-11-28T15:55:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
       "id": "jyacoj",
       "title": "Physics Breakthrough Simulator",
       "description": "Score: 16 | Comments: 0 | Posted by machinerychorus",
@@ -14,6 +113,17 @@
       "tags": []
     },
     {
+      "id": "p9171u",
+      "title": "An exhaustive review of design tool hover areas",
+      "description": "Score: 33 | Comments: 4 | Posted by bpierre",
+      "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+      "publishedAt": "2026-11-28T14:49:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bpierre",
+      "tags": []
+    },
+    {
       "id": "mljpwr",
       "title": "AI Isn't That Dangerous",
       "description": "Score: 9 | Comments: 2 | Posted by pretext",
@@ -22,6 +132,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "pretext",
+      "tags": []
+    },
+    {
+      "id": "eghvyx",
+      "title": "Disk Utility needs loving care and attention",
+      "description": "Score: 65 | Comments: 20 | Posted by zdw",
+      "url": "https://eclecticlight.co/2026/11/28/disk-utility-needs-loving-care-and-attention/",
+      "publishedAt": "2026-11-28T14:37:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
       "tags": []
     },
     {

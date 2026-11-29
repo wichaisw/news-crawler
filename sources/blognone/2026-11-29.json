@@ -1,0 +1,50 @@
+{
+  "date": "2026-11-29",
+  "source": "blognone",
+  "articles": [
+    {
+      "id": "152274 at https://www.blognone.com",
+      "title": "เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green",
+      "description": "เปิดตัว Microsoft Perception แพลตฟอร์มความปลอดภัยยุค Agent แบ่ง 3 ทีม Red, Blue, Green Body ในงาน Microsoft Ignite 2026 ไมโครซอฟท์เปิดตัว Microsoft",
+      "url": "https://www.blognone.com/node/152274",
+      "publishedAt": "2026-11-29T12:55:09.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152272 at https://www.blognone.com",
+      "title": "Firefox 161: กำหนด shortcut คีย์บอร์ดได้, กำหนดเว็บที่เปิดด้วย VPN ทุกครั้งได้",
+      "description": "Firefox 161: กำหนด shortcut คีย์บอร์ดได้, กำหนดเว็บที่เปิดด้วย VPN ทุกครั้งได้ Body Firefox ออกอัปเดตเวอร์ชัน 161",
+      "url": "https://www.blognone.com/node/152272",
+      "publishedAt": "2026-11-29T04:35:00.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152271 at https://www.blognone.com",
+      "title": "Google Workspace ปิดไม่ให้ Agent เรียก REST API ให้ใช้ MCP หรือ CLI แทน",
+      "description": "Google Workspace ปิดไม่ให้ Agent เรียก REST API ให้ใช้ MCP หรือ CLI แทน Body Google Workspace ปรับนโยบายใหม่สำหรับการเรียกใช้งานผ่าน API โดย agent",
+      "url": "https://www.blognone.com/node/152271",
+      "publishedAt": "2026-11-29T01:51:16.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152270 at https://www.blognone.com",
+      "title": "Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM",
+      "description": "Instagram เพิ่ม Muse ให้เรียกใช้งานได้ผ่าน DM Body Instagram เพิ่มความสามารถเรียกใช้งาน Muse ที่เป็น AI Agent ได้ผ่าน DM เพื่อให้ช่วยทำงานต่าง ๆ",
+      "url": "https://www.blognone.com/node/152270",
+      "publishedAt": "2026-11-29T01:32:09.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    }
+  ]
+}

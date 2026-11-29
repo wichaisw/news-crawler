@@ -69,6 +69,17 @@
       "tags": []
     },
     {
+      "id": "2nmg2m",
+      "title": "Guitar Hero, but for Hand Bells",
+      "description": "Score: 66 | Comments: 13 | Posted by devbytes",
+      "url": "https://dingdonghero.com",
+      "publishedAt": "2026-11-25T20:05:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "devbytes",
+      "tags": []
+    },
+    {
       "id": "xkxuw6",
       "title": "Holy shit holy shit holy shit holy shit: The magnitude of what’s now happeningscottaaronson.blog",
       "description": "Score: 1820 | Comments: 1665 | Posted by",
@@ -91,6 +102,17 @@
       "tags": []
     },
     {
+      "id": "8cotp9",
+      "title": "Decoding the Sound of Golf Club Tags",
+      "description": "Score: 20 | Comments: 10 | Posted by hdz",
+      "url": "https://ossgolf.com/posts/osstaglab/",
+      "publishedAt": "2026-11-25T18:46:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hdz",
+      "tags": []
+    },
+    {
       "id": "qlnrcj",
       "title": "The polynomial Hirsch conjecture is false [pdf]",
       "description": "Score: 171 | Comments: 45 | Posted by acossta",
@@ -99,6 +121,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "dvo4oe",
+      "title": "The Engineering of Smartphone Cameras",
+      "description": "Score: 67 | Comments: 27 | Posted by nbernard",
+      "url": "https://www.pencilofrays.com/smartphone-lens/",
+      "publishedAt": "2026-11-25T17:20:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nbernard",
       "tags": []
     },
     {
@@ -256,6 +289,17 @@
       "tags": []
     },
     {
+      "id": "v476wp",
+      "title": "Tilapia are multi-jawed monsters",
+      "description": "Score: 103 | Comments: 36 | Posted by surprisetalk",
+      "url": "https://signoregalilei.com/2026/11/01/tilapia-are-multi-jawed-monsters/",
+      "publishedAt": "2026-11-25T14:20:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "surprisetalk",
+      "tags": []
+    },
+    {
       "id": "2e6o4g",
       "title": "U.S. jury convicts Huawei of fraud, Iran sanctions violations",
       "description": "Score: 131 | Comments: 122 | Posted by nephihaha",
@@ -275,6 +319,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "rgwohlbold",
+      "tags": []
+    },
+    {
+      "id": "r9uf7t",
+      "title": "Optimizing Rustc's next trait solver",
+      "description": "Score: 178 | Comments: 20 | Posted by g0xA52A2A",
+      "url": "https://donsz.nl/blog/optimizing-rustcs-next-trait-solver",
+      "publishedAt": "2026-11-25T13:23:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "g0xA52A2A",
       "tags": []
     },
     {
@@ -443,6 +498,17 @@
       "tags": []
     },
     {
+      "id": "i89600",
+      "title": "Rez Dreamcast, Its Prototypes: When Psychedelic Gaming Came to Consoles",
+      "description": "Score: 125 | Comments: 42 | Posted by zdw",
+      "url": "https://www.sega-dreamcast-info.com/en/rez-dreamcast-development-history-prototypes-minidv-archive",
+      "publishedAt": "2026-11-25T02:06:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
+      "tags": []
+    },
+    {
       "id": "jvwe0e",
       "title": "How did pinwheel calculators work?",
       "description": "Score: 86 | Comments: 10 | Posted by surprisetalk",
@@ -484,6 +550,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Petiver",
+      "tags": []
+    },
+    {
+      "id": "cb0pb9",
+      "title": "The Rise of Low Precision Floating Point",
+      "description": "Score: 62 | Comments: 18 | Posted by matt_d",
+      "url": "https://arxiv.org/abs/2611.00301",
+      "publishedAt": "2026-11-25T00:17:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
       "tags": []
     }
   ]
