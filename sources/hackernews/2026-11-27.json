@@ -47,6 +47,17 @@
       "tags": []
     },
     {
+      "id": "ze0me8",
+      "title": "So, I rewrote my game in C3",
+      "description": "Score: 147 | Comments: 43 | Posted by lerno",
+      "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+      "publishedAt": "2026-11-27T20:29:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lerno",
+      "tags": []
+    },
+    {
       "id": "9ubiay",
       "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
       "description": "Score: 84 | Comments: 36 | Posted by ingve",
@@ -88,6 +99,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "brandonb",
+      "tags": []
+    },
+    {
+      "id": "lm2fa",
+      "title": "Cloth Simulation with XBPD",
+      "description": "Score: 53 | Comments: 19 | Posted by ricardobeat",
+      "url": "https://ricar.do/2026/11/26/cloth-sim.html",
+      "publishedAt": "2026-11-27T19:21:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ricardobeat",
       "tags": []
     },
     {
@@ -286,6 +308,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "frutiger",
+      "tags": []
+    },
+    {
+      "id": "v955yz",
+      "title": "Marmot, an Alternative Go Compiler",
+      "description": "Score: 129 | Comments: 39 | Posted by andreynering",
+      "url": "https://marmot.gaurav.zip/",
+      "publishedAt": "2026-11-27T12:18:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "andreynering",
       "tags": []
     },
     {
