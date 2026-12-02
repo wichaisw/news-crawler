@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "wpljd3",
+      "title": "Iranian woman sentenced to death over social media post records final message [video]",
+      "description": "Score: 10 | Comments: 0 | Posted by Bender",
+      "url": "https://www.youtube.com/watch?v=YZGHp5j-UgY",
+      "publishedAt": "2026-12-02T00:50:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Bender",
+      "tags": []
+    },
+    {
+      "id": "3o14wv",
+      "title": "Finding your ISP router's credentials",
+      "description": "Score: 3 | Comments: 0 | Posted by 8organicbits",
+      "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "publishedAt": "2026-12-02T00:08:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "8organicbits",
+      "tags": []
+    }
+  ]
+}

@@ -190,6 +190,17 @@
       "tags": []
     },
     {
+      "id": "y2ca37",
+      "title": "How Neo4j built a graph database in 20 years and 10 weeks",
+      "description": "Score: 97 | Comments: 28 | Posted by cjlm",
+      "url": "https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/",
+      "publishedAt": "2026-11-23T13:51:37.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "cjlm",
+      "tags": []
+    },
+    {
       "id": "nhkym4",
       "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
       "description": "Score: 183 | Comments: 36 | Posted by toebee",

@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "92znpp",
+      "title": "Best Buy putting 4k UHD discs back on store shelves",
+      "description": "Score: 685 | Comments: 563 | Posted by kartik147",
+      "url": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "publishedAt": "2026-11-30T22:58:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kartik147",
+      "tags": []
+    },
+    {
       "id": "amvm36",
       "title": "Florida Doctor, Medical Employees Convicted of Falsifying Clinical Trial Data",
       "description": "Score: 3 | Comments: 1 | Posted by randycupertino",
@@ -212,6 +223,17 @@
       "tags": []
     },
     {
+      "id": "34h7jy",
+      "title": "Nuclear magnetic resonance on a single atom with a local probe",
+      "description": "Score: 99 | Comments: 11 | Posted by Cilan798",
+      "url": "https://www.nature.com/articles/s41467-026-78801-5",
+      "publishedAt": "2026-11-30T12:41:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Cilan798",
+      "tags": []
+    },
+    {
       "id": "8exf11",
       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
       "description": "Score: 529 | Comments: 294 | Posted by rreyes1979",
@@ -256,6 +278,39 @@
       "tags": []
     },
     {
+      "id": "ak2qy9",
+      "title": "Advent of Code 2026",
+      "description": "Score: 360 | Comments: 507 | Posted by saisundar",
+      "url": "https://adventofcode.com/",
+      "publishedAt": "2026-11-30T11:52:50.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "saisundar",
+      "tags": []
+    },
+    {
+      "id": "igurn9",
+      "title": "Return to Boston After 50+ Years: What can we learn from VLDB 1975? [pdf]",
+      "description": "Score: 25 | Comments: 6 | Posted by matt_d",
+      "url": "https://www.vldb.org/pvldb/vol19/p4983-srivastava.pdf",
+      "publishedAt": "2026-11-30T06:04:15.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "tags": []
+    },
+    {
+      "id": "48qtu0",
+      "title": "Amazon S3 now supports reading parts of multipart uploads in progress",
+      "description": "Score: 135 | Comments: 35 | Posted by dabinat",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/",
+      "publishedAt": "2026-11-30T04:25:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dabinat",
+      "tags": []
+    },
+    {
       "id": "8pgxqa",
       "title": "Emulator for Symbolics XL-1200 Lisp machine",
       "description": "Score: 98 | Comments: 15 | Posted by p_l",
@@ -278,6 +333,17 @@
       "tags": []
     },
     {
+      "id": "yzhz2m",
+      "title": "Lithography War: Never Interrupt the Enemy",
+      "description": "Score: 5 | Comments: 2 | Posted by walterbell",
+      "url": "https://lithowar.com/lithography-war/",
+      "publishedAt": "2026-11-30T02:26:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "walterbell",
+      "tags": []
+    },
+    {
       "id": "ht1f6p",
       "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
       "description": "Score: 114 | Comments: 48 | Posted by umerf",
@@ -286,6 +352,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "umerf",
+      "tags": []
+    },
+    {
+      "id": "pd1dxr",
+      "title": "So you just bought a $450M Leonardo da Vinci painting. Now what? (2017)",
+      "description": "Score: 38 | Comments: 13 | Posted by NaOH",
+      "url": "https://news.artnet.com/market/so-you-just-bought-a-450-million-da-vinci-now-what-1156268",
+      "publishedAt": "2026-11-30T00:21:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "NaOH",
       "tags": []
     }
   ]
