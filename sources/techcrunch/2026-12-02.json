@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-02",
+  "source": "techcrunch",
+  "articles": [
+    {
+      "id": "https://techcrunch.com/?p=3194564",
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "description": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup.",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "publishedAt": "2026-12-02T22:44:41.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Lucas Ropek",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194492",
+      "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+      "description": "The famed founder didn't divulge details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from",
+      "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+      "publishedAt": "2026-12-02T21:42:03.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Julie Bort",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194537",
+      "title": "Waymo is opening its robotaxi services to teens in 6 more cities",
+      "description": "Teens can now hail Waymo robotaxis in eight cities total.",
+      "url": "https://techcrunch.com/2026/12/02/waymo-is-opening-its-robotaxi-services-to-teens-in-six-more-cities/",
+      "publishedAt": "2026-12-02T21:41:32.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Kirsten Korosec",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194490",
+      "title": "Someone made a website to help you find your Spotify Wrapped Audio Twin",
+      "description": "Thousands of Spotify listeners are already using an unofficial matchmaking tool to track down their musical soulmates.",
+      "url": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+      "publishedAt": "2026-12-02T20:53:33.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Sarah Perez",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194381",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "description": "The senator's warning comes at a time when AI is front of mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "publishedAt": "2026-12-02T20:46:53.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Amanda Silberling",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194440",
+      "title": "Flock to lay off 28% of its staff",
+      "description": "The public safety company, which already underwent a staff reduction in October, is cutting another large portion of its workforce.",
+      "url": "https://techcrunch.com/2026/12/02/flock-to-lay-off-28-percent-of-its-staff/",
+      "publishedAt": "2026-12-02T19:39:10.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Lucas Ropek",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194462",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "description": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "publishedAt": "2026-12-02T19:29:16.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Russell Brandom",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194421",
+      "title": "Mastodon redesigns its app, putting custom feeds in the spotlight",
+      "description": "With its latest update and redesign, the decentralized social network is making it easier for users to curate what they see and take control of their",
+      "url": "https://techcrunch.com/2026/12/02/mastodon-redesigns-its-app-putting-custom-feeds-in-the-spotlight/",
+      "publishedAt": "2026-12-02T19:10:51.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Sarah Perez",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194437",
+      "title": "Hacking group claims data breach at therapy platform LifeStance by mass-emailing patients",
+      "description": "An extortion gang claimed to have over 2 million patient records relating to patients who rely on the provider's platform.",
+      "url": "https://techcrunch.com/2026/12/02/hacking-group-claims-data-breach-at-therapy-platform-lifestance-by-mass-emailing-patients/",
+      "publishedAt": "2026-12-02T19:08:06.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Zack Whittaker",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194420",
+      "title": "Twitch CEO Dan Clancy is stepping down after nearly 4 years at the helm",
+      "description": "Clancy joined the platform in 2019 and became CEO in 2023, succeeding Twitch co-founder Emmett Shear.",
+      "url": "https://techcrunch.com/2026/12/02/twitch-ceo-dan-clancy-is-stepping-down-after-nearly-four-years-at-the-helm/",
+      "publishedAt": "2026-12-02T18:35:45.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Aisha Malik",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194377",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "description": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right",
+      "url": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "publishedAt": "2026-12-02T17:02:00.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Russell Brandom",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194380",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "description": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "publishedAt": "2026-12-02T17:00:02.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Sarah Perez",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194388",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "description": "In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to",
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "publishedAt": "2026-12-02T16:55:23.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Rebecca Bellan",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3193981",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "description": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "publishedAt": "2026-12-02T16:00:00.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Aisha Malik",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194103",
+      "title": "Uber rival Bolt to acquire Bird and Spin assets in North American expansion",
+      "description": "Bolt, the Estonian transportation company, is taking over some of Bird's permits in several U.S. cities, while numerous others are shutting down.",
+      "url": "https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/",
+      "publishedAt": "2026-12-02T14:50:26.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Kirsten Korosec",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3194280",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "description": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "publishedAt": "2026-12-02T14:35:00.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Ivan Mehta",
+      "tags": []
+    },
+    {
+      "id": "https://techcrunch.com/?p=3193596",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "description": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first",
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "publishedAt": "2026-12-02T14:00:00.000Z",
+      "source": "techcrunch",
+      "sourceName": "TechCrunch",
+      "author": "Julie Bort",
+      "tags": []
+    }
+  ]
+}

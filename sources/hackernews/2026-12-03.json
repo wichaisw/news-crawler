@@ -1,0 +1,94 @@
+{
+  "date": "2026-12-03",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "so55tu",
+      "title": "Musk is running from what he did to the world's poorest kids",
+      "description": "Score: 10 | Comments: 1 | Posted by archagon",
+      "url": "https://www.editorialboard.com/musk-is-running-from-what-he-did-to-the-worlds-poorest-kids/",
+      "publishedAt": "2026-12-03T06:03:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "archagon",
+      "tags": []
+    },
+    {
+      "id": "bpwovm",
+      "title": "\"Do not ignore this. Do not underestimate it.\" – Matthew Prince",
+      "description": "Score: 19 | Comments: 9 | Posted by psychanarch",
+      "url": "https://twitter.com/eastdakota/status/2128329678633287903",
+      "publishedAt": "2026-12-03T05:04:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "psychanarch",
+      "tags": []
+    },
+    {
+      "id": "8p172t",
+      "title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts",
+      "description": "Score: 8 | Comments: 2 | Posted by dellarb",
+      "url": "https://github.com/dellarb/registreasy",
+      "publishedAt": "2026-12-03T04:53:34.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dellarb",
+      "tags": []
+    },
+    {
+      "id": "wfal5v",
+      "title": "Agent harnesses need their eBPFut-infraai.github.io",
+      "description": "Score: 68 | Comments: 14 | Posted by",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "publishedAt": "2026-12-03T04:30:49.041Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "mst4xp",
+      "title": "Jeff Dean's startup raises $1.2B",
+      "description": "Score: 37 | Comments: 20 | Posted by chrisgd",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "publishedAt": "2026-12-03T04:29:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "chrisgd",
+      "tags": []
+    },
+    {
+      "id": "578t7n",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "description": "Score: 201 | Comments: 115 | Posted by thomasm6m6",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "publishedAt": "2026-12-03T03:58:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thomasm6m6",
+      "tags": []
+    },
+    {
+      "id": "wfal5v",
+      "title": "Agent harnesses need their eBPF",
+      "description": "Score: 68 | Comments: 14 | Posted by ronyw7",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "publishedAt": "2026-12-03T03:55:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ronyw7",
+      "tags": []
+    },
+    {
+      "id": "9tqntp",
+      "title": "Why the NSA Wants You to Hurry",
+      "description": "Score: 13 | Comments: 1 | Posted by hasheddan",
+      "url": "https://unmitigatedrisk.com/2026/12/why-the-nsa-wants-you-to-hurry/",
+      "publishedAt": "2026-12-03T01:07:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hasheddan",
+      "tags": []
+    }
+  ]
+}

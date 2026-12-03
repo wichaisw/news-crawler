@@ -124,6 +124,17 @@
       "tags": []
     },
     {
+      "id": "ux9tq0",
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "description": "Score: 202 | Comments: 241 | Posted by NaOH",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "publishedAt": "2026-12-01T18:52:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "NaOH",
+      "tags": []
+    },
+    {
       "id": "en9zrc",
       "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
       "description": "Score: 72 | Comments: 30 | Posted by ivell",
@@ -223,6 +234,17 @@
       "tags": []
     },
     {
+      "id": "eare2m",
+      "title": "Dfdu: Fast disk usage browser for the terminal and desktop",
+      "description": "Score: 28 | Comments: 5 | Posted by b--l",
+      "url": "https://github.com/jordond/dfdu",
+      "publishedAt": "2026-12-01T15:08:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "b--l",
+      "tags": []
+    },
+    {
       "id": "na753r",
       "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
       "description": "Score: 57 | Comments: 32 | Posted by santiago-pl",
@@ -308,6 +330,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "simonask",
+      "tags": []
+    },
+    {
+      "id": "t451ou",
+      "title": "Open Source Theater: How to Fake a Multinational on a Hobby Budget",
+      "description": "Score: 22 | Comments: 5 | Posted by wolfi1",
+      "url": "https://jcoffey.dev/articles/open-source-theater/",
+      "publishedAt": "2026-12-01T08:09:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wolfi1",
+      "tags": []
+    },
+    {
+      "id": "9xlefy",
+      "title": "HTML esoterica – en-GB vs. en_GB",
+      "description": "Score: 8 | Comments: 0 | Posted by edent",
+      "url": "https://www.htmhell.dev/adventcalendar/2026/1/",
+      "publishedAt": "2026-12-01T07:17:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "edent",
       "tags": []
     },
     {
