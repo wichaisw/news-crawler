@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-04",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "rokr3z",
+      "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+      "description": "Score: 4 | Comments: 0 | Posted by jcolot",
+      "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+      "publishedAt": "2026-12-04T13:52:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jcolot",
+      "tags": []
+    },
+    {
+      "id": "4aem6w",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "description": "Score: 80 | Comments: 25 | Posted by sheep1165",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "publishedAt": "2026-12-04T13:35:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sheep1165",
+      "tags": []
+    },
+    {
+      "id": "w3lwo3",
+      "title": "Why Aren't We Working Less?",
+      "description": "Score: 123 | Comments: 157 | Posted by tdermendjiev",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "publishedAt": "2026-12-04T13:21:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tdermendjiev",
+      "tags": []
+    },
+    {
+      "id": "t03kd1",
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "description": "Score: 30 | Comments: 9 | Posted by DeepLogin",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "publishedAt": "2026-12-04T12:37:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "DeepLogin",
+      "tags": []
+    },
+    {
+      "id": "wkjs1d",
+      "title": "Got PQC?",
+      "description": "Score: 46 | Comments: 23 | Posted by owenthejumper",
+      "url": "https://www.gotpqc.com",
+      "publishedAt": "2026-12-04T11:50:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "owenthejumper",
+      "tags": []
+    },
+    {
+      "id": "sgpv7j",
+      "title": "An OS with no threads: The Actor Model",
+      "description": "Score: 151 | Comments: 64 | Posted by ingve",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "publishedAt": "2026-12-04T09:34:13.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ingve",
+      "tags": []
+    },
+    {
+      "id": "5romel",
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "description": "Score: 219 | Comments: 40 | Posted by hannob",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "publishedAt": "2026-12-04T09:15:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hannob",
+      "tags": []
+    },
+    {
+      "id": "iyndjn",
+      "title": "Avoiding embarrassment is getting expensive",
+      "description": "Score: 229 | Comments: 148 | Posted by tornikeo",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "publishedAt": "2026-12-04T07:29:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tornikeo",
+      "tags": []
+    },
+    {
+      "id": "5k9y8r",
+      "title": "Intellectual Debt After Generative AI",
+      "description": "Score: 269 | Comments: 227 | Posted by theanonymousone",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "publishedAt": "2026-12-04T07:24:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "theanonymousone",
+      "tags": []
+    },
+    {
+      "id": "exwon8",
+      "title": "Future of Software Is Open Source",
+      "description": "Score: 163 | Comments: 125 | Posted by bexxmodd",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "publishedAt": "2026-12-04T06:34:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bexxmodd",
+      "tags": []
+    },
+    {
+      "id": "b6mhd9",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "description": "Score: 373 | Comments: 196 | Posted by arwt",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "publishedAt": "2026-12-04T05:16:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "arwt",
+      "tags": []
+    },
+    {
+      "id": "17ddzv",
+      "title": "The Profound Benefits of Disrupting Your Circadian Rhythm",
+      "description": "Score: 32 | Comments: 21 | Posted by ohohoho",
+      "url": "https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting",
+      "publishedAt": "2026-12-04T05:15:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ohohoho",
+      "tags": []
+    },
+    {
+      "id": "a7r81o",
+      "title": "Plain Text Accounting",
+      "description": "Score: 80 | Comments: 20 | Posted by saikatsg",
+      "url": "https://plaintextaccounting.org/",
+      "publishedAt": "2026-12-04T04:29:23.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "saikatsg",
+      "tags": []
+    },
+    {
+      "id": "e3giak",
+      "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
+      "description": "Score: 123 | Comments: 5 | Posted by FiderHi",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "publishedAt": "2026-12-04T04:17:06.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "FiderHi",
+      "tags": []
+    },
+    {
+      "id": "9ytnkv",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "description": "Score: 308 | Comments: 271 | Posted by ryan_j_naughton",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "publishedAt": "2026-12-04T04:14:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ryan_j_naughton",
+      "tags": []
+    },
+    {
+      "id": "om9l9p",
+      "title": "Qwen4-35B-A3B",
+      "description": "Score: 823 | Comments: 197 | Posted by Philpax",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publishedAt": "2026-12-04T02:12:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Philpax",
+      "tags": []
+    },
+    {
+      "id": "7hit0o",
+      "title": "Am I a developer or just a good Googler? (2013)",
+      "description": "Score: 126 | Comments: 58 | Posted by bariumbitmap",
+      "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
+      "publishedAt": "2026-12-04T01:49:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bariumbitmap",
+      "tags": []
+    },
+    {
+      "id": "ll80gj",
+      "title": "I quit big tech to build with AI",
+      "description": "Score: 707 | Comments: 356 | Posted by James_Stryker_D",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "publishedAt": "2026-12-04T00:55:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "James_Stryker_D",
+      "tags": []
+    },
+    {
+      "id": "pgqsh3",
+      "title": "The post-quantum right answers for December 2026",
+      "description": "Score: 44 | Comments: 15 | Posted by DASD",
+      "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+      "publishedAt": "2026-12-04T00:33:40.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "DASD",
+      "tags": []
+    },
+    {
+      "id": "g3v4cw",
+      "title": "Personal Finance in Claude",
+      "description": "Score: 190 | Comments: 188 | Posted by alwillis",
+      "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+      "publishedAt": "2026-12-04T00:23:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "alwillis",
+      "tags": []
+    }
+  ]
+}
