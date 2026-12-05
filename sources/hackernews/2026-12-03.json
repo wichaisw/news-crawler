@@ -223,6 +223,17 @@
       "tags": []
     },
     {
+      "id": "488qbs",
+      "title": "Running 1k Standalone SQLite Databases Inside SQL Server",
+      "description": "Score: 11 | Comments: 0 | Posted by sqlartist",
+      "url": "https://sqlartist.github.io/posts/running-1000-standalone-sqlite-databases-inside-sql-server/",
+      "publishedAt": "2026-12-03T11:49:09.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sqlartist",
+      "tags": []
+    },
+    {
       "id": "ibo2a",
       "title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios",
       "description": "Score: 275 | Comments: 90 | Posted by nonadhocproblem",

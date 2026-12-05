@@ -234,6 +234,17 @@
       "tags": []
     },
     {
+      "id": "5ksiyl",
+      "title": "Counting large numbers of events in small floating point registers",
+      "description": "Score: 13 | Comments: 0 | Posted by todsacerdoti",
+      "url": "https://dotat.at/@/2026-12-02-approx-count.html",
+      "publishedAt": "2026-12-02T17:24:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
       "id": "pjd82h",
       "title": "Apple honors Warren Buffett on their homepage",
       "description": "Score: 314 | Comments: 126 | Posted by joshfraser",
@@ -333,6 +344,17 @@
       "tags": []
     },
     {
+      "id": "yqdipm",
+      "title": "Building Z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+      "description": "Score: 64 | Comments: 3 | Posted by wicket",
+      "url": "https://nand2mario.github.io/posts/2026/z86/",
+      "publishedAt": "2026-12-02T15:01:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wicket",
+      "tags": []
+    },
+    {
       "id": "qbbcvy",
       "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
       "description": "Score: 222 | Comments: 232 | Posted by ivorius",
@@ -385,6 +407,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Bender",
+      "tags": []
+    },
+    {
+      "id": "3xsyw9",
+      "title": "Making cement in seconds just needs a big microwave",
+      "description": "Score: 69 | Comments: 35 | Posted by amooe",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "publishedAt": "2026-12-02T00:13:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "amooe",
       "tags": []
     },
     {
