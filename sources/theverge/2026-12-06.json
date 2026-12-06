@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-06",
+  "source": "theverge",
+  "articles": [
+    {
+      "id": "94emtj",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "description": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time hard-selling you on Microsoft services, [&#8230;]",
+      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-06T14:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Antonio G. Di Benedetto",
+      "tags": []
+    },
+    {
+      "id": "b78jnh",
+      "title": "There are too many yearly app recaps",
+      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Although many people associate year-end app recaps with Spotify, the trend didn't [&#8230;]",
+      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-06T13:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Emma Roth",
+      "tags": []
+    }
+  ]
+}

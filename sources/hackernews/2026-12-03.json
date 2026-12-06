@@ -223,6 +223,17 @@
       "tags": []
     },
     {
+      "id": "1dr1q",
+      "title": "Does a worm have thoughts? A conversation with biologist Michael Levin",
+      "description": "Score: 51 | Comments: 8 | Posted by goatley",
+      "url": "https://new.life.com/stories-details/michael-levin-consciousness",
+      "publishedAt": "2026-12-03T12:02:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "goatley",
+      "tags": []
+    },
+    {
       "id": "488qbs",
       "title": "Running 1k Standalone SQLite Databases Inside SQL Server",
       "description": "Score: 11 | Comments: 0 | Posted by sqlartist",
@@ -231,6 +242,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "sqlartist",
+      "tags": []
+    },
+    {
+      "id": "69l3m1",
+      "title": "Handling dates and times in SQL queries with PostgreSQL",
+      "description": "Score: 25 | Comments: 13 | Posted by metfan",
+      "url": "https://www.mon-code.net/post/186/handling-dates-and-times-in-sql-queries-with-postgresql",
+      "publishedAt": "2026-12-03T10:59:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "metfan",
       "tags": []
     },
     {

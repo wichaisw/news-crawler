@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "6uc4mt",
+      "title": "Celestial Navigation",
+      "description": "Score: 106 | Comments: 14 | Posted by oliverkwebb",
+      "url": "https://calebkruse.com/10-projects/sextant/",
+      "publishedAt": "2026-12-01T23:39:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "oliverkwebb",
+      "tags": []
+    },
+    {
       "id": "2j9hic",
       "title": "Warren Buffett has died",
       "description": "Score: 957 | Comments: 374 | Posted by United857",
@@ -11,6 +22,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "United857",
+      "tags": []
+    },
+    {
+      "id": "8m5081",
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "description": "Score: 282 | Comments: 54 | Posted by ColinWright",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "publishedAt": "2026-12-01T22:32:34.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ColinWright",
       "tags": []
     },
     {
@@ -113,6 +135,17 @@
       "tags": []
     },
     {
+      "id": "n5tc79",
+      "title": "Dexterity assessment of hospital workers: prospective comparative study",
+      "description": "Score: 10 | Comments: 2 | Posted by ot",
+      "url": "https://www.bmj.com/content/387/bmj-2024-081814",
+      "publishedAt": "2026-12-01T19:14:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ot",
+      "tags": []
+    },
+    {
       "id": "ecqge8",
       "title": "ATProto's private data protocol is now in beta",
       "description": "Score: 225 | Comments: 97 | Posted by pfraze",
@@ -212,6 +245,17 @@
       "tags": []
     },
     {
+      "id": "oz9nat",
+      "title": "Unlimited SVG Works: Projection of Visual Worlds into SVG-Anything",
+      "description": "Score: 112 | Comments: 11 | Posted by tingletech",
+      "url": "https://github.com/baidu/Unlimited-SVG/",
+      "publishedAt": "2026-12-01T16:59:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tingletech",
+      "tags": []
+    },
+    {
       "id": "nbv77m",
       "title": "Ty 1.0: Fast Python type checker and language server",
       "description": "Score: 431 | Comments: 108 | Posted by burntsushi",
@@ -231,6 +275,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "danvdb",
+      "tags": []
+    },
+    {
+      "id": "1ibrx1",
+      "title": "How Hot Are Mitochondria?",
+      "description": "Score: 120 | Comments: 25 | Posted by mleighton",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "publishedAt": "2026-12-01T15:58:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mleighton",
       "tags": []
     },
     {

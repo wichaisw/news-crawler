@@ -3,6 +3,127 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "qh779w",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "description": "Score: 270 | Comments: 103 | Posted by oleksg",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "publishedAt": "2026-12-05T23:13:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "oleksg",
+      "tags": []
+    },
+    {
+      "id": "p7qssj",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "description": "Score: 80 | Comments: 6 | Posted by gnabgib",
+      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "publishedAt": "2026-12-05T21:37:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gnabgib",
+      "tags": []
+    },
+    {
+      "id": "3b2si2",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "description": "Score: 390 | Comments: 93 | Posted by starkparker",
+      "url": "https://www.openbridge.no",
+      "publishedAt": "2026-12-05T21:31:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "starkparker",
+      "tags": []
+    },
+    {
+      "id": "da1n3k",
+      "title": "I'm archiving the GTK bindings",
+      "description": "Score: 88 | Comments: 85 | Posted by ht_th",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "publishedAt": "2026-12-05T21:14:57.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ht_th",
+      "tags": []
+    },
+    {
+      "id": "x4vgsk",
+      "title": "Science fiction for people who hate science fiction",
+      "description": "Score: 134 | Comments: 222 | Posted by rdmuser",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "publishedAt": "2026-12-05T21:10:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rdmuser",
+      "tags": []
+    },
+    {
+      "id": "vt0s2j",
+      "title": "Cryptography rumors are getting more specific",
+      "description": "Score: 237 | Comments: 150 | Posted by christophetd",
+      "url": "https://www.johndcook.com/blog/2026/12/05/dlp-attack/",
+      "publishedAt": "2026-12-05T20:59:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "christophetd",
+      "tags": []
+    },
+    {
+      "id": "u3pt8c",
+      "title": "The need for at least a third mobile OS option",
+      "description": "Score: 358 | Comments: 297 | Posted by brazukadev",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "publishedAt": "2026-12-05T19:30:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "brazukadev",
+      "tags": []
+    },
+    {
+      "id": "ctqfyb",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "description": "Score: 227 | Comments: 37 | Posted by robinpie",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "publishedAt": "2026-12-05T19:12:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "robinpie",
+      "tags": []
+    },
+    {
+      "id": "97h7p5",
+      "title": "Yes, P-256 is probably cooked",
+      "description": "Score: 372 | Comments: 203 | Posted by int08h",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "publishedAt": "2026-12-05T17:37:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "int08h",
+      "tags": []
+    },
+    {
+      "id": "ai8ms3",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "description": "Score: 1177 | Comments: 782 | Posted by aghuang",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "publishedAt": "2026-12-05T17:22:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aghuang",
+      "tags": []
+    },
+    {
+      "id": "h4womw",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "description": "Score: 454 | Comments: 153 | Posted by doener",
+      "url": "https://mistral.ai/products/vibe/",
+      "publishedAt": "2026-12-05T15:38:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "doener",
+      "tags": []
+    },
+    {
       "id": "uqa7qu",
       "title": "Brilliant Pebbles: Shooting a Ballistic Missile with a Hypervelocity Bullet [video]",
       "description": "Score: 5 | Comments: 0 | Posted by sklargh",
@@ -11,6 +132,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "sklargh",
+      "tags": []
+    },
+    {
+      "id": "jemaz5",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "description": "Score: 147 | Comments: 52 | Posted by rbanffy",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "publishedAt": "2026-12-05T14:23:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rbanffy",
       "tags": []
     },
     {

@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-06",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "4m48wx",
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "description": "Score: 7 | Comments: 2 | Posted by Noaidi",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "publishedAt": "2026-12-06T14:46:23.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Noaidi",
+      "tags": []
+    },
+    {
+      "id": "6ewpxi",
+      "title": "Editors Should Reject Bad AI-Written Academic Articles Because They're Bad",
+      "description": "Score: 7 | Comments: 0 | Posted by km_im6y9ykc",
+      "url": "https://kevinmunger.substack.com/p/editors-should-reject-bad-ai-written",
+      "publishedAt": "2026-12-06T14:30:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "km_im6y9ykc",
+      "tags": []
+    },
+    {
+      "id": "ckqcjn",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "description": "Score: 122 | Comments: 68 | Posted by supermatt",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "publishedAt": "2026-12-06T13:36:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "supermatt",
+      "tags": []
+    },
+    {
+      "id": "ptetnk",
+      "title": "TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "description": "Score: 13 | Comments: 4 | Posted by PaulHoule",
+      "url": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+      "publishedAt": "2026-12-06T13:12:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "PaulHoule",
+      "tags": []
+    },
+    {
+      "id": "lvl1px",
+      "title": "An Antikythera Field Trip",
+      "description": "Score: 17 | Comments: 2 | Posted by jkly",
+      "url": "https://analogue.press/p/an-antikythera-field-trip",
+      "publishedAt": "2026-12-06T12:57:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jkly",
+      "tags": []
+    },
+    {
+      "id": "e3dgtq",
+      "title": "Local models are good enough now",
+      "description": "Score: 138 | Comments: 65 | Posted by potluri",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "publishedAt": "2026-12-06T12:32:50.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "potluri",
+      "tags": []
+    },
+    {
+      "id": "elrahl",
+      "title": "P-256 and the Cost of Compatibility",
+      "description": "Score: 5 | Comments: 0 | Posted by dottedmag",
+      "url": "https://dottedmag.net/blog/p256-system-level-conflict/",
+      "publishedAt": "2026-12-06T11:40:55.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dottedmag",
+      "tags": []
+    },
+    {
+      "id": "yxlr8u",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "description": "Score: 201 | Comments: 102 | Posted by lucamark",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "publishedAt": "2026-12-06T07:53:47.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lucamark",
+      "tags": []
+    },
+    {
+      "id": "40fi6q",
+      "title": "Minisign 2 Is Here",
+      "description": "Score: 141 | Comments: 16 | Posted by chmaynard",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "publishedAt": "2026-12-06T06:49:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "chmaynard",
+      "tags": []
+    },
+    {
+      "id": "s1cetr",
+      "title": "WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected",
+      "description": "Score: 43 | Comments: 26 | Posted by sucuri2",
+      "url": "https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812",
+      "publishedAt": "2026-12-06T06:12:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sucuri2",
+      "tags": []
+    },
+    {
+      "id": "vmh0d9",
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "description": "Score: 301 | Comments: 82 | Posted by weeha",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "publishedAt": "2026-12-06T05:37:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "weeha",
+      "tags": []
+    },
+    {
+      "id": "hnlflb",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "description": "Score: 319 | Comments: 103 | Posted by gmays",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "publishedAt": "2026-12-06T04:03:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gmays",
+      "tags": []
+    },
+    {
+      "id": "lmyxo2",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "description": "Score: 94 | Comments: 31 | Posted by tomrod",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "publishedAt": "2026-12-06T02:30:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tomrod",
+      "tags": []
+    },
+    {
+      "id": "5u5x96",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "description": "Score: 258 | Comments: 97 | Posted by rexbee",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "publishedAt": "2026-12-06T02:14:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rexbee",
+      "tags": []
+    },
+    {
+      "id": "l6o77d",
+      "title": "Open Music Theory",
+      "description": "Score: 212 | Comments: 67 | Posted by gregsadetsky",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "publishedAt": "2026-12-06T02:03:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gregsadetsky",
+      "tags": []
+    },
+    {
+      "id": "ruvgvm",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "description": "Score: 172 | Comments: 45 | Posted by hochmartinez",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "publishedAt": "2026-12-06T00:37:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hochmartinez",
+      "tags": []
+    },
+    {
+      "id": "e7l0fy",
+      "title": "The bitter lesson for agent memory",
+      "description": "Score: 426 | Comments: 139 | Posted by tosh",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "publishedAt": "2026-12-06T00:06:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "9t09n7",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "description": "Score: 110 | Comments: 72 | Posted by flawn",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "publishedAt": "2026-12-06T00:06:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "flawn",
+      "tags": []
+    }
+  ]
+}
