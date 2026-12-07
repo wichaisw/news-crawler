@@ -36,6 +36,17 @@
       "tags": []
     },
     {
+      "id": "hk1kg",
+      "title": "Sift: The Lisp formatter I kept trying to write (+lint and LSP)",
+      "description": "Score: 50 | Comments: 37 | Posted by jjba23",
+      "url": "https://jointhefreeworld.org/blog/articles/lisps/sift-the-lisp-formatter-i-kept-trying-to-write/",
+      "publishedAt": "2026-12-02T21:22:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jjba23",
+      "tags": []
+    },
+    {
       "id": "kwcoh2",
       "title": "Launching S3 Wormhole",
       "description": "Score: 226 | Comments: 61 | Posted by lewww",
@@ -432,6 +443,17 @@
       "tags": []
     },
     {
+      "id": "z38nbd",
+      "title": "When your kids cut snowflakes this December, teach them prime factorization",
+      "description": "Score: 141 | Comments: 66 | Posted by moultano",
+      "url": "https://moultano.wordpress.com/2026/05/01/cutting-snowflakes-and-prime-factorization/",
+      "publishedAt": "2026-12-02T02:10:43.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "moultano",
+      "tags": []
+    },
+    {
       "id": "wpljd3",
       "title": "Iranian woman sentenced to death over social media post records final message [video]",
       "description": "Score: 10 | Comments: 0 | Posted by Bender",
@@ -440,6 +462,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Bender",
+      "tags": []
+    },
+    {
+      "id": "jt4j38",
+      "title": "Z86_PC – Full PC Platform and FPGA SoC for Z86",
+      "description": "Score: 52 | Comments: 5 | Posted by bananaboy",
+      "url": "https://github.com/nand2mario/z86_pc",
+      "publishedAt": "2026-12-02T00:41:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bananaboy",
       "tags": []
     },
     {

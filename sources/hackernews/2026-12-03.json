@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "dewj7o",
+      "title": "Electronic hardware design rules",
+      "description": "Score: 508 | Comments: 148 | Posted by teleforce",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "publishedAt": "2026-12-03T23:23:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "teleforce",
+      "tags": []
+    },
+    {
       "id": "dekhzr",
       "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
       "description": "Score: 274 | Comments: 793 | Posted by JumpCrisscross",
@@ -88,6 +99,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "tatersolid",
+      "tags": []
+    },
+    {
+      "id": "crd9n5",
+      "title": "The software industry was built on a capability gap that no longer exists",
+      "description": "Score: 127 | Comments: 151 | Posted by conrs",
+      "url": "https://blog.con.rs/2026/12/02/capability-gap.html",
+      "publishedAt": "2026-12-03T18:14:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "conrs",
       "tags": []
     },
     {
@@ -179,6 +201,17 @@
       "tags": []
     },
     {
+      "id": "6g5dua",
+      "title": "Good Product Development Teams Have Messy Boundaries",
+      "description": "Score: 14 | Comments: 0 | Posted by surprisetalk",
+      "url": "https://robotgirlgang.com/2026/11/11/good-product-development-teams-have-messy-boundaries/",
+      "publishedAt": "2026-12-03T14:00:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "surprisetalk",
+      "tags": []
+    },
+    {
       "id": "dlgv4o",
       "title": "What Could Object Pascal Look Like in 2030?",
       "description": "Score: 88 | Comments: 53 | Posted by carteragecat",
@@ -242,6 +275,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "sqlartist",
+      "tags": []
+    },
+    {
+      "id": "sssrrs",
+      "title": "Chess Openings",
+      "description": "Score: 165 | Comments: 98 | Posted by jonbaer",
+      "url": "https://chess-visualization.joshuadam.com/",
+      "publishedAt": "2026-12-03T11:34:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jonbaer",
       "tags": []
     },
     {

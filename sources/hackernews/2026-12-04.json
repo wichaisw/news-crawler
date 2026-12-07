@@ -36,6 +36,17 @@
       "tags": []
     },
     {
+      "id": "fgf8ld",
+      "title": "Optimizing beyond the compiler with kernel‑checked equivalence proofs",
+      "description": "Score: 55 | Comments: 8 | Posted by nathan-barry",
+      "url": "https://tacitresearch.com/blog/proved-faster-machine-code/",
+      "publishedAt": "2026-12-04T20:13:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nathan-barry",
+      "tags": []
+    },
+    {
       "id": "vzo7x9",
       "title": "Measuring model capabilities for pacing the frontier",
       "description": "Score: 174 | Comments: 90 | Posted by georgehill",
@@ -135,6 +146,17 @@
       "tags": []
     },
     {
+      "id": "tgl6ma",
+      "title": "If you use Tokio, you should override the default allocator",
+      "description": "Score: 83 | Comments: 48 | Posted by rusbus",
+      "url": "https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/",
+      "publishedAt": "2026-12-04T16:02:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rusbus",
+      "tags": []
+    },
+    {
       "id": "irf7wz",
       "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "description": "Score: 955 | Comments: 640 | Posted by cbeuw",
@@ -179,6 +201,17 @@
       "tags": []
     },
     {
+      "id": "kftgr0",
+      "title": "Formally verifying Erlang/Elixir programs with embedded Lean proofs",
+      "description": "Score: 165 | Comments: 33 | Posted by encyclopedism",
+      "url": "https://dashbit.co/blog/formally-verifying-erlang-elixir-programs-with-lean",
+      "publishedAt": "2026-12-04T14:40:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "encyclopedism",
+      "tags": []
+    },
+    {
       "id": "rokr3z",
       "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
       "description": "Score: 4 | Comments: 0 | Posted by jcolot",
@@ -187,6 +220,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "jcolot",
+      "tags": []
+    },
+    {
+      "id": "c6bj9v",
+      "title": "Visited Links Are Purple",
+      "description": "Score: 190 | Comments: 106 | Posted by surprisetalk",
+      "url": "https://dbushell.com/2026/11/16/visited-links/",
+      "publishedAt": "2026-12-04T13:40:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "surprisetalk",
       "tags": []
     },
     {
@@ -253,6 +297,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "hannob",
+      "tags": []
+    },
+    {
+      "id": "61bumu",
+      "title": "Volumetric 3D based on two-frequency upconversion of Er3-doped Tellurite (2024)",
+      "description": "Score: 22 | Comments: 3 | Posted by peter_d_sherman",
+      "url": "https://opg.optica.org/ao/abstract.cfm?uri=ao-63-31-8054",
+      "publishedAt": "2026-12-04T08:08:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "peter_d_sherman",
       "tags": []
     },
     {

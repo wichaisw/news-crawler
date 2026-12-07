@@ -267,6 +267,17 @@
       "tags": []
     },
     {
+      "id": "pphbd8",
+      "title": "ASCII Validation from 2.5 to 114 GB/s with SIMD",
+      "description": "Score: 25 | Comments: 0 | Posted by theanonymousone",
+      "url": "https://modulovalue.com/blog/vectorizing-ascii-decoding/",
+      "publishedAt": "2026-12-05T11:25:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "theanonymousone",
+      "tags": []
+    },
+    {
       "id": "r8cv0e",
       "title": "I'm Done Playing with My Python",
       "description": "Score: 16 | Comments: 15 | Posted by grandimam",
