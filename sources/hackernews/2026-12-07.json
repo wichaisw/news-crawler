@@ -3,6 +3,61 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "ma2ycd",
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "description": "Score: 609 | Comments: 577 | Posted by magoghm",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "publishedAt": "2026-12-07T23:34:06.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "magoghm",
+      "tags": []
+    },
+    {
+      "id": "kzf2uk",
+      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+      "description": "Score: 346 | Comments: 115 | Posted by talboren",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "publishedAt": "2026-12-07T21:20:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "talboren",
+      "tags": []
+    },
+    {
+      "id": "brccgv",
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "description": "Score: 732 | Comments: 167 | Posted by acossta",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "publishedAt": "2026-12-07T21:06:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "oyqimu",
+      "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+      "description": "Score: 418 | Comments: 119 | Posted by handfuloflight",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "publishedAt": "2026-12-07T19:49:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "handfuloflight",
+      "tags": []
+    },
+    {
+      "id": "1hj7u6",
+      "title": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+      "description": "Score: 499 | Comments: 102 | Posted by blnkhz",
+      "url": "https://defyallchallenges.com/",
+      "publishedAt": "2026-12-07T19:11:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "blnkhz",
+      "tags": []
+    },
+    {
       "id": "4tb2gx",
       "title": "Over €15M in U.S. computer chips stolen in Amsterdam's Schiphol Airport",
       "description": "Score: 8 | Comments: 0 | Posted by giuliomagnifico",

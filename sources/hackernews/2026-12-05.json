@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "d8bmyu",
+      "title": "Repurposing dark fiber for high-resolution surveillance of urban wildlife",
+      "description": "Score: 47 | Comments: 7 | Posted by rendx",
+      "url": "https://www.nature.com/articles/s43247-025-02904-y",
+      "publishedAt": "2026-12-05T23:57:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rendx",
+      "tags": []
+    },
+    {
       "id": "qh779w",
       "title": "I gave Claude a $100 drone and some instructions",
       "description": "Score: 270 | Comments: 103 | Posted by oleksg",
@@ -11,6 +22,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "oleksg",
+      "tags": []
+    },
+    {
+      "id": "avbgnx",
+      "title": "Trust no single read: repairing 40-year-old Apple II floppies by majority vote",
+      "description": "Score: 54 | Comments: 27 | Posted by mheilemann",
+      "url": "https://norsewanderer.com/blog/BlogDSK7.html",
+      "publishedAt": "2026-12-05T22:10:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mheilemann",
       "tags": []
     },
     {
@@ -113,6 +135,17 @@
       "tags": []
     },
     {
+      "id": "42pr1b",
+      "title": "Ladies of the Kasbah, the Story of Ireland's Most Infamous Brothel",
+      "description": "Score: 59 | Comments: 10 | Posted by dbspin",
+      "url": "https://garethstack.wordpress.com/2026/12/05/ladies-of-the-kasbah-the-story-of-irelands-most-infamous-brothel-and-the-women-who-worked-there/",
+      "publishedAt": "2026-12-05T16:35:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dbspin",
+      "tags": []
+    },
+    {
       "id": "h4womw",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "description": "Score: 454 | Comments: 153 | Posted by doener",
@@ -132,6 +165,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "sklargh",
+      "tags": []
+    },
+    {
+      "id": "uv87vv",
+      "title": "Chrome Prerendering Is Weird",
+      "description": "Score: 111 | Comments: 43 | Posted by bucket2015",
+      "url": "https://tombennet.dev/blog/chrome-prerendering-is-weird",
+      "publishedAt": "2026-12-05T14:36:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bucket2015",
       "tags": []
     },
     {
