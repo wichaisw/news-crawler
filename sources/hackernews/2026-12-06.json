@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "vnmjle",
+      "title": "Ed448 – Goldilocks and Elliptic Curve Cryptography",
+      "description": "Score: 135 | Comments: 68 | Posted by zdw",
+      "url": "https://www.johndcook.com/blog/2026/12/06/ed448/",
+      "publishedAt": "2026-12-06T22:25:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
+      "tags": []
+    },
+    {
       "id": "ovuy5k",
       "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
       "description": "Score: 233 | Comments: 79 | Posted by mateusz6768",
@@ -47,6 +58,17 @@
       "tags": []
     },
     {
+      "id": "s6muik",
+      "title": "Confessions of a Good Samaritan Coder",
+      "description": "Score: 38 | Comments: 25 | Posted by jonotime",
+      "url": "https://www.dgt.is/blog/2026-12-06-good-samaritan-coder/",
+      "publishedAt": "2026-12-06T15:14:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jonotime",
+      "tags": []
+    },
+    {
       "id": "4m48wx",
       "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
       "description": "Score: 7 | Comments: 2 | Posted by Noaidi",
@@ -66,6 +88,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "km_im6y9ykc",
+      "tags": []
+    },
+    {
+      "id": "5a7woc",
+      "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
+      "description": "Score: 85 | Comments: 29 | Posted by Bluestein",
+      "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+      "publishedAt": "2026-12-06T13:36:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Bluestein",
       "tags": []
     },
     {
@@ -198,6 +231,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "gmays",
+      "tags": []
+    },
+    {
+      "id": "qja30o",
+      "title": "The 10 Levels of Shader Math",
+      "description": "Score: 313 | Comments: 70 | Posted by azhenley",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "publishedAt": "2026-12-06T03:20:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "azhenley",
       "tags": []
     },
     {

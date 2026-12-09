@@ -146,6 +146,17 @@
       "tags": []
     },
     {
+      "id": "q4u7wt",
+      "title": "Understanding the VP ≠ VNP Proof",
+      "description": "Score: 82 | Comments: 25 | Posted by lowdanie",
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "publishedAt": "2026-12-05T15:42:57.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lowdanie",
+      "tags": []
+    },
+    {
       "id": "h4womw",
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "description": "Score: 454 | Comments: 153 | Posted by doener",
@@ -228,6 +239,17 @@
       "description": "Score: 10 | Comments: 0 | Posted by Brajeshwar",
       "url": "https://fzakaria.com/2026/12/04/software-purpose-built-for-nix",
       "publishedAt": "2026-12-05T13:11:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Brajeshwar",
+      "tags": []
+    },
+    {
+      "id": "xg8dbv",
+      "title": "Why did big pharmaceutical companies abandon antibiotics?",
+      "description": "Score: 236 | Comments: 249 | Posted by Brajeshwar",
+      "url": "https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies",
+      "publishedAt": "2026-12-05T13:10:58.000Z",
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Brajeshwar",
@@ -374,6 +396,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "DeepLogin",
+      "tags": []
+    },
+    {
+      "id": "8zqs4w",
+      "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+      "description": "Score: 240 | Comments: 78 | Posted by tech234a",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "publishedAt": "2026-12-05T07:26:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tech234a",
       "tags": []
     },
     {

@@ -3,6 +3,94 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "t1xrjm",
+      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
+      "description": "Score: 260 | Comments: 81 | Posted by qainsights",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/",
+      "publishedAt": "2026-12-08T20:39:37.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "qainsights",
+      "tags": []
+    },
+    {
+      "id": "c5yn1o",
+      "title": "What are OnlyFans creators really selling?",
+      "description": "Score: 117 | Comments: 267 | Posted by the-needful",
+      "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+      "publishedAt": "2026-12-08T20:38:55.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "the-needful",
+      "tags": []
+    },
+    {
+      "id": "ds2ekz",
+      "title": "The Unruh effect, without the acceleration",
+      "description": "Score: 40 | Comments: 13 | Posted by marjancek",
+      "url": "https://physics.aps.org/articles/pdf/10.1103/Physics.19.160",
+      "publishedAt": "2026-12-08T20:36:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "marjancek",
+      "tags": []
+    },
+    {
+      "id": "74y0h2",
+      "title": "On Czech Cubist architecture (2021)",
+      "description": "Score: 52 | Comments: 11 | Posted by beatstop",
+      "url": "https://newcriterion.com/article/czech-please/",
+      "publishedAt": "2026-12-08T20:18:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "beatstop",
+      "tags": []
+    },
+    {
+      "id": "m7evkd",
+      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "description": "Score: 475 | Comments: 190 | Posted by tptacek",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tptacek",
+      "tags": []
+    },
+    {
+      "id": "r9g76",
+      "title": "Vega",
+      "description": "Score: 483 | Comments: 124 | Posted by lnivlac",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "publishedAt": "2026-12-08T19:19:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lnivlac",
+      "tags": []
+    },
+    {
+      "id": "6tpbds",
+      "title": "I am curious about the anti-AI motivations",
+      "description": "Score: 461 | Comments: 1159 | Posted by tosh",
+      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+      "publishedAt": "2026-12-08T18:25:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "7oteye",
+      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "description": "Score: 225 | Comments: 220 | Posted by meetpateltech",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+      "publishedAt": "2026-12-08T17:19:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "meetpateltech",
+      "tags": []
+    },
+    {
       "id": "fivk55",
       "title": "Frank Miller, Comic Book Titan, Dies at 69",
       "description": "Score: 22 | Comments: 1 | Posted by toomanyrichies",
@@ -121,6 +209,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "sam",
+      "tags": []
+    },
+    {
+      "id": "6kooi0",
+      "title": "Solving the K8s-1M Problem",
+      "description": "Score: 52 | Comments: 15 | Posted by g0xA52A2A",
+      "url": "https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/",
+      "publishedAt": "2026-12-08T15:59:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "g0xA52A2A",
       "tags": []
     },
     {
@@ -300,6 +399,17 @@
       "tags": []
     },
     {
+      "id": "tjgmvh",
+      "title": "Local LLM development is here?",
+      "description": "Score: 486 | Comments: 416 | Posted by mpweiher",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "publishedAt": "2026-12-08T11:43:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mpweiher",
+      "tags": []
+    },
+    {
       "id": "ua6m34",
       "title": "Ten years ago I asked HN for help",
       "description": "Score: 1149 | Comments: 186 | Posted by",
@@ -330,6 +440,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "nvmdbljstm",
+      "tags": []
+    },
+    {
+      "id": "ejjfz5",
+      "title": "The New Autodidacts",
+      "description": "Score: 227 | Comments: 93 | Posted by samclemens",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "publishedAt": "2026-12-08T05:33:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "samclemens",
       "tags": []
     },
     {
