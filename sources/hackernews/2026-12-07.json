@@ -69,6 +69,17 @@
       "tags": []
     },
     {
+      "id": "50kbl4",
+      "title": "Raspberry Pi 5 sees suspend to RAM support",
+      "description": "Score: 225 | Comments: 92 | Posted by ishikawa",
+      "url": "https://blog.adafruit.com/2026/12/07/raspberry-pi-5-finally-sees-suspend-to-ram-support/",
+      "publishedAt": "2026-12-07T17:43:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ishikawa",
+      "tags": []
+    },
+    {
       "id": "4tb2gx",
       "title": "Over €15M in U.S. computer chips stolen in Amsterdam's Schiphol Airport",
       "description": "Score: 8 | Comments: 0 | Posted by giuliomagnifico",
@@ -132,6 +143,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "NaOH",
+      "tags": []
+    },
+    {
+      "id": "3hxmp3",
+      "title": "C# NATS: C# AI and distributed computing",
+      "description": "Score: 56 | Comments: 18 | Posted by northlondoner",
+      "url": "https://github.com/nats-io/nats.net",
+      "publishedAt": "2026-12-07T16:44:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "northlondoner",
       "tags": []
     },
     {
@@ -352,6 +374,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "ifiamyourllm",
+      "tags": []
+    },
+    {
+      "id": "p0yirt",
+      "title": "The Future of Transistor Wires Is the Topological Conductor",
+      "description": "Score: 46 | Comments: 8 | Posted by girish_r",
+      "url": "https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors",
+      "publishedAt": "2026-12-07T07:42:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "girish_r",
       "tags": []
     },
     {

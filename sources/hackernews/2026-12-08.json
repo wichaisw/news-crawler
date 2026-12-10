@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "vpwops",
+      "title": "OpenWrt: Changes to the Security Support Policy",
+      "description": "Score: 96 | Comments: 25 | Posted by mzajc",
+      "url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+      "publishedAt": "2026-12-08T21:06:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mzajc",
+      "tags": []
+    },
+    {
       "id": "t1xrjm",
       "title": "Cloudflare CLI (cf) 1.0 is now generally available",
       "description": "Score: 260 | Comments: 81 | Posted by qainsights",
@@ -66,6 +77,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "lnivlac",
+      "tags": []
+    },
+    {
+      "id": "846a7n",
+      "title": "How to Cite a Fried Egg",
+      "description": "Score: 66 | Comments: 14 | Posted by NaOH",
+      "url": "https://joinreboot.org/p/how-to-cite-a-fried-egg",
+      "publishedAt": "2026-12-08T18:34:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "NaOH",
       "tags": []
     },
     {
@@ -454,6 +476,17 @@
       "tags": []
     },
     {
+      "id": "2x2145",
+      "title": "Die Hards in Conway's Game of Life",
+      "description": "Score: 21 | Comments: 4 | Posted by elsewhen",
+      "url": "https://conwaylife.com/wiki/Die_hard",
+      "publishedAt": "2026-12-08T02:31:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "elsewhen",
+      "tags": []
+    },
+    {
       "id": "qfonko",
       "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
       "description": "Score: 159 | Comments: 22 | Posted by lnyan",
@@ -462,6 +495,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "lnyan",
+      "tags": []
+    },
+    {
+      "id": "8aaoqs",
+      "title": "Beyond Booleans (2025)",
+      "description": "Score: 40 | Comments: 6 | Posted by burntcaramel",
+      "url": "https://overreacted.io/beyond-booleans/",
+      "publishedAt": "2026-12-08T01:55:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "burntcaramel",
       "tags": []
     },
     {
