@@ -47,6 +47,17 @@
       "tags": []
     },
     {
+      "id": "rbfnp0",
+      "title": "Show HN: My experiment in adapting HackerTube's model to other fields",
+      "description": "Score: 5 | Comments: 1 | Posted by cdavies888",
+      "url": "https://producertube.org/",
+      "publishedAt": "2026-12-10T20:19:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "cdavies888",
+      "tags": []
+    },
+    {
       "id": "k9me3p",
       "title": "GitLab Pushes a Prompt Injection to Every Instance",
       "description": "Score: 217 | Comments: 109 | Posted by gwehrli",
@@ -311,6 +322,17 @@
       "tags": []
     },
     {
+      "id": "bz177r",
+      "title": "IPLisp: A Lisp 1.5 written in IPL-V",
+      "description": "Score: 38 | Comments: 11 | Posted by abrax3141",
+      "url": "https://github.com/jeffshrager/ExecutableArchaeology/tree/main/IPLisp",
+      "publishedAt": "2026-12-10T18:15:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "abrax3141",
+      "tags": []
+    },
+    {
       "id": "bc6ep4",
       "title": "Gemini Transcribe 1blog.google",
       "description": "Score: 314 | Comments: 187 | Posted by",
@@ -330,6 +352,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "hb7i1v",
+      "title": "Understanding your code matters more then ever",
+      "description": "Score: 16 | Comments: 3 | Posted by infomiho",
+      "url": "https://wasp.sh/blog/2026/12/03/should-you-read-ai-code",
+      "publishedAt": "2026-12-10T14:51:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "infomiho",
       "tags": []
     },
     {
@@ -385,6 +418,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "hyperknot",
+      "tags": []
+    },
+    {
+      "id": "ktstq9",
+      "title": "DeepSeek weighs $250B IPO, filing by February",
+      "description": "Score: 445 | Comments: 434 | Posted by ftchd",
+      "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+      "publishedAt": "2026-12-10T11:40:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ftchd",
       "tags": []
     },
     {

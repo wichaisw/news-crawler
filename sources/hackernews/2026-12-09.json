@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "spv2yj",
+      "title": "Snail Box",
+      "description": "Score: 86 | Comments: 7 | Posted by NaOH",
+      "url": "https://aegir.org/words/snail-box",
+      "publishedAt": "2026-12-09T20:19:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "NaOH",
+      "tags": []
+    },
+    {
       "id": "lceocj",
       "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
       "description": "Score: 17 | Comments: 1 | Posted by gsky",
@@ -146,6 +157,17 @@
       "tags": []
     },
     {
+      "id": "8zvjdv",
+      "title": "The Oscillating Pendulum Is Bamboozling",
+      "description": "Score: 57 | Comments: 5 | Posted by crescit_eundo",
+      "url": "https://chillphysicsenjoyer.substack.com/p/the-oscillating-pendulum-is-bamboozling",
+      "publishedAt": "2026-12-09T15:27:15.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "crescit_eundo",
+      "tags": []
+    },
+    {
       "id": "spxnm7",
       "title": "Theta – A foundation model trained on neural network weights directlyweightspacelabs.ai",
       "description": "Score: 375 | Comments: 137 | Posted by",
@@ -212,6 +234,17 @@
       "tags": []
     },
     {
+      "id": "yeu7b0",
+      "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
+      "description": "Score: 111 | Comments: 45 | Posted by nextputall",
+      "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
+      "publishedAt": "2026-12-09T11:32:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nextputall",
+      "tags": []
+    },
+    {
       "id": "j1bemc",
       "title": "We Are All Playable Characters",
       "description": "Score: 80 | Comments: 69 | Posted by theanonymousone",
@@ -234,6 +267,17 @@
       "tags": []
     },
     {
+      "id": "mcbueg",
+      "title": "Tensordyne is making AI more efficient using logarithms",
+      "description": "Score: 82 | Comments: 15 | Posted by JumpCrisscross",
+      "url": "https://www.zach.be/p/tensordyne-is-making-ai-compute-more",
+      "publishedAt": "2026-12-09T06:11:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "JumpCrisscross",
+      "tags": []
+    },
+    {
       "id": "2jppud",
       "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
       "description": "Score: 439 | Comments: 213 | Posted by datruck",
@@ -242,6 +286,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "datruck",
+      "tags": []
+    },
+    {
+      "id": "n5324n",
+      "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
+      "description": "Score: 75 | Comments: 22 | Posted by Aryon111",
+      "url": "https://circuitplan.com/",
+      "publishedAt": "2026-12-09T04:42:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Aryon111",
       "tags": []
     },
     {
