@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "x2mhdb",
+      "title": "What's new in TensorFlow 2.22",
+      "description": "Score: 173 | Comments: 46 | Posted by bear_with_me",
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+      "publishedAt": "2026-12-11T23:26:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bear_with_me",
+      "tags": []
+    },
+    {
       "id": "1o1otm",
       "title": "OpenAI is looking to IPO in early 2027",
       "description": "Score: 9 | Comments: 0 | Posted by mfiguiere",
@@ -223,6 +234,17 @@
       "tags": []
     },
     {
+      "id": "rb3xjy",
+      "title": "Sony's Camera BootROM Backdoor",
+      "description": "Score: 14 | Comments: 17 | Posted by wondersky",
+      "url": "https://www.da.vidbuchanan.co.uk/blog/sony-backdoor.html",
+      "publishedAt": "2026-12-11T17:10:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wondersky",
+      "tags": []
+    },
+    {
       "id": "sh9twu",
       "title": "Nvidia to stop selling GPUs to some \"regional cloud providers\"",
       "description": "Score: 13 | Comments: 1 | Posted by g0xA52A2A",
@@ -297,6 +319,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "soheilpro",
+      "tags": []
+    },
+    {
+      "id": "wvv38z",
+      "title": "Phosphor3D (rendering 3D in HTML5 like it's 1996)",
+      "description": "Score: 86 | Comments: 14 | Posted by JKCalhoun",
+      "url": "https://engineersneedart.com/blog/phosphor/phosphor.html",
+      "publishedAt": "2026-12-11T14:46:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "JKCalhoun",
       "tags": []
     },
     {
@@ -407,6 +440,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "matteason",
+      "tags": []
+    },
+    {
+      "id": "4sh4nm",
+      "title": "I Back Up 20 Docker Services to Dropbox Automatically",
+      "description": "Score: 12 | Comments: 5 | Posted by speckx",
+      "url": "https://xahidex.com/blog/docker-homelab-backup-dropbox",
+      "publishedAt": "2026-12-11T07:54:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "speckx",
       "tags": []
     },
     {
