@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "ijxki6",
+      "title": "The history–and pleasures–of traveling and reading",
+      "description": "Score: 32 | Comments: 7 | Posted by lermontov",
+      "url": "https://lareviewofbooks.org/article/michel-chaouli-traveling-reading-europe-larb-quarterly-scene/",
+      "publishedAt": "2026-12-10T22:45:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lermontov",
+      "tags": []
+    },
+    {
       "id": "t5o4ap",
       "title": "Is Bitcoin dead, for real this time?",
       "description": "Score: 8 | Comments: 0 | Posted by FabHK",
@@ -374,6 +385,39 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "2q3yby",
+      "title": "3D Printed Octocontrabass Clarinet [video]",
+      "description": "Score: 13 | Comments: 7 | Posted by agarv",
+      "url": "https://www.youtube.com/watch?v=-MZY_Eo-awA",
+      "publishedAt": "2026-12-10T15:55:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "agarv",
+      "tags": []
+    },
+    {
+      "id": "z08x4q",
+      "title": "The SØPHIA Android app can spot undercover cop cars using WiFi and Bluetooth",
+      "description": "Score: 116 | Comments: 55 | Posted by leephillips",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "publishedAt": "2026-12-10T15:54:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "leephillips",
+      "tags": []
+    },
+    {
+      "id": "mpxxdd",
+      "title": "Lap: A Lisp Assembly Program for x86-64",
+      "description": "Score: 63 | Comments: 13 | Posted by nemoniac",
+      "url": "http://funcall.blogspot.com/2026/12/lap-lisp-assembly-program.html",
+      "publishedAt": "2026-12-10T15:28:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nemoniac",
       "tags": []
     },
     {

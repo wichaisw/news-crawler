@@ -3,6 +3,50 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "u6e9z6",
+      "title": "Why JRR Tolkien never goes out of date",
+      "description": "Score: 157 | Comments: 362 | Posted by andsoitis",
+      "url": "https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date",
+      "publishedAt": "2026-12-12T23:24:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "andsoitis",
+      "tags": []
+    },
+    {
+      "id": "iih0a3",
+      "title": "The extended Riemann hypothesis",
+      "description": "Score: 458 | Comments: 273 | Posted by pelican0",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "publishedAt": "2026-12-12T22:48:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pelican0",
+      "tags": []
+    },
+    {
+      "id": "eefejc",
+      "title": "I found re-used images in Alzheimer's papers",
+      "description": "Score: 686 | Comments: 311 | Posted by momentmaker",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "publishedAt": "2026-12-12T21:44:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "momentmaker",
+      "tags": []
+    },
+    {
+      "id": "m9mmpt",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "description": "Score: 108 | Comments: 22 | Posted by xnx",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "publishedAt": "2026-12-12T21:18:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xnx",
+      "tags": []
+    },
+    {
       "id": "g3a8yy",
       "title": "Zinc: An OCaml Bytecode CPU on FPGA",
       "description": "Score: 6 | Comments: 0 | Posted by UncleOxidant",
@@ -55,6 +99,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "rafaelc",
+      "tags": []
+    },
+    {
+      "id": "pkdw9g",
+      "title": "Debian Linux on 2020 iPad Pro with A12Z SoC",
+      "description": "Score: 147 | Comments: 42 | Posted by walterbell",
+      "url": "https://github.com/Pauli1Go/a12z-linux",
+      "publishedAt": "2026-12-12T20:33:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "walterbell",
+      "tags": []
+    },
+    {
+      "id": "8ijcyz",
+      "title": "Cat Petting Simulator",
+      "description": "Score: 490 | Comments: 145 | Posted by cainxinth",
+      "url": "https://pet-the-cat.pages.dev/",
+      "publishedAt": "2026-12-12T20:19:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "cainxinth",
       "tags": []
     },
     {

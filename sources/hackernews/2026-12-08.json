@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "lfwgfu",
+      "title": "A patching playbook built from 500 merged fixes",
+      "description": "Score: 70 | Comments: 4 | Posted by mikemo88",
+      "url": "https://blog.trailofbits.com/2026/12/08/a-patching-playbook-built-from-500-merged-fixes/",
+      "publishedAt": "2026-12-08T21:08:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mikemo88",
+      "tags": []
+    },
+    {
       "id": "vpwops",
       "title": "OpenWrt: Changes to the Security Support Policy",
       "description": "Score: 96 | Comments: 25 | Posted by mzajc",
@@ -99,6 +110,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "iwps5i",
+      "title": "An FSK radio on a tiny open-source chip",
+      "description": "Score: 40 | Comments: 3 | Posted by hasheddan",
+      "url": "https://zerotoasiccourse.com/fsk-radio/",
+      "publishedAt": "2026-12-08T18:20:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hasheddan",
       "tags": []
     },
     {
@@ -388,6 +410,17 @@
       "tags": []
     },
     {
+      "id": "qkdbl7",
+      "title": "Show HN: A mashup between array-oriented lang and Korean Hangul",
+      "description": "Score: 92 | Comments: 32 | Posted by iamwil",
+      "url": "https://garo-lang.interjectedfuture.com/",
+      "publishedAt": "2026-12-08T14:44:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "iamwil",
+      "tags": []
+    },
+    {
       "id": "3ulby0",
       "title": "Security Update Regarding HashiCorp CI Systemshashicorp.com",
       "description": "Score: 644 | Comments: 250 | Posted by",
@@ -473,6 +506,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "4qpky",
+      "title": "The CertiRocq Verified Compiler",
+      "description": "Score: 73 | Comments: 3 | Posted by dverlaeckt80",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "publishedAt": "2026-12-08T08:16:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dverlaeckt80",
       "tags": []
     },
     {
