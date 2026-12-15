@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-15",
+  "source": "blognone",
+  "articles": [
+    {
+      "id": "152419 at https://www.blognone.com",
+      "title": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก",
+      "description": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก Body แอปเปิลอัปเดตซอฟต์แวร์หมายเลข 27.3",
+      "url": "https://www.blognone.com/node/152419",
+      "imageUrl": "https://www.blognone.com/sites/default/files/files-2026/2026-12/apple-iphone-duo-face-recognition_big.jpg.large_.jpg",
+      "publishedAt": "2026-12-15T00:19:39.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152420 at https://www.blognone.com",
+      "title": "Windows 11 ประกาศหยุดซัพพอร์ต BIOS เหลือแต่ UEFI เริ่มมีผล ม.ค. 2027",
+      "description": "Windows 11 ประกาศหยุดซัพพอร์ต BIOS เหลือแต่ UEFI เริ่มมีผล ม.ค. 2027 Body ไมโครซอฟท์ประกาศเตรียมหยุดซัพพอร์ตการบูตด้วย BIOS แบบเก่า (รวมถึง VM",
+      "url": "https://www.blognone.com/node/152420",
+      "publishedAt": "2026-12-15T00:16:38.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    }
+  ]
+}
