@@ -3,6 +3,83 @@
   "source": "blognone",
   "articles": [
     {
+      "id": "152422 at https://www.blognone.com",
+      "title": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan",
+      "description": "Spotify ประเทศไทย เพิ่มบริการ Fans First ให้สิทธิซื้อบัตรคอนเสิร์ตจากโควต้าที่สงวนไว้กับ Top Fan Body ก่อนหน้านี้ Spotify ประกาศว่าจะมี",
+      "url": "https://www.blognone.com/node/152422",
+      "publishedAt": "2026-12-15T15:08:00.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152427 at https://www.blognone.com",
+      "title": "ทีมพัฒนา Go บอกโค้ดที่เขียนด้วย LLM ส่งเข้ามาเยอะขึ้น 2 เท่า ออกกฎใหม่รับมือ LLM",
+      "description": "ทีมพัฒนา Go บอกโค้ดที่เขียนด้วย LLM ส่งเข้ามาเยอะขึ้น 2 เท่า ออกกฎใหม่รับมือ LLM Body ทีมพัฒนาภาษา Go เล่าปัญหาของโลกยุค LLM เขียนโค้ด",
+      "url": "https://www.blognone.com/node/152427",
+      "publishedAt": "2026-12-15T14:12:44.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152426 at https://www.blognone.com",
+      "title": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146%",
+      "description": "Oracle รายงานผลประกอบการ รายได้รวมโต 38% เฉพาะ Cloud Infra โตถึง 146% Body Oracle รายงานผลประกอบการของไตรมาสที่ 2 ตามปีการเงินบริษัท 2027",
+      "url": "https://www.blognone.com/node/152426",
+      "publishedAt": "2026-12-15T10:48:57.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152425 at https://www.blognone.com",
+      "title": "Apple เพิ่ม Apple TV, Apple Arcade และ Apple Music Select ให้ลูกค้า iCloud+ ในไทย ไม่ต้องจ่ายเพิ่ม",
+      "description": "Apple เพิ่ม Apple TV, Apple Arcade และ Apple Music Select ให้ลูกค้า iCloud+ ในไทย ไม่ต้องจ่ายเพิ่ม Body แอปเปิลประกาศว่าลูกค้าที่สมัครสมาชิก iCloud+",
+      "url": "https://www.blognone.com/node/152425",
+      "publishedAt": "2026-12-15T05:17:56.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152424 at https://www.blognone.com",
+      "title": "Gemini Live เพิ่มความสามารถทำงานหลายอย่างขนานกันได้ ไม่ต้องรอสั่งทีละงาน",
+      "description": "Gemini Live เพิ่มความสามารถทำงานหลายอย่างขนานกันได้ ไม่ต้องรอสั่งทีละงาน Body กูเกิลอัพเดตความสามารถให้ Gemini Live ผู้ช่วยสนทนาแบบเรียลไทม์ ดังนี้",
+      "url": "https://www.blognone.com/node/152424",
+      "publishedAt": "2026-12-15T02:15:37.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152423 at https://www.blognone.com",
+      "title": "Disney+ จะเริ่มแสดงวิดีโอสั้นจาก TikTok แล้ว เริ่มด้วยคลิปสาย Avengers: Doomsday",
+      "description": "Disney+ จะเริ่มแสดงวิดีโอสั้นจาก TikTok แล้ว เริ่มด้วยคลิปสาย Avengers: Doomsday Body Disney ประกาศนำวิดีโอสั้นแนวตั้งจาก TikTok มาแสดงผ่านช่องทางของ",
+      "url": "https://www.blognone.com/node/152423",
+      "publishedAt": "2026-12-15T01:52:46.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152421 at https://www.blognone.com",
+      "title": "Claude เพิ่มความสามารถ สร้างวิดเจ็ตที่ต้องการในหน้าโฮม รองรับทั้ง iPhone และ Android",
+      "description": "Claude เพิ่มความสามารถ สร้างวิดเจ็ตที่ต้องการในหน้าโฮม รองรับทั้ง iPhone และ Android Body Claude เพิ่มความสามารถใหม่ให้ผู้ใช้งานแอปทั้ง iPhone,",
+      "url": "https://www.blognone.com/node/152421",
+      "publishedAt": "2026-12-15T01:27:04.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
       "id": "152419 at https://www.blognone.com",
       "title": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก",
       "description": "Apple อัปเดต iOS 27.3 เพิ่มความสามารถใหม่ Siri AI, แอป Health ออกแบบใหม่แสดงข้อมูลเชิงลึก Body แอปเปิลอัปเดตซอฟต์แวร์หมายเลข 27.3",
