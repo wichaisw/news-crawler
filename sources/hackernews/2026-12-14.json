@@ -355,6 +355,17 @@
       "tags": []
     },
     {
+      "id": "p6264g",
+      "title": "Wiki-numbers: Every number in English Wikipedia",
+      "description": "Score: 13 | Comments: 1 | Posted by helsinkiandrew",
+      "url": "https://wiki-numbers.grahn.dev/#numbers=whole&where=prose,list,table,infobox,caption,other&what=year,other&how=bare,dashpair,isodate,slash,colon,glued,hyphenchain,ordinal,decade,percent,degree,prime,currency,negative",
+      "publishedAt": "2026-12-14T14:49:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "helsinkiandrew",
+      "tags": []
+    },
+    {
       "id": "f8hcx2",
       "title": "An O(N) implicit representation for the Koch Snowflake",
       "description": "Score: 62 | Comments: 2 | Posted by mkeeter",
@@ -484,6 +495,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "paulgdp",
+      "tags": []
+    },
+    {
+      "id": "svbve9",
+      "title": "WD TrackFlex switches between conventional and shingled capacity levels",
+      "description": "Score: 24 | Comments: 6 | Posted by rbanffy",
+      "url": "https://www.blocksandfiles.com/disk/2026/12/08/wd-trackflex-switches-between-conventional-and-shingled-capacity-levels/5315256",
+      "publishedAt": "2026-12-14T10:22:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rbanffy",
       "tags": []
     },
     {

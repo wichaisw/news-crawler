@@ -3,6 +3,105 @@
   "source": "blognone",
   "articles": [
     {
+      "id": "152439 at https://www.blognone.com",
+      "title": "[ลือ] MacBook Air, MacBook Neo รุ่นอัปเกรดมาต้นปีหน้า ส่วน Apple Watch จะออกแบบใหม่ทั้งฮาร์ดแวร์-ซอฟต์แวร์",
+      "description": "[ลือ] MacBook Air, MacBook Neo รุ่นอัปเกรดมาต้นปีหน้า ส่วน Apple Watch จะออกแบบใหม่ทั้งฮาร์ดแวร์-ซอฟต์แวร์ Body",
+      "url": "https://www.blognone.com/node/152439",
+      "publishedAt": "2026-12-16T11:44:48.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152438 at https://www.blognone.com",
+      "title": "Muse เริ่มให้บริการที่อินเดียแล้ว รองรับแอปยอดนิยมในประเทศ และการจ่ายเงินผ่าน UPI",
+      "description": "Muse เริ่มให้บริการที่อินเดียแล้ว รองรับแอปยอดนิยมในประเทศ และการจ่ายเงินผ่าน UPI Body Meta ประกาศว่าบริการผู้ช่วย AI เริ่มเปิดให้ใช้งานในอินเดียแล้ว",
+      "url": "https://www.blognone.com/node/152438",
+      "publishedAt": "2026-12-16T11:43:35.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152437 at https://www.blognone.com",
+      "title": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท",
+      "description": "[ลือ] ลำโพงอัจฉริยะของ OpenAI เริ่มขายไตรมาส 2 ปีหน้า ราคาประมาณ 1 หมื่นบาท Body วนกลับมาที่ข่าวเรื่อง OpenAI กับฮาร์ดแวร์ AI อีกครั้ง",
+      "url": "https://www.blognone.com/node/152437",
+      "publishedAt": "2026-12-16T11:06:34.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152436 at https://www.blognone.com",
+      "title": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia",
+      "description": "Wikimedia บอกต้นทุนฮาร์ดแวร์เพิ่มขึ้น 3 เท่า ในปีที่ผ่านมา กระทบกับแผนการจัดสรรงบประมาณรัน Wikipedia Body Wikimedia Foundation",
+      "url": "https://www.blognone.com/node/152436",
+      "publishedAt": "2026-12-16T10:59:20.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152435 at https://www.blognone.com",
+      "title": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ",
+      "description": "OpenAI บอกการพัฒนา AI ต้องไม่ทำให้มนุษย์โง่ลง, การเทรนโมเดลอัตโนมัติต้องมีมนุษย์ควบคุมเสมอ Body OpenAI ออกบทความชื่อ Preserving human understanding",
+      "url": "https://www.blognone.com/node/152435",
+      "publishedAt": "2026-12-16T09:04:41.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152434 at https://www.blognone.com",
+      "title": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ",
+      "description": "พบบริษัทจัดหาทหารให้กองทัพรัสเซียใช้ Claude/ChatGPT จัดการธุรกิจ Body Anthropic, OpenAI, และ Meta ออกรายงานตรวจพบการใช้งาน Claude และ ChatGPT",
+      "url": "https://www.blognone.com/node/152434",
+      "publishedAt": "2026-12-16T06:03:52.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152433 at https://www.blognone.com",
+      "title": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย)",
+      "description": "Gemini for Mac ปลดล็อคฟีเจอร์ Computer Use ให้ใช้ฟรี (ยังไม่มีไทย) Body กูเกิลอัพเกรดความสามารถให้แอพ Gemini for Mac หลายอย่างดังนี้ Computer Use",
+      "url": "https://www.blognone.com/node/152433",
+      "publishedAt": "2026-12-16T05:29:49.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152432 at https://www.blognone.com",
+      "title": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้",
+      "description": "เปิดตัว Cloudflare Everywhere รันซอฟต์แวร์ Cloudflare แบบ On Premise แก้ปัญหาซีพียูไม่พอใช้ Body บริษัท Cloudflare เปิดตัว Cloudflare Everywhere",
+      "url": "https://www.blognone.com/node/152432",
+      "publishedAt": "2026-12-16T05:16:15.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152431 at https://www.blognone.com",
+      "title": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี",
+      "description": "Roblox เพิ่มโฆษณาวิดีโอก่อนเข้าเกม กดข้ามได้ ยังมีโฆษณาเฉพาะเกมฟรี Body Roblox เตรียมเพิ่มโฆษณาวิดีโอแบบ pre-roll ก่อนกดเข้าเกมในจักรวาล Roblox",
+      "url": "https://www.blognone.com/node/152431",
+      "publishedAt": "2026-12-16T02:07:06.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
       "id": "152428 at https://www.blognone.com",
       "title": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น",
       "description": "Google อัปเดต Lyria 4 AI สร้างเพลงที่กำหนดโครงสร้าง และออกแบบรายละเอียดได้มากขึ้น Body กูเกิลอัปเดตโมเดล AI สร้างเพลง Lyria 4 รุ่นถัดจาก Lyria 3.5",
