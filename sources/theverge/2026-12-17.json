@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-17",
+  "source": "theverge",
+  "articles": [
+    {
+      "id": "ti4uzt",
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "description": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of impressive engineering under the hood but no clear reason to [&#8230;]",
+      "url": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TESLA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Andrew J. Hawkins",
+      "tags": []
+    },
+    {
+      "id": "xdcvb8",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "description": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more. The restrictions are seemingly based on [&#8230;]",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-17T11:26:21.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Jess Weatherbed",
+      "tags": []
+    }
+  ]
+}

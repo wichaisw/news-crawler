@@ -3,6 +3,193 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "rx19w2",
+      "title": "CU scientists discover first new land mammal from the US in 8 decades",
+      "description": "Score: 75 | Comments: 7 | Posted by caminanteblanco",
+      "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+      "publishedAt": "2026-12-16T23:45:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "caminanteblanco",
+      "tags": []
+    },
+    {
+      "id": "2x79ex",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "description": "Score: 343 | Comments: 89 | Posted by pmandelstein",
+      "url": "https://wisdomtable.ai/",
+      "publishedAt": "2026-12-16T23:02:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pmandelstein",
+      "tags": []
+    },
+    {
+      "id": "agi80e",
+      "title": "Windscribe Is Leaving Canadawindscribe.com",
+      "description": "Score: 526 | Comments: 106 | Posted by",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "publishedAt": "2026-12-16T22:34:28.135Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "agi80e",
+      "title": "Windscribe Is Leaving Canada",
+      "description": "Score: 527 | Comments: 106 | Posted by sdko",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "publishedAt": "2026-12-16T22:05:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sdko",
+      "tags": []
+    },
+    {
+      "id": "4vi43m",
+      "title": "Own Your Phoneownyourphone.org",
+      "description": "Score: 1366 | Comments: 371 | Posted by",
+      "url": "https://www.ownyourphone.org/",
+      "publishedAt": "2026-12-16T20:34:28.134Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "ut681f",
+      "title": "Muse Ember 1.1",
+      "description": "Score: 200 | Comments: 83 | Posted by nthypes",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "publishedAt": "2026-12-16T20:31:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nthypes",
+      "tags": []
+    },
+    {
+      "id": "tfqak8",
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "description": "Score: 328 | Comments: 121 | Posted by acossta",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "publishedAt": "2026-12-16T20:07:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "4vi43m",
+      "title": "Own Your Phone",
+      "description": "Score: 1367 | Comments: 371 | Posted by todsacerdoti",
+      "url": "https://www.ownyourphone.org/",
+      "publishedAt": "2026-12-16T19:58:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "97odev",
+      "title": "Upcoming Critical PHP Security Release",
+      "description": "Score: 307 | Comments: 187 | Posted by xd",
+      "url": "https://www.php.net/archive/2026.php",
+      "publishedAt": "2026-12-16T19:56:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xd",
+      "tags": []
+    },
+    {
+      "id": "oe8cg2",
+      "title": "Xorg-Server 26.1.0",
+      "description": "Score: 198 | Comments: 137 | Posted by marmight",
+      "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+      "publishedAt": "2026-12-16T19:55:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "marmight",
+      "tags": []
+    },
+    {
+      "id": "g407qj",
+      "title": "The end of Anna's Archiveannas-archive.gl",
+      "description": "Score: 3403 | Comments: 823 | Posted by",
+      "url": "https://annas-archive.gl/",
+      "publishedAt": "2026-12-16T19:34:28.131Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "kijipz",
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "description": "Score: 497 | Comments: 136 | Posted by MrFinch",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "publishedAt": "2026-12-16T19:19:40.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "MrFinch",
+      "tags": []
+    },
+    {
+      "id": "ksp94g",
+      "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+      "description": "Score: 170 | Comments: 120 | Posted by throwway262515",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "publishedAt": "2026-12-16T19:15:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "throwway262515",
+      "tags": []
+    },
+    {
+      "id": "g407qj",
+      "title": "The end of Anna's Archive",
+      "description": "Score: 3406 | Comments: 823 | Posted by jarboot",
+      "url": "https://annas-archive.gl/",
+      "publishedAt": "2026-12-16T18:58:40.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jarboot",
+      "tags": []
+    },
+    {
+      "id": "vkc7nv",
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "description": "Score: 382 | Comments: 96 | Posted by wondersky",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "publishedAt": "2026-12-16T18:45:47.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wondersky",
+      "tags": []
+    },
+    {
+      "id": "r17c1u",
+      "title": "SDR32 – A Modern RTL-SDR Alternative",
+      "description": "Score: 175 | Comments: 49 | Posted by zdw",
+      "url": "https://hackaday.io/project/207324-sdr32-a-modern-rtl-sdr-alternative",
+      "publishedAt": "2026-12-16T17:54:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
+      "tags": []
+    },
+    {
+      "id": "8wu56o",
+      "title": "LoomNano: Three tiny transformers you can train from scratch",
+      "description": "Score: 98 | Comments: 12 | Posted by kfrancesco1",
+      "url": "https://github.com/kaicianflone/LoomNano",
+      "publishedAt": "2026-12-16T17:40:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kfrancesco1",
+      "tags": []
+    },
+    {
       "id": "vmkwsb",
       "title": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI",
       "description": "Score: 11 | Comments: 10 | Posted by speckx",
@@ -11,6 +198,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "speckx",
+      "tags": []
+    },
+    {
+      "id": "ef4qu8",
+      "title": "AI undermines decades of research on effective problem solving",
+      "description": "Score: 533 | Comments: 221 | Posted by eigenBasis",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "publishedAt": "2026-12-16T16:23:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "eigenBasis",
       "tags": []
     },
     {
@@ -44,6 +242,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "v56nrx",
+      "title": "What's using all my System Data on iOS?",
+      "description": "Score: 242 | Comments: 75 | Posted by skimberk1",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "publishedAt": "2026-12-16T16:00:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "skimberk1",
       "tags": []
     },
     {
