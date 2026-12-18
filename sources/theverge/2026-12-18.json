@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-18",
+  "source": "theverge",
+  "articles": [
+    {
+      "id": "nul4gl",
+      "title": "In 2026, we asked what TVs were really doing with our data",
+      "description": "The past few months have seen the biggest conversation around TV privacy in a decade - at least since Vizio settled claims it was spying on TV viewing in 2017. That settlement was a warning to the industry and appeared to set clear boundaries around the collection of our data. But since then, it seems [&#8230;]",
+      "url": "https://www.theverge.com/tech/1057095/tv-privacy-2026-acr-spying",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/TV-PRIVACY.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "John Higgins",
+      "tags": []
+    },
+    {
+      "id": "qwuelv",
+      "title": "Rivian thinks it can shrink Tesla’s self-driving lead — here’s how",
+      "description": "Can Rivian catch up to Tesla? It's a question I pondered during Rivian's AI and Autonomy event last week in Palo Alto, California, at which the automaker made a series of bold predictions about its future autonomous-driving capabilities. Turns out, I wasn't the only one wondering. Rivian is a relative novice in the space while [&#8230;]",
+      "url": "https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309066915.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-18T12:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Andrew J. Hawkins",
+      "tags": []
+    },
+    {
+      "id": "o97zxo",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "description": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment to the United States,\" alongside reaffirming existing commitments to invest $1 billion into US research and development and establish [&#8230;]",
+      "url": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/tp-link-wifi-8.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-18T11:55:56.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Jess Weatherbed",
+      "tags": []
+    },
+    {
+      "id": "28imhv",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-18T02:01:55.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Justine Calma",
+      "tags": []
+    }
+  ]
+}

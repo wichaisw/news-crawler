@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-18",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "73sgbs",
+      "title": "IP address retention by ISPs approved in Germanybundestag.de",
+      "description": "Score: 70 | Comments: 36 | Posted by",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "publishedAt": "2026-12-18T11:31:23.481Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "73sgbs",
+      "title": "IP address retention by ISPs approved in Germany",
+      "description": "Score: 71 | Comments: 36 | Posted by ratio53",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "publishedAt": "2026-12-18T11:30:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ratio53",
+      "tags": []
+    },
+    {
+      "id": "y5vqaq",
+      "title": "You Don't Need HTML",
+      "description": "Score: 5 | Comments: 1 | Posted by upofadown",
+      "url": "https://web.archive.org/web/20230719135333if_/http://no-ht.ml/",
+      "publishedAt": "2026-12-18T11:17:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "upofadown",
+      "tags": []
+    },
+    {
+      "id": "dj5gbj",
+      "title": "Avengers, Dune and Harry Potter Got a Pirate Site Blockade Before Their Release",
+      "description": "Score: 15 | Comments: 0 | Posted by latexr",
+      "url": "https://torrentfreak.com/avengers-dune-and-harry-potter-got-a-pirate-site-blockade-before-their-release/",
+      "publishedAt": "2026-12-18T10:02:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "latexr",
+      "tags": []
+    },
+    {
+      "id": "gdq2p3",
+      "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
+      "description": "Score: 26 | Comments: 16 | Posted by jaequery",
+      "url": "https://www.fredrin.com",
+      "publishedAt": "2026-12-18T08:48:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jaequery",
+      "tags": []
+    },
+    {
+      "id": "ogx1xo",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "description": "Score: 115 | Comments: 39 | Posted by matt_d",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "publishedAt": "2026-12-18T08:44:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "tags": []
+    },
+    {
+      "id": "2emd20",
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "description": "Score: 50 | Comments: 49 | Posted by 50kIters",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "publishedAt": "2026-12-18T07:55:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "50kIters",
+      "tags": []
+    },
+    {
+      "id": "2k0bvn",
+      "title": "Pgvector in Production: What Nobody Tells You",
+      "description": "Score: 21 | Comments: 9 | Posted by Xahidex",
+      "url": "https://xahidex.com/blog/pgvector-in-production",
+      "publishedAt": "2026-12-18T07:13:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Xahidex",
+      "tags": []
+    },
+    {
+      "id": "fpix6a",
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "description": "Score: 312 | Comments: 84 | Posted by goodburb",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "publishedAt": "2026-12-18T05:40:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "goodburb",
+      "tags": []
+    },
+    {
+      "id": "nx1w71",
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "description": "Score: 145 | Comments: 71 | Posted by bigwhite",
+      "url": "https://github.com/web-casa/divemakeup",
+      "publishedAt": "2026-12-18T05:30:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bigwhite",
+      "tags": []
+    },
+    {
+      "id": "2jetzy",
+      "title": "The Hacker News community in your citymeet.hn",
+      "description": "Score: 487 | Comments: 160 | Posted by",
+      "url": "https://meet.hn",
+      "publishedAt": "2026-12-18T05:09:23.481Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "2jetzy",
+      "title": "The Hacker News community in your city",
+      "description": "Score: 487 | Comments: 160 | Posted by so-cal-schemer",
+      "url": "https://meet.hn",
+      "publishedAt": "2026-12-18T04:55:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "so-cal-schemer",
+      "tags": []
+    },
+    {
+      "id": "3yxzhe",
+      "title": "Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999",
+      "description": "Score: 72 | Comments: 30 | Posted by Philpax",
+      "url": "https://www.gr.inc/releases/relic",
+      "publishedAt": "2026-12-18T04:32:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Philpax",
+      "tags": []
+    },
+    {
+      "id": "c9rbqh",
+      "title": "Recursive Self-Editing: LLMs Program Their Own Weight Edits for Self-Improvement",
+      "description": "Score: 22 | Comments: 2 | Posted by kristianpaul",
+      "url": "https://arxiv.org/abs/2611.29513",
+      "publishedAt": "2026-12-18T03:46:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kristianpaul",
+      "tags": []
+    },
+    {
+      "id": "8i4eke",
+      "title": "My first hardware project in Shenzhen",
+      "description": "Score: 117 | Comments: 50 | Posted by meixg",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "publishedAt": "2026-12-18T03:26:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "meixg",
+      "tags": []
+    },
+    {
+      "id": "2el0t6",
+      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+      "description": "Score: 122 | Comments: 26 | Posted by matt_d",
+      "url": "https://arxiv.org/abs/2612.26424",
+      "publishedAt": "2026-12-18T02:53:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "tags": []
+    },
+    {
+      "id": "w8zfi3",
+      "title": "GCC, Clang and Rust string sorting is quadratically slow",
+      "description": "Score: 81 | Comments: 35 | Posted by madars",
+      "url": "https://github.com/tczajka/slow-sort",
+      "publishedAt": "2026-12-18T02:14:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "madars",
+      "tags": []
+    },
+    {
+      "id": "tbpq6d",
+      "title": "Mathocalypse Tracker",
+      "description": "Score: 172 | Comments: 131 | Posted by frozenseven",
+      "url": "https://defensesindepth.bio/mathocalypse-tracker/",
+      "publishedAt": "2026-12-18T00:33:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "frozenseven",
+      "tags": []
+    },
+    {
+      "id": "b5we9a",
+      "title": "Π1: Expanding the Horizon of Physical Autonomy",
+      "description": "Score: 125 | Comments: 48 | Posted by juxtaposicion",
+      "url": "https://www.pi.website/blog/pi1",
+      "publishedAt": "2026-12-18T00:32:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "juxtaposicion",
+      "tags": []
+    }
+  ]
+}
