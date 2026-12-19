@@ -1,5 +1,6 @@
 {
   "dates": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
@@ -47,7 +48,7 @@
     "2026-11-04",
     "2026-10-28"
   ],
-  "lastUpdated": "2026-12-18T12:09:25.503Z",
+  "lastUpdated": "2026-12-19T11:38:04.261Z",
   "totalSources": 4,
   "sources": [
     "theverge",
@@ -57,8 +58,8 @@
   ],
   "dateAvailability": {
     "theverge": 40,
-    "techcrunch": 39,
-    "blognone": 42,
-    "hackernews": 44
+    "techcrunch": 40,
+    "blognone": 43,
+    "hackernews": 45
   }
 }

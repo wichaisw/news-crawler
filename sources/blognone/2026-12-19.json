@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-19",
+  "source": "blognone",
+  "articles": [
+    {
+      "id": "152459 at https://www.blognone.com",
+      "title": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง",
+      "description": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง Body Anthropic เพิ่มข้อจำกัดการใช้งาน Claude เพิ่มเติม ไม่ให้ใช้พัฒนา LLM ในช่วง pretraining",
+      "url": "https://www.blognone.com/node/152459",
+      "publishedAt": "2026-12-19T07:04:31.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152458 at https://www.blognone.com",
+      "title": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud",
+      "description": "ก.พาณิชย์สหรัฐ แบน 47 บริษัท ห้ามขายชิปให้ มีบริษัทในไทยโดนด้วย 1 ราย Novagate Cloud Body กระทรวงพาณิชย์สหรัฐ (Department of Commerce)",
+      "url": "https://www.blognone.com/node/152458",
+      "imageUrl": "https://www.blognone.com/sites/default/files/files-2026/2026-11/novagate-th.png",
+      "publishedAt": "2026-12-19T02:51:20.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152456 at https://www.blognone.com",
+      "title": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2",
+      "description": "ChatGPT Voice เพิ่มความสามารถคุยโต้ตอบแบบ Live Video ด้วยโมเดลล่าสุด GPT‑Live‑1.2 Body OpenAI อัปเดตโมเดล AI สำหรับการสนทนาเสียง GPT‑Live‑1.2",
+      "url": "https://www.blognone.com/node/152456",
+      "publishedAt": "2026-12-19T02:39:43.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152457 at https://www.blognone.com",
+      "title": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027",
+      "description": "ไมโครซอฟท์เลื่อนอัพเกรด Post-Quantum Cryptography (PQC) เร็วขึ้น จาก 2029 เป็น 2027 Body",
+      "url": "https://www.blognone.com/node/152457",
+      "publishedAt": "2026-12-19T02:39:01.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152455 at https://www.blognone.com",
+      "title": "Googlebook OS รองรับการรันแอพลินุกซ์แล้ว เบื้องหลังเป็น Debian 13 ตัวเต็ม",
+      "description": "Googlebook OS รองรับการรันแอพลินุกซ์แล้ว เบื้องหลังเป็น Debian 13 ตัวเต็ม Body กูเกิลเพิ่มฟีเจอร์ใหม่ให้ระบบปฏิบัติการ Googlebook OS",
+      "url": "https://www.blognone.com/node/152455",
+      "publishedAt": "2026-12-19T02:12:26.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152454 at https://www.blognone.com",
+      "title": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40%",
+      "description": "Google อัปเดตโมเดลรุ่นเล็ก ตอบเร็ว Gemini Helium ใช้โทเค็นน้อยกว่า Hydrogen ถึง 40% Body กูเกิลเปิดตัว Gemini Helium โมเดล AI สำหรับถามเร็ว-ตอบเร็ว",
+      "url": "https://www.blognone.com/node/152454",
+      "imageUrl": "https://www.blognone.com/sites/default/files/files-2026/2026-12/gemini-helium-evals-table.gif",
+      "publishedAt": "2026-12-19T00:29:39.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    }
+  ]
+}

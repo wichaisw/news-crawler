@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-19",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "8ze468",
+      "title": "PureDarwin 2026.12: A Fresh Startpuredarwin.org",
+      "description": "Score: 28 | Comments: 0 | Posted by",
+      "url": "https://puredarwin.org/news/PureDarwin-2026-12-A-Fresh-Start.html",
+      "publishedAt": "2026-12-19T08:38:02.244Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "uuh4jh",
+      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+      "description": "Score: 161 | Comments: 20 | Posted by",
+      "url": "https://news.ycombinator.com/item?id=50962809",
+      "publishedAt": "2026-12-19T08:38:02.241Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "83fv46",
+      "title": "Show HN: ML News – Hacker News for machine learning related content",
+      "description": "Score: 12 | Comments: 6 | Posted by FailMore",
+      "url": "https://mlnews.fyi/",
+      "publishedAt": "2026-12-19T07:25:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "FailMore",
+      "tags": []
+    },
+    {
+      "id": "fao7pw",
+      "title": "Discord: Enabling Project Phoenix",
+      "description": "Score: 24 | Comments: 20 | Posted by aadishv",
+      "url": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
+      "publishedAt": "2026-12-19T06:16:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aadishv",
+      "tags": []
+    },
+    {
+      "id": "8yz57i",
+      "title": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+      "description": "Score: 292 | Comments: 142 | Posted by ravipatib",
+      "url": "https://opendingo.com/research/2026-11-popular-websites",
+      "publishedAt": "2026-12-19T05:17:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ravipatib",
+      "tags": []
+    },
+    {
+      "id": "dn2tgp",
+      "title": "Gitlab.com now supports post-quantum SSH keys",
+      "description": "Score: 106 | Comments: 10 | Posted by kuahyeow",
+      "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+      "publishedAt": "2026-12-19T03:32:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kuahyeow",
+      "tags": []
+    },
+    {
+      "id": "4qv0k9",
+      "title": "Expanding our safeguards on AI research",
+      "description": "Score: 543 | Comments: 572 | Posted by surprisetalk",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "publishedAt": "2026-12-19T01:45:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "surprisetalk",
+      "tags": []
+    },
+    {
+      "id": "n3ik",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBookweirdware.io",
+      "description": "Score: 270 | Comments: 145 | Posted by",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "publishedAt": "2026-12-19T01:38:02.242Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "n3ik",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "description": "Score: 271 | Comments: 146 | Posted by cwaffles",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "publishedAt": "2026-12-19T01:31:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "cwaffles",
+      "tags": []
+    },
+    {
+      "id": "v2g7nr",
+      "title": "Muse Video 2",
+      "description": "Score: 108 | Comments: 81 | Posted by handfuloflight",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "publishedAt": "2026-12-19T01:23:13.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "handfuloflight",
+      "tags": []
+    }
+  ]
+}
