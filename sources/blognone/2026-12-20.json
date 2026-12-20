@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-20",
+  "source": "blognone",
+  "articles": [
+    {
+      "id": "152467 at https://www.blognone.com",
+      "title": "Meta จะเริ่มใช้บทสนทนาใน Muse AI Agent ประกอบการแสดงโฆษณาบน Facebook, Instagram",
+      "description": "Meta จะเริ่มใช้บทสนทนาใน Muse AI Agent ประกอบการแสดงโฆษณาบน Facebook, Instagram Body Meta เปิดตัวคุณสมบัติใหม่ Interests",
+      "url": "https://www.blognone.com/node/152467",
+      "publishedAt": "2026-12-20T10:44:00.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152466 at https://www.blognone.com",
+      "title": "Grok Build เพิ่ม macOS VM และรองรับ Android Emulator สำหรับงานสร้างแอปมือถือ",
+      "description": "Grok Build เพิ่ม macOS VM และรองรับ Android Emulator สำหรับงานสร้างแอปมือถือ Body Grok Build ( Cursor เดิม ) ประกาศเพิ่มความสามารถให้ Cloud Agent",
+      "url": "https://www.blognone.com/node/152466",
+      "publishedAt": "2026-12-20T08:55:00.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152464 at https://www.blognone.com",
+      "title": "Anthropic มีมูลค่ากิจการสูงกว่า 2 ล้านล้านดอลลาร์ แล้ว",
+      "description": "Anthropic มีมูลค่ากิจการสูงกว่า 2 ล้านล้านดอลลาร์ แล้ว Body Anthropic เป็นบริษัทเทคโนโลยีล่าสุดที่มีมูลค่ากิจการตามราคาหุ้น (Market Cap) สูงกว่า 2",
+      "url": "https://www.blognone.com/node/152464",
+      "publishedAt": "2026-12-20T04:45:00.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152465 at https://www.blognone.com",
+      "title": "Sergey Brin กลับมาคุมงาน AI ที่กูเกิลแบบไร้ตำแหน่ง แต่มีอำนาจจัดสรรชิป กลับมาเน้น Gemini",
+      "description": "Sergey Brin กลับมาคุมงาน AI ที่กูเกิลแบบไร้ตำแหน่ง แต่มีอำนาจจัดสรรชิป กลับมาเน้น Gemini Body FInancial Times",
+      "url": "https://www.blognone.com/node/152465",
+      "publishedAt": "2026-12-20T04:02:59.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152462 at https://www.blognone.com",
+      "title": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น",
+      "description": "Claude เพิ่มความสามารถ Quick Write พูดให้พิมพ์ตามระบุ และ Live Translation รองรับภาษามากขึ้น Body Anthropic เพิ่มความสามารถ Quick Write ในแอป Claude",
+      "url": "https://www.blognone.com/node/152462",
+      "publishedAt": "2026-12-20T03:23:55.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152463 at https://www.blognone.com",
+      "title": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลสำหรับ  Agentic และเขียนโค้ด รันโลคอลในพีซี",
+      "description": "Meta เปิดตัว Muse Glimmer 1.5 โมเดลสำหรับ Agentic และเขียนโค้ด รันโลคอลในพีซี Body Meta เปิดตัวโมเดล Muse Glimmer 1.5",
+      "url": "https://www.blognone.com/node/152463",
+      "imageUrl": "https://www.blognone.com/sites/default/files/files-2026/2026-11/meta-ai.jpg",
+      "publishedAt": "2026-12-20T03:15:54.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    }
+  ]
+}

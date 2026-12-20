@@ -25,6 +25,28 @@
       "tags": []
     },
     {
+      "id": "vg9xfm",
+      "title": "Digital Watercolors Postcards",
+      "description": "Score: 128 | Comments: 11 | Posted by olup",
+      "url": "https://postcards.olup.me/windward-point",
+      "publishedAt": "2026-12-18T22:19:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "olup",
+      "tags": []
+    },
+    {
+      "id": "nwgcfs",
+      "title": "Misspelling on 1k-Year-Old Sword Suggests Even Vikings Had Designer Knockoffs",
+      "description": "Score: 56 | Comments: 25 | Posted by bookofjoe",
+      "url": "https://www.discovermagazine.com/misspelling-on-a-1-000-year-old-sword-suggests-that-even-vikings-had-designer-knockoffs-50133",
+      "publishedAt": "2026-12-18T22:15:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bookofjoe",
+      "tags": []
+    },
+    {
       "id": "z30t5t",
       "title": "Immich v4.0",
       "description": "Score: 307 | Comments: 130 | Posted by crtasm",
@@ -124,6 +146,17 @@
       "tags": []
     },
     {
+      "id": "t1zd07",
+      "title": "City Wikis could make the internet kinda fun again",
+      "description": "Score: 298 | Comments: 104 | Posted by cookmeplox",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "publishedAt": "2026-12-18T18:47:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "cookmeplox",
+      "tags": []
+    },
+    {
       "id": "rfn6wm",
       "title": "Anna's Archive Torrent Swarm Triageproject-elyx.github.io",
       "description": "Score: 1215 | Comments: 332 | Posted by",
@@ -132,6 +165,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "i5oiu4",
+      "title": "Replicas halved p99 for my vector search; shards didn't",
+      "description": "Score: 28 | Comments: 3 | Posted by philipchen32",
+      "url": "https://philipychen.com/writing/replicate-vs-shard/",
+      "publishedAt": "2026-12-18T18:23:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "philipchen32",
       "tags": []
     },
     {
@@ -212,6 +256,17 @@
       "tags": []
     },
     {
+      "id": "4zi6vi",
+      "title": "Lisperati 1000 DIY handheld computer (2021)",
+      "description": "Score: 116 | Comments: 26 | Posted by clircle",
+      "url": "https://github.com/drcode/lisperati-1000-diy",
+      "publishedAt": "2026-12-18T15:05:23.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "clircle",
+      "tags": []
+    },
+    {
       "id": "jqbhzn",
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
       "description": "Score: 214 | Comments: 43 | Posted by xnx",
@@ -234,6 +289,17 @@
       "tags": []
     },
     {
+      "id": "bg1bni",
+      "title": "Notes from atop the A.I. summit",
+      "description": "Score: 288 | Comments: 187 | Posted by jashkenas",
+      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "publishedAt": "2026-12-18T13:52:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jashkenas",
+      "tags": []
+    },
+    {
       "id": "7klf6",
       "title": "Long Live Anna's Archive",
       "description": "Score: 1231 | Comments: 321 | Posted by illo",
@@ -242,6 +308,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "illo",
+      "tags": []
+    },
+    {
+      "id": "wfn0if",
+      "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
+      "description": "Score: 45 | Comments: 16 | Posted by jordanf",
+      "url": "https://github.com/jordanful/supergif",
+      "publishedAt": "2026-12-18T13:13:40.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jordanf",
       "tags": []
     },
     {
@@ -432,6 +509,17 @@
       "tags": []
     },
     {
+      "id": "8ijqib",
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "description": "Score: 199 | Comments: 83 | Posted by josephduffy",
+      "url": "https://github.com/marcoarment/flame",
+      "publishedAt": "2026-12-18T01:47:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "josephduffy",
+      "tags": []
+    },
+    {
       "id": "tbpq6d",
       "title": "Mathocalypse Tracker",
       "description": "Score: 172 | Comments: 131 | Posted by frozenseven",
@@ -451,6 +539,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "juxtaposicion",
+      "tags": []
+    },
+    {
+      "id": "9crt9q",
+      "title": "We Still Need to Memorise",
+      "description": "Score: 41 | Comments: 15 | Posted by cauliflower99",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "publishedAt": "2026-12-18T00:31:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "cauliflower99",
       "tags": []
     }
   ]

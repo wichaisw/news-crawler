@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-20",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "riyfaf",
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "description": "Score: 17 | Comments: 1 | Posted by ferfumarma",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "publishedAt": "2026-12-20T11:13:15.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ferfumarma",
+      "tags": []
+    },
+    {
+      "id": "uv2oyx",
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "description": "Score: 68 | Comments: 35 | Posted by",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "publishedAt": "2026-12-20T10:45:54.489Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "hw1e",
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "description": "Score: 10 | Comments: 1 | Posted by vrganj",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "publishedAt": "2026-12-20T10:44:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vrganj",
+      "tags": []
+    },
+    {
+      "id": "7ag37e",
+      "title": "Google confirms sign-in requirement for extensive search results",
+      "description": "Score: 29 | Comments: 4 | Posted by emerongi",
+      "url": "https://www.androidauthority.com/google-search-account-comment-3747661/",
+      "publishedAt": "2026-12-20T10:19:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "emerongi",
+      "tags": []
+    },
+    {
+      "id": "9crt9q",
+      "title": "We Still Need to Memorisedcaulfield.com",
+      "description": "Score: 41 | Comments: 14 | Posted by",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "publishedAt": "2026-12-20T09:45:54.491Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "d54ckx",
+      "title": "TypeScript's new Content Mapper API is a big dealcolinhacks.com",
+      "description": "Score: 203 | Comments: 46 | Posted by",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "publishedAt": "2026-12-20T08:45:54.489Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "9f2eh9",
+      "title": "German directors' doc on stolen film wins International Emmy",
+      "description": "Score: 21 | Comments: 1 | Posted by Tomte",
+      "url": "https://www.dw.com/en/german-directors-doc-on-stolen-film-wins-international-emmy-award/a-76103455",
+      "publishedAt": "2026-12-20T07:51:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Tomte",
+      "tags": []
+    },
+    {
+      "id": "gp2awo",
+      "title": "Can Archives Remain Open in the Age of AI?",
+      "description": "Score: 10 | Comments: 0 | Posted by iamank",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "publishedAt": "2026-12-20T07:51:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "iamank",
+      "tags": []
+    },
+    {
+      "id": "d54ckx",
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "description": "Score: 205 | Comments: 46 | Posted by colinmcd",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "publishedAt": "2026-12-20T07:48:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "colinmcd",
+      "tags": []
+    },
+    {
+      "id": "usedn1",
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "description": "Score: 83 | Comments: 4 | Posted by",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "publishedAt": "2026-12-20T06:45:54.491Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "v7n7v9",
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "description": "Score: 71 | Comments: 13 | Posted by zdw",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "publishedAt": "2026-12-20T03:36:13.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
+      "tags": []
+    },
+    {
+      "id": "5bsyep",
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "description": "Score: 444 | Comments: 203 | Posted by ethicsNotFound",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "publishedAt": "2026-12-20T02:44:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ethicsNotFound",
+      "tags": []
+    },
+    {
+      "id": "56xeio",
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "description": "Score: 104 | Comments: 31 | Posted by coderion",
+      "url": "https://github.com/gianklug/esp-dect",
+      "publishedAt": "2026-12-20T02:43:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "coderion",
+      "tags": []
+    },
+    {
+      "id": "gh54lb",
+      "title": "Claudnt: A chatbot that refuses every request",
+      "description": "Score: 322 | Comments: 58 | Posted by brian-bfz",
+      "url": "https://www.daniellitt.com/research-preview/",
+      "publishedAt": "2026-12-20T02:16:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "brian-bfz",
+      "tags": []
+    },
+    {
+      "id": "cc6ttj",
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "description": "Score: 278 | Comments: 227 | Posted by aghuang",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "publishedAt": "2026-12-20T00:59:15.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aghuang",
+      "tags": []
+    }
+  ]
+}

@@ -3,6 +3,149 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "jrruu3",
+      "title": "Don't pay Claude API rates",
+      "description": "Score: 810 | Comments: 371 | Posted by lukasschwab",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "publishedAt": "2026-12-19T22:47:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lukasschwab",
+      "tags": []
+    },
+    {
+      "id": "we37ew",
+      "title": "SSHush – a policy-aware SSH agent",
+      "description": "Score: 79 | Comments: 22 | Posted by bpierre",
+      "url": "https://sshu.sh/",
+      "publishedAt": "2026-12-19T22:27:57.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bpierre",
+      "tags": []
+    },
+    {
+      "id": "1thjdj",
+      "title": "Signal Desktop Retains Contact Info After You Delete a Chat",
+      "description": "Score: 85 | Comments: 34 | Posted by dantyti",
+      "url": "https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat/",
+      "publishedAt": "2026-12-19T20:49:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dantyti",
+      "tags": []
+    },
+    {
+      "id": "7ccvyd",
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "description": "Score: 110 | Comments: 8 | Posted by embedding-shape",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "publishedAt": "2026-12-19T20:02:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "embedding-shape",
+      "tags": []
+    },
+    {
+      "id": "aqgo0f",
+      "title": "Brilliant computer chip Diné weaving",
+      "description": "Score: 168 | Comments: 19 | Posted by todsacerdoti",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "publishedAt": "2026-12-19T17:58:06.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "ymewna",
+      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
+      "description": "Score: 83 | Comments: 9 | Posted by taubek",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "publishedAt": "2026-12-19T17:41:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "taubek",
+      "tags": []
+    },
+    {
+      "id": "2zku52",
+      "title": "Precision Clock XL",
+      "description": "Score: 91 | Comments: 7 | Posted by Brajeshwar",
+      "url": "https://mitxela.com/projects/precision_clock_xl",
+      "publishedAt": "2026-12-19T17:15:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Brajeshwar",
+      "tags": []
+    },
+    {
+      "id": "oo9wtd",
+      "title": "Low Tech Webring Directory (2025)",
+      "description": "Score: 97 | Comments: 30 | Posted by ohjeez",
+      "url": "https://emreed.net/LowTech_Directory",
+      "publishedAt": "2026-12-19T16:16:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ohjeez",
+      "tags": []
+    },
+    {
+      "id": "ikk15m",
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "description": "Score: 1949 | Comments: 452 | Posted by grej",
+      "url": "https://github.com/the-shop/mitnc",
+      "publishedAt": "2026-12-19T16:14:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "grej",
+      "tags": []
+    },
+    {
+      "id": "rjs3uc",
+      "title": "Linux in the Land of LLMs [video]",
+      "description": "Score: 81 | Comments: 11 | Posted by Betelbuddy",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "publishedAt": "2026-12-19T16:08:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Betelbuddy",
+      "tags": []
+    },
+    {
+      "id": "qpyscp",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "description": "Score: 384 | Comments: 350 | Posted by taubek",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "publishedAt": "2026-12-19T15:15:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "taubek",
+      "tags": []
+    },
+    {
+      "id": "k9b1p5",
+      "title": "What code looks like when you're blind",
+      "description": "Score: 394 | Comments: 44 | Posted by mwcampbell",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "publishedAt": "2026-12-19T14:10:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mwcampbell",
+      "tags": []
+    },
+    {
+      "id": "wrageg",
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "description": "Score: 2516 | Comments: 852 | Posted by fauigerzigerk",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "publishedAt": "2026-12-19T14:06:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "fauigerzigerk",
+      "tags": []
+    },
+    {
       "id": "8ze468",
       "title": "PureDarwin 2026.12: A Fresh Startpuredarwin.org",
       "description": "Score: 28 | Comments: 0 | Posted by",
@@ -55,6 +198,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "ravipatib",
+      "tags": []
+    },
+    {
+      "id": "261rsr",
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "description": "Score: 357 | Comments: 180 | Posted by thunderbong",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "publishedAt": "2026-12-19T03:48:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thunderbong",
       "tags": []
     },
     {

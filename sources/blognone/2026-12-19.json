@@ -3,6 +3,28 @@
   "source": "blognone",
   "articles": [
     {
+      "id": "152461 at https://www.blognone.com",
+      "title": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean",
+      "description": "Anthropic เปิดตัวภาษา Rattle คล้าย Rust แต่ควบคุมความถูกต้องแบบเดียวกับภาษา Lean Body Anthropic ปล่อยซอร์สโค้ดโครงการภาษา Rattle",
+      "url": "https://www.blognone.com/node/152461",
+      "publishedAt": "2026-12-19T18:47:07.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152460 at https://www.blognone.com",
+      "title": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo",
+      "description": "ไมโครซอฟท์จับมือ Skydance ทำซีรีส์ Warcraft และภาพยนตร์ Halo Body ไมโครซอฟท์ประกาศจับมือกับ Skydance ( บริษัทแม่ของ Paramount และ Warner Bros.",
+      "url": "https://www.blognone.com/node/152460",
+      "publishedAt": "2026-12-19T14:34:33.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
       "id": "152459 at https://www.blognone.com",
       "title": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง",
       "description": "Anthropic ล็อกไม่ให้ใช้ Claude สร้าง LLM มาแข่ง Body Anthropic เพิ่มข้อจำกัดการใช้งาน Claude เพิ่มเติม ไม่ให้ใช้พัฒนา LLM ในช่วง pretraining",
