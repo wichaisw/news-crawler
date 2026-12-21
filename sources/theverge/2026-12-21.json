@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-21",
+  "source": "theverge",
+  "articles": [
+    {
+      "id": "dh37xu",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "description": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from shopping on its platform, including Meta's Muse. It's a significant achievement for Instinct, which [&#8230;]",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/acastro_STK103__02.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Jess Weatherbed",
+      "tags": []
+    },
+    {
+      "id": "adp6vr",
+      "title": "When we look at AI all we see is ourselves",
+      "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang insists selling Nvidia chips [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-21T12:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Elizabeth Lopatto",
+      "tags": []
+    },
+    {
+      "id": "csuqyi",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "description": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance says the Warcraft series will build [&#8230;]",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-21T11:53:59.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Jess Weatherbed",
+      "tags": []
+    },
+    {
+      "id": "6fc73d",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-21T02:03:04.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Richard Lawler",
+      "tags": []
+    }
+  ]
+}

@@ -102,6 +102,17 @@
       "tags": []
     },
     {
+      "id": "xpn3rg",
+      "title": "Where does one find a surviving compact X terminal?",
+      "description": "Score: 42 | Comments: 14 | Posted by rbanffy",
+      "url": "https://retrocomputing.stackexchange.com/questions/24088/small-format-x-terminal-with-el-screen",
+      "publishedAt": "2026-12-18T20:51:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rbanffy",
+      "tags": []
+    },
+    {
       "id": "6rrvpq",
       "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
       "description": "Score: 55 | Comments: 9 | Posted by hyproxia",
@@ -121,6 +132,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "aghuang",
+      "tags": []
+    },
+    {
+      "id": "qci5pc",
+      "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
+      "description": "Score: 21 | Comments: 3 | Posted by sbking",
+      "url": "https://forkscript.com/",
+      "publishedAt": "2026-12-18T20:36:57.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sbking",
       "tags": []
     },
     {
@@ -267,6 +289,17 @@
       "tags": []
     },
     {
+      "id": "qhean4",
+      "title": "Formal Methods Theater",
+      "description": "Score: 237 | Comments: 91 | Posted by jgrodziski",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "publishedAt": "2026-12-18T14:58:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jgrodziski",
+      "tags": []
+    },
+    {
       "id": "jqbhzn",
       "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
       "description": "Score: 214 | Comments: 43 | Posted by xnx",
@@ -278,6 +311,17 @@
       "tags": []
     },
     {
+      "id": "qclujp",
+      "title": "Mistral 5 Architecture Notes",
+      "description": "Score: 545 | Comments: 58 | Posted by ModelForge",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "publishedAt": "2026-12-18T14:51:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ModelForge",
+      "tags": []
+    },
+    {
       "id": "sbc0z1",
       "title": "The Future of Libjpeg-Turbo",
       "description": "Score: 298 | Comments: 130 | Posted by Y-bar",
@@ -286,6 +330,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Y-bar",
+      "tags": []
+    },
+    {
+      "id": "8z4prh",
+      "title": "The rise and fall of hallucinated citations",
+      "description": "Score: 106 | Comments: 28 | Posted by gjuggler",
+      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
+      "publishedAt": "2026-12-18T14:00:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gjuggler",
       "tags": []
     },
     {
@@ -319,6 +374,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "jordanf",
+      "tags": []
+    },
+    {
+      "id": "n0xe7o",
+      "title": "It took me 13 years to build a successor to Excel VBA",
+      "description": "Score: 182 | Comments: 54 | Posted by fzumstein",
+      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
+      "publishedAt": "2026-12-18T13:09:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "fzumstein",
+      "tags": []
+    },
+    {
+      "id": "346yus",
+      "title": "Rocq4All: A certified kernel for Lean and Rocq",
+      "description": "Score: 59 | Comments: 26 | Posted by Luc",
+      "url": "https://galilei.com/research/who-specs-the-provers/",
+      "publishedAt": "2026-12-18T12:08:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Luc",
       "tags": []
     },
     {
@@ -366,6 +443,17 @@
       "tags": []
     },
     {
+      "id": "t4bqwc",
+      "title": "Speculative Design in Unreasonable Times",
+      "description": "Score: 60 | Comments: 5 | Posted by azhenley",
+      "url": "https://maggieappleton.com/unreasonable-times",
+      "publishedAt": "2026-12-18T09:37:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "azhenley",
+      "tags": []
+    },
+    {
       "id": "gdq2p3",
       "title": "Show HN: Fredrin.com – The Multiplayer Software Factory",
       "description": "Score: 26 | Comments: 16 | Posted by jaequery",
@@ -374,6 +462,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "jaequery",
+      "tags": []
+    },
+    {
+      "id": "umkwuy",
+      "title": "Pattern Matching for C++29",
+      "description": "Score: 56 | Comments: 34 | Posted by matt_d",
+      "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+      "publishedAt": "2026-12-18T08:48:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
       "tags": []
     },
     {
@@ -484,6 +583,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "meixg",
+      "tags": []
+    },
+    {
+      "id": "4gjd8u",
+      "title": "Behind the Scenes with the World's Top Feather Detector",
+      "description": "Score: 17 | Comments: 5 | Posted by bookofjoe",
+      "url": "https://www.audubon.org/magazine/behind-scenes-worlds-top-feather-detective",
+      "publishedAt": "2026-12-18T03:06:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bookofjoe",
       "tags": []
     },
     {

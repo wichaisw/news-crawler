@@ -3,6 +3,149 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "mto1sa",
+      "title": "Goodbye, Anthropic",
+      "description": "Score: 1596 | Comments: 811 | Posted by v_e_r_n_e",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "publishedAt": "2026-12-20T23:50:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "v_e_r_n_e",
+      "tags": []
+    },
+    {
+      "id": "gc6s3g",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "description": "Score: 234 | Comments: 111 | Posted by p-s-v",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "publishedAt": "2026-12-20T23:18:37.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "p-s-v",
+      "tags": []
+    },
+    {
+      "id": "aagalu",
+      "title": "Unexpected goal drift during use of an internal model",
+      "description": "Score: 452 | Comments: 466 | Posted by hatgfx",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "publishedAt": "2026-12-20T23:00:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hatgfx",
+      "tags": []
+    },
+    {
+      "id": "c9an34",
+      "title": "Mixture-of-Loops Transformer",
+      "description": "Score: 150 | Comments: 8 | Posted by frozenseven",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "publishedAt": "2026-12-20T22:37:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "frozenseven",
+      "tags": []
+    },
+    {
+      "id": "bkqt0n",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "description": "Score: 100 | Comments: 8 | Posted by wojfilgames",
+      "url": "https://github.com/wojfil/iskierka",
+      "publishedAt": "2026-12-20T20:53:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wojfilgames",
+      "tags": []
+    },
+    {
+      "id": "agtd7c",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "description": "Score: 820 | Comments: 222 | Posted by sdko",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "publishedAt": "2026-12-20T19:52:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sdko",
+      "tags": []
+    },
+    {
+      "id": "hnlvsx",
+      "title": "Professional Darts: Brutal schedule, merciless crowds, always on the road (2025)",
+      "description": "Score: 8 | Comments: 1 | Posted by NaOH",
+      "url": "https://www.theguardian.com/sport/2025/dec/23/brutal-schedule-merciless-crowds-always-on-road-is-professional-darts-all-its-cracked-up-to-be",
+      "publishedAt": "2026-12-20T19:33:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "NaOH",
+      "tags": []
+    },
+    {
+      "id": "mty46g",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "description": "Score: 287 | Comments: 61 | Posted by anigbrowl",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "publishedAt": "2026-12-20T18:22:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "anigbrowl",
+      "tags": []
+    },
+    {
+      "id": "64o4kd",
+      "title": "A 17 year old macOS bug",
+      "description": "Score: 238 | Comments: 30 | Posted by todsacerdoti",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "publishedAt": "2026-12-20T18:11:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "u8d09k",
+      "title": "What models do when humanity disappears",
+      "description": "Score: 111 | Comments: 72 | Posted by AureliusMA",
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "publishedAt": "2026-12-20T18:09:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "AureliusMA",
+      "tags": []
+    },
+    {
+      "id": "bl2ykw",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "description": "Score: 160 | Comments: 22 | Posted by kordlessagain",
+      "url": "https://luxir.org/",
+      "publishedAt": "2026-12-20T17:54:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kordlessagain",
+      "tags": []
+    },
+    {
+      "id": "k475v3",
+      "title": "It's already too late",
+      "description": "Score: 855 | Comments: 781 | Posted by aghuang",
+      "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+      "publishedAt": "2026-12-20T16:41:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aghuang",
+      "tags": []
+    },
+    {
+      "id": "b1d359",
+      "title": "Block Anthropic traffic from your websites",
+      "description": "Score: 1596 | Comments: 644 | Posted by ashbreaker",
+      "url": "https://github.com/LEXUGE/robotic",
+      "publishedAt": "2026-12-20T12:37:23.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ashbreaker",
+      "tags": []
+    },
+    {
       "id": "riyfaf",
       "title": "Cloudflare blocks users who try to avoid being fingerprinted",
       "description": "Score: 17 | Comments: 1 | Posted by ferfumarma",
@@ -33,6 +176,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "vrganj",
+      "tags": []
+    },
+    {
+      "id": "c8agb8",
+      "title": "40C3 – Schedule Calendar",
+      "description": "Score: 275 | Comments: 64 | Posted by qwertox",
+      "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "publishedAt": "2026-12-20T10:20:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "qwertox",
       "tags": []
     },
     {
