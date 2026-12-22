@@ -3,6 +3,182 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "sd5x4s",
+      "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+      "description": "Score: 642 | Comments: 120 | Posted by yearoftherabbit",
+      "url": "https://twitter.com/littmath/status/2135122318204526837",
+      "publishedAt": "2026-12-21T23:59:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "yearoftherabbit",
+      "tags": []
+    },
+    {
+      "id": "dkw072",
+      "title": "Apple Container (2025)",
+      "description": "Score: 239 | Comments: 55 | Posted by based2",
+      "url": "https://github.com/apple/container",
+      "publishedAt": "2026-12-21T23:42:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "based2",
+      "tags": []
+    },
+    {
+      "id": "6y997f",
+      "title": "\"I can't give you that tokenizer\"claude.ai",
+      "description": "Score: 2387 | Comments: 673 | Posted by",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "publishedAt": "2026-12-21T23:39:25.877Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "6y997f",
+      "title": "\"I can't give you that tokenizer\"",
+      "description": "Score: 2389 | Comments: 673 | Posted by ubutler",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ubutler",
+      "tags": []
+    },
+    {
+      "id": "63jthj",
+      "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+      "description": "Score: 101 | Comments: 21 | Posted by aburan28",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "publishedAt": "2026-12-21T22:56:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aburan28",
+      "tags": []
+    },
+    {
+      "id": "3kck8w",
+      "title": "macOS Golden Gate 27.3.1 Released",
+      "description": "Score: 178 | Comments: 104 | Posted by screenact-app",
+      "url": "https://support.apple.com/en-us/150285",
+      "publishedAt": "2026-12-21T20:56:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "screenact-app",
+      "tags": []
+    },
+    {
+      "id": "rj1tf7",
+      "title": "GNM – Google's new open-source 3D digital human head engine",
+      "description": "Score: 155 | Comments: 22 | Posted by unitpriceindex",
+      "url": "https://google.github.io/GNM/",
+      "publishedAt": "2026-12-21T20:41:55.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "unitpriceindex",
+      "tags": []
+    },
+    {
+      "id": "hivk5r",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "description": "Score: 835 | Comments: 255 | Posted by MonLiH",
+      "url": "https://commontraces.org/",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "MonLiH",
+      "tags": []
+    },
+    {
+      "id": "iurfbq",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "description": "Score: 1224 | Comments: 1309 | Posted by _hmj",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "_hmj",
+      "tags": []
+    },
+    {
+      "id": "nci2bh",
+      "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+      "description": "Score: 178 | Comments: 115 | Posted by antimora",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "publishedAt": "2026-12-21T19:10:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "antimora",
+      "tags": []
+    },
+    {
+      "id": "5lxhvf",
+      "title": "Git 2.98",
+      "description": "Score: 253 | Comments: 88 | Posted by ndr",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "publishedAt": "2026-12-21T18:24:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ndr",
+      "tags": []
+    },
+    {
+      "id": "ptv0fs",
+      "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+      "description": "Score: 146 | Comments: 64 | Posted by benbreen",
+      "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
+      "publishedAt": "2026-12-21T18:23:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "benbreen",
+      "tags": []
+    },
+    {
+      "id": "va38tg",
+      "title": "Google Antigravity on Android and iOS",
+      "description": "Score: 511 | Comments: 166 | Posted by xnx",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "publishedAt": "2026-12-21T17:48:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xnx",
+      "tags": []
+    },
+    {
+      "id": "chc83b",
+      "title": "Pi Roam",
+      "description": "Score: 866 | Comments: 243 | Posted by warthog",
+      "url": "https://pi.dev/roam",
+      "publishedAt": "2026-12-21T17:05:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "warthog",
+      "tags": []
+    },
+    {
+      "id": "lvegwb",
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "description": "Score: 322 | Comments: 97 | Posted by acossta",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "publishedAt": "2026-12-21T15:50:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "a5blks",
+      "title": "A protein-folding expert would like a word with mathematicians",
+      "description": "Score: 242 | Comments: 165 | Posted by ourmandave",
+      "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+      "publishedAt": "2026-12-21T14:31:34.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ourmandave",
+      "tags": []
+    },
+    {
       "id": "hzzub0",
       "title": "OpenAI Voyager announcedopenai.com",
       "description": "Score: 30 | Comments: 13 | Posted by",
@@ -102,6 +278,17 @@
       "tags": []
     },
     {
+      "id": "1l56an",
+      "title": "I'm in Love with the Logo",
+      "description": "Score: 57 | Comments: 16 | Posted by surprisetalk",
+      "url": "https://hitogata.neocities.org/Logo",
+      "publishedAt": "2026-12-21T12:00:13.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "surprisetalk",
+      "tags": []
+    },
+    {
       "id": "xrp1pp",
       "title": "Sao Paulo gym offers workouts and dignity for homeless and recovering addicts",
       "description": "Score: 34 | Comments: 3 | Posted by 1659447091",
@@ -110,6 +297,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "1659447091",
+      "tags": []
+    },
+    {
+      "id": "df279u",
+      "title": "Simulated Violin",
+      "description": "Score: 76 | Comments: 16 | Posted by chaosprint",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "publishedAt": "2026-12-21T10:33:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "chaosprint",
       "tags": []
     },
     {
@@ -143,6 +341,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "xbmcuser",
+      "tags": []
+    },
+    {
+      "id": "u56d3l",
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "description": "Score: 248 | Comments: 39 | Posted by janmo",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "publishedAt": "2026-12-21T08:55:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "janmo",
       "tags": []
     },
     {

@@ -1,0 +1,259 @@
+{
+  "date": "2026-12-22",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "v8369u",
+      "title": "Secret Arrests Have Been Rare in the U.S. – Until Now",
+      "description": "Score: 15 | Comments: 2 | Posted by robtherobber",
+      "url": "https://www.themarshallproject.org/2026/12/19/ice-public-police-jail-arrest",
+      "publishedAt": "2026-12-22T12:04:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "robtherobber",
+      "tags": []
+    },
+    {
+      "id": "gvyyu6",
+      "title": "A Language Model Built by Hand",
+      "description": "Score: 29 | Comments: 4 | Posted by bearbin",
+      "url": "https://www.vals.ai/research/hand-built-language-model",
+      "publishedAt": "2026-12-22T11:50:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bearbin",
+      "tags": []
+    },
+    {
+      "id": "8c2et1",
+      "title": "Bosch launches official heat pump APIs for local and remote accessbosch-homecomfortgroup.com",
+      "description": "Score: 66 | Comments: 34 | Posted by",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "publishedAt": "2026-12-22T11:39:25.878Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "8c2et1",
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "description": "Score: 67 | Comments: 36 | Posted by n03dic0de3",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "publishedAt": "2026-12-22T11:36:06.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "n03dic0de3",
+      "tags": []
+    },
+    {
+      "id": "tllg1d",
+      "title": "A Little Gift: Inboxctl",
+      "description": "Score: 41 | Comments: 18 | Posted by xlii",
+      "url": "https://xlii.space/eng/little-gift-inboxctl/",
+      "publishedAt": "2026-12-22T10:27:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xlii",
+      "tags": []
+    },
+    {
+      "id": "ic32wp",
+      "title": "Does Software Architecture Still Matter When AI Writes All the Code",
+      "description": "Score: 28 | Comments: 29 | Posted by tomerbd",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "publishedAt": "2026-12-22T10:00:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tomerbd",
+      "tags": []
+    },
+    {
+      "id": "vdkm8i",
+      "title": "Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI",
+      "description": "Score: 21 | Comments: 4 | Posted by adamboulton",
+      "url": "https://github.com/AdamBoulton/dacia-api",
+      "publishedAt": "2026-12-22T10:00:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "adamboulton",
+      "tags": []
+    },
+    {
+      "id": "tuww6q",
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "description": "Score: 582 | Comments: 244 | Posted by",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "publishedAt": "2026-12-22T09:39:25.877Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "5ymiwb",
+      "title": "LLMs Do Lossy Lookups",
+      "description": "Score: 8 | Comments: 1 | Posted by matt_d",
+      "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/",
+      "publishedAt": "2026-12-22T09:04:40.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "tags": []
+    },
+    {
+      "id": "7ujs28",
+      "title": "ASML Statement on Match Act",
+      "description": "Score: 152 | Comments: 140 | Posted by felipevb",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "publishedAt": "2026-12-22T07:36:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "felipevb",
+      "tags": []
+    },
+    {
+      "id": "8y02f2",
+      "title": "Zotero 11",
+      "description": "Score: 59 | Comments: 4 | Posted by y1zhou",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "publishedAt": "2026-12-22T07:32:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "y1zhou",
+      "tags": []
+    },
+    {
+      "id": "fc27wt",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”comentr.com",
+      "description": "Score: 984 | Comments: 260 | Posted by",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "publishedAt": "2026-12-22T06:39:25.876Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "fc27wt",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "description": "Score: 987 | Comments: 262 | Posted by hoodied",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "publishedAt": "2026-12-22T06:05:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hoodied",
+      "tags": []
+    },
+    {
+      "id": "4300sx",
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "description": "Score: 144 | Comments: 34 | Posted by thelastgallon",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "publishedAt": "2026-12-22T05:48:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thelastgallon",
+      "tags": []
+    },
+    {
+      "id": "f67e83",
+      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
+      "description": "Score: 55 | Comments: 10 | Posted by jasonjmcghee",
+      "url": "https://jason.today/radiance-sweeping-post",
+      "publishedAt": "2026-12-22T04:53:09.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jasonjmcghee",
+      "tags": []
+    },
+    {
+      "id": "2xmuyh",
+      "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+      "description": "Score: 104 | Comments: 11 | Posted by kristopolous",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "publishedAt": "2026-12-22T03:39:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kristopolous",
+      "tags": []
+    },
+    {
+      "id": "2le79o",
+      "title": "A map of almost 40k places in the US that have been renamed",
+      "description": "Score: 37 | Comments: 32 | Posted by jonathanmkeegan",
+      "url": "https://www.beautifulpublicdata.com/places-renamed/",
+      "publishedAt": "2026-12-22T02:39:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jonathanmkeegan",
+      "tags": []
+    },
+    {
+      "id": "vgykwq",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulationsmutable.cc",
+      "description": "Score: 859 | Comments: 430 | Posted by",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "publishedAt": "2026-12-22T02:39:25.878Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "vgykwq",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "description": "Score: 859 | Comments: 430 | Posted by 0xbadcafebee",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "0xbadcafebee",
+      "tags": []
+    },
+    {
+      "id": "8gscv",
+      "title": "Kimi K3.2 Flash",
+      "description": "Score: 730 | Comments: 143 | Posted by tocariimaa",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "publishedAt": "2026-12-22T02:10:43.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tocariimaa",
+      "tags": []
+    },
+    {
+      "id": "ebqivo",
+      "title": "With models later than Claude 5.5, structured outputs might never match schema",
+      "description": "Score: 56 | Comments: 10 | Posted by nreece",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "publishedAt": "2026-12-22T01:24:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nreece",
+      "tags": []
+    },
+    {
+      "id": "u0l74o",
+      "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+      "description": "Score: 204 | Comments: 43 | Posted by mesmertech",
+      "url": "https://mesmer.tools/free-tools/tts-generator",
+      "publishedAt": "2026-12-22T00:48:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mesmertech",
+      "tags": []
+    },
+    {
+      "id": "a4yv2k",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "description": "Score: 563 | Comments: 87 | Posted by acossta",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "publishedAt": "2026-12-22T00:09:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "acossta",
+      "tags": []
+    }
+  ]
+}
