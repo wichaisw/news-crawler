@@ -47,6 +47,17 @@
       "tags": []
     },
     {
+      "id": "mcu948",
+      "title": "Curling Particles – Procedural GPU Patterns",
+      "description": "Score: 17 | Comments: 0 | Posted by ibobev",
+      "url": "https://catlikecoding.com/godot/procedural-gpu-patterns/12-curling-particles/",
+      "publishedAt": "2026-12-21T23:23:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ibobev",
+      "tags": []
+    },
+    {
       "id": "63jthj",
       "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
       "description": "Score: 101 | Comments: 21 | Posted by aburan28",
@@ -55,6 +66,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "aburan28",
+      "tags": []
+    },
+    {
+      "id": "mk9fow",
+      "title": "New York governor vetoes threat to the open web",
+      "description": "Score: 476 | Comments: 119 | Posted by hn_acker",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "publishedAt": "2026-12-21T22:11:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hn_acker",
       "tags": []
     },
     {
@@ -168,6 +190,17 @@
       "tags": []
     },
     {
+      "id": "83pl33",
+      "title": "Next.js now supports Go route handlers",
+      "description": "Score: 54 | Comments: 20 | Posted by SwiftyBug",
+      "url": "https://nextjs.org/docs/app/api-reference/file-conventions/route-go",
+      "publishedAt": "2026-12-21T15:26:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "SwiftyBug",
+      "tags": []
+    },
+    {
       "id": "a5blks",
       "title": "A protein-folding expert would like a word with mathematicians",
       "description": "Score: 242 | Comments: 165 | Posted by ourmandave",
@@ -198,6 +231,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "thm",
+      "tags": []
+    },
+    {
+      "id": "rytatq",
+      "title": "Merkle Trees: One Key for Many Signatures (Hash-based signatures, part 2)",
+      "description": "Score: 32 | Comments: 2 | Posted by crispweed",
+      "url": "https://upcoder.com/24/merkle-trees-one-key-for-many-signatures/",
+      "publishedAt": "2026-12-21T13:45:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "crispweed",
       "tags": []
     },
     {
@@ -374,6 +418,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "el_io",
+      "tags": []
+    },
+    {
+      "id": "7x7ruk",
+      "title": "We're probably looking at the end of running “stable versions”",
+      "description": "Score: 103 | Comments: 70 | Posted by todsacerdoti",
+      "url": "https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore",
+      "publishedAt": "2026-12-21T03:05:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
       "tags": []
     },
     {

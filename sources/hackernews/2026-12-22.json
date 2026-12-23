@@ -3,6 +3,127 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "tw623n",
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "description": "Score: 153 | Comments: 75 | Posted by ENadyr",
+      "url": "https://tellviolet.com/",
+      "publishedAt": "2026-12-22T22:48:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ENadyr",
+      "tags": []
+    },
+    {
+      "id": "jwgbn1",
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "description": "Score: 369 | Comments: 104 | Posted by perks_12",
+      "url": "https://mistral.ai/pricing/",
+      "publishedAt": "2026-12-22T22:02:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "perks_12",
+      "tags": []
+    },
+    {
+      "id": "xl4tw8",
+      "title": "BOOX Picco",
+      "description": "Score: 130 | Comments: 96 | Posted by tosh",
+      "url": "https://shop.boox.com/products/picco",
+      "publishedAt": "2026-12-22T21:37:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "p98i28",
+      "title": "The Blood programming language",
+      "description": "Score: 535 | Comments: 270 | Posted by closetheloopdev",
+      "url": "https://github.com/anomalyco/blood",
+      "publishedAt": "2026-12-22T20:37:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "closetheloopdev",
+      "tags": []
+    },
+    {
+      "id": "whw7op",
+      "title": "Verified ZDR",
+      "description": "Score: 501 | Comments: 217 | Posted by Seattle3503",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "publishedAt": "2026-12-22T20:33:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Seattle3503",
+      "tags": []
+    },
+    {
+      "id": "aztjcj",
+      "title": "Anthropic's Crypto-Notes",
+      "description": "Score: 208 | Comments: 84 | Posted by madars",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "publishedAt": "2026-12-22T19:56:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "madars",
+      "tags": []
+    },
+    {
+      "id": "13eykr",
+      "title": "Google got Gemini back to the frontier",
+      "description": "Score: 454 | Comments: 231 | Posted by xnx",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "publishedAt": "2026-12-22T19:47:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "xnx",
+      "tags": []
+    },
+    {
+      "id": "572vti",
+      "title": "Starship Caught",
+      "description": "Score: 1562 | Comments: 833 | Posted by iamronaldo",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "publishedAt": "2026-12-22T19:46:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "iamronaldo",
+      "tags": []
+    },
+    {
+      "id": "dj7l6q",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "description": "Score: 1524 | Comments: 312 | Posted by notfried",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "publishedAt": "2026-12-22T15:58:09.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "notfried",
+      "tags": []
+    },
+    {
+      "id": "coldxb",
+      "title": "Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth",
+      "description": "Score: 49 | Comments: 13 | Posted by kirchhoff",
+      "url": "https://random.earth/",
+      "publishedAt": "2026-12-22T15:53:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kirchhoff",
+      "tags": []
+    },
+    {
+      "id": "qtkbrv",
+      "title": "Show HN: A benchmark for Libc string/memory functions",
+      "description": "Score: 29 | Comments: 0 | Posted by zX41ZdbW",
+      "url": "https://github.com/ClickHouse/libcBench",
+      "publishedAt": "2026-12-22T14:25:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zX41ZdbW",
+      "tags": []
+    },
+    {
       "id": "v8369u",
       "title": "Secret Arrests Have Been Rare in the U.S. – Until Now",
       "description": "Score: 15 | Comments: 2 | Posted by robtherobber",
@@ -44,6 +165,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "n03dic0de3",
+      "tags": []
+    },
+    {
+      "id": "uviarz",
+      "title": "WebAssembly components define a canonical ABI for cross-language values",
+      "description": "Score: 63 | Comments: 11 | Posted by vexel2951",
+      "url": "https://github.com/WebAssembly/component-model/blob/main/design/mvp/CanonicalABI.md",
+      "publishedAt": "2026-12-22T10:58:09.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vexel2951",
       "tags": []
     },
     {
@@ -220,6 +352,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "tocariimaa",
+      "tags": []
+    },
+    {
+      "id": "6u9xsb",
+      "title": "Bike Around NYC",
+      "description": "Score: 192 | Comments: 51 | Posted by madars",
+      "url": "https://bikenyc.netlify.app/",
+      "publishedAt": "2026-12-22T01:48:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "madars",
       "tags": []
     },
     {
