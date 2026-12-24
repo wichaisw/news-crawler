@@ -25,6 +25,17 @@
       "tags": []
     },
     {
+      "id": "qodouo",
+      "title": "Ugly (But Fast) Dot Product",
+      "description": "Score: 80 | Comments: 18 | Posted by goshtasb",
+      "url": "https://fedemagnani.github.io/llm/2026/12/07/ugly-but-fast-dot-product.html",
+      "publishedAt": "2026-12-22T21:57:43.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "goshtasb",
+      "tags": []
+    },
+    {
       "id": "xl4tw8",
       "title": "BOOX Picco",
       "description": "Score: 130 | Comments: 96 | Posted by tosh",
@@ -91,6 +102,39 @@
       "tags": []
     },
     {
+      "id": "22ou2i",
+      "title": "New Inkling Interaction Model",
+      "description": "Score: 119 | Comments: 22 | Posted by maxall4",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "publishedAt": "2026-12-22T19:03:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "maxall4",
+      "tags": []
+    },
+    {
+      "id": "3tjj6t",
+      "title": "The PalmPilot was a software wonderland–no app store required",
+      "description": "Score: 199 | Comments: 142 | Posted by rbanffy",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "publishedAt": "2026-12-22T17:40:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rbanffy",
+      "tags": []
+    },
+    {
+      "id": "bj2lip",
+      "title": "Beyond the camera bump – An interview with MetaOptics",
+      "description": "Score: 15 | Comments: 0 | Posted by ksec",
+      "url": "https://www.metaoptics.sg/news/beyond-the-camera-bump-an-interview-with-metaoptics",
+      "publishedAt": "2026-12-22T16:51:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ksec",
+      "tags": []
+    },
+    {
       "id": "dj7l6q",
       "title": "Mistral Discovery: Frontier AI in the hands of scientists",
       "description": "Score: 1524 | Comments: 312 | Posted by notfried",
@@ -110,6 +154,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "kirchhoff",
+      "tags": []
+    },
+    {
+      "id": "ll2i6b",
+      "title": "Deterministic GPU training and inference with integers instead of floats",
+      "description": "Score: 54 | Comments: 15 | Posted by sumbry",
+      "url": "https://github.com/dj-haley/nocklayer",
+      "publishedAt": "2026-12-22T15:01:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sumbry",
+      "tags": []
+    },
+    {
+      "id": "d8gnv0",
+      "title": "Coloring Call Stacks",
+      "description": "Score: 55 | Comments: 3 | Posted by kammerdiener",
+      "url": "https://kammerdienerb.github.io/blog/12-21-2026-coloring-call-stacks/12-21-2026-coloring-call-stacks.html",
+      "publishedAt": "2026-12-22T14:57:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kammerdiener",
       "tags": []
     },
     {
@@ -385,6 +451,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "mesmertech",
+      "tags": []
+    },
+    {
+      "id": "ibio9r",
+      "title": "We are entering the software singularity",
+      "description": "Score: 777 | Comments: 1128 | Posted by carnevalem",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "publishedAt": "2026-12-22T00:22:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "carnevalem",
       "tags": []
     },
     {

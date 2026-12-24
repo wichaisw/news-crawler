@@ -3,6 +3,182 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "l1qwmr",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "description": "Score: 537 | Comments: 258 | Posted by seizethecheese",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "publishedAt": "2026-12-23T23:53:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "seizethecheese",
+      "tags": []
+    },
+    {
+      "id": "r0a3nj",
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "description": "Score: 404 | Comments: 142 | Posted by gmays",
+      "url": "https://devin.ai/blog/neon-vs-opus",
+      "publishedAt": "2026-12-23T23:51:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gmays",
+      "tags": []
+    },
+    {
+      "id": "92g6eh",
+      "title": "Ono-Sendai Model 7",
+      "description": "Score: 70 | Comments: 30 | Posted by adrianhon",
+      "url": "https://runbeyondreality.com/",
+      "publishedAt": "2026-12-23T23:06:06.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "adrianhon",
+      "tags": []
+    },
+    {
+      "id": "wae2ep",
+      "title": "The Tragedy of WebRTC",
+      "description": "Score: 146 | Comments: 54 | Posted by Sean-Der",
+      "url": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "publishedAt": "2026-12-23T22:12:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Sean-Der",
+      "tags": []
+    },
+    {
+      "id": "b3z8q7",
+      "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
+      "description": "Score: 232 | Comments: 126 | Posted by pavel_lishin",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+      "publishedAt": "2026-12-23T21:18:15.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pavel_lishin",
+      "tags": []
+    },
+    {
+      "id": "gcry68",
+      "title": "Exercise does not cause atrial fibrillation in men, new research suggests",
+      "description": "Score: 143 | Comments: 55 | Posted by PaulHoule",
+      "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/",
+      "publishedAt": "2026-12-23T21:04:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "PaulHoule",
+      "tags": []
+    },
+    {
+      "id": "l76mi4",
+      "title": "Paged Out Issue #10 [pdf]",
+      "description": "Score: 274 | Comments: 27 | Posted by todsacerdoti",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+      "publishedAt": "2026-12-23T20:57:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "kl3ggz",
+      "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
+      "description": "Score: 124 | Comments: 26 | Posted by csheehan10",
+      "url": "https://hexagonmath.org/2612.06298v1",
+      "publishedAt": "2026-12-23T20:45:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "csheehan10",
+      "tags": []
+    },
+    {
+      "id": "o5uubr",
+      "title": "Perplexity for Engineering",
+      "description": "Score: 86 | Comments: 38 | Posted by gmays",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "publishedAt": "2026-12-23T20:41:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gmays",
+      "tags": []
+    },
+    {
+      "id": "ocn0l5",
+      "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+      "description": "Score: 203 | Comments: 49 | Posted by hasheddan",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "publishedAt": "2026-12-23T20:02:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hasheddan",
+      "tags": []
+    },
+    {
+      "id": "ikg3v",
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "description": "Score: 191 | Comments: 90 | Posted by rtam07",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "publishedAt": "2026-12-23T19:56:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rtam07",
+      "tags": []
+    },
+    {
+      "id": "mb0w8h",
+      "title": "What happened to SkyMall's IP addresses?",
+      "description": "Score: 179 | Comments: 63 | Posted by todsacerdoti",
+      "url": "https://quin.fyi/posts/skymall.html",
+      "publishedAt": "2026-12-23T17:58:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "4gasll",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "description": "Score: 458 | Comments: 213 | Posted by hubraumhugo",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hubraumhugo",
+      "tags": []
+    },
+    {
+      "id": "r16upr",
+      "title": "Shellvetica",
+      "description": "Score: 1188 | Comments: 157 | Posted by samwho",
+      "url": "https://eieio.games/shellvetica/",
+      "publishedAt": "2026-12-23T17:13:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "samwho",
+      "tags": []
+    },
+    {
+      "id": "vojh6n",
+      "title": "Beating optimized CUDA with ordinary Rust",
+      "description": "Score: 383 | Comments: 144 | Posted by solaarphunk",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "publishedAt": "2026-12-23T16:29:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "solaarphunk",
+      "tags": []
+    },
+    {
+      "id": "c50ndp",
+      "title": "Projecting on Blankness about Death",
+      "description": "Score: 6 | Comments: 1 | Posted by robtherobber",
+      "url": "https://www.oaklandreviewofbooks.org/projecting-on-blankness-about-death/",
+      "publishedAt": "2026-12-23T14:13:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "robtherobber",
+      "tags": []
+    },
+    {
       "id": "8wraye",
       "title": "Pornhub is in default on debt, former owner set to take it back",
       "description": "Score: 6 | Comments: 1 | Posted by ilamont",
@@ -22,6 +198,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "sohkamyung",
+      "tags": []
+    },
+    {
+      "id": "k2x5s4",
+      "title": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point",
+      "description": "Score: 66 | Comments: 44 | Posted by ColinWright",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "publishedAt": "2026-12-23T12:35:09.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ColinWright",
       "tags": []
     },
     {
@@ -245,6 +432,17 @@
       "tags": []
     },
     {
+      "id": "lub5kq",
+      "title": "A (Long) Peek into Reinforcement Learning (2018)",
+      "description": "Score: 4 | Comments: 0 | Posted by shenli3514",
+      "url": "https://lilianweng.github.io/posts/2018-02-19-rl-overview/",
+      "publishedAt": "2026-12-23T05:58:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "shenli3514",
+      "tags": []
+    },
+    {
       "id": "ridsc0",
       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualizationgithub.com/utmapp",
       "description": "Score: 250 | Comments: 23 | Posted by",
@@ -264,6 +462,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "BOOSTERHIDROGEN",
+      "tags": []
+    },
+    {
+      "id": "tj0fu8",
+      "title": "Phantom of Heilbronn",
+      "description": "Score: 34 | Comments: 9 | Posted by gradus_ad",
+      "url": "https://en.wikipedia.org/wiki/Phantom_of_Heilbronn",
+      "publishedAt": "2026-12-23T04:22:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gradus_ad",
       "tags": []
     },
     {
@@ -297,6 +506,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Gronnfalk",
+      "tags": []
+    },
+    {
+      "id": "nqatpr",
+      "title": "ChromaType: Syntax Highlighting Baked into the Font",
+      "description": "Score: 84 | Comments: 7 | Posted by paulirish",
+      "url": "https://paulirish.github.io/chromatype/",
+      "publishedAt": "2026-12-23T00:25:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "paulirish",
       "tags": []
     },
     {
