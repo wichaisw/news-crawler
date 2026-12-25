@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-25",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "gx8cbo",
+      "title": "Opus disagreed with my decisions changed my project and lied about it",
+      "description": "Score: 32 | Comments: 4 | Posted by kyzo",
+      "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+      "publishedAt": "2026-12-25T12:45:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kyzo",
+      "tags": []
+    },
+    {
+      "id": "9wvpc",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missileyle.fi",
+      "description": "Score: 211 | Comments: 162 | Posted by",
+      "url": "https://yle.fi/a/74-20264001",
+      "publishedAt": "2026-12-25T12:15:46.306Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "ri7507",
+      "title": "Show HN: Open-source Pixel Art games harnesspixelart.studio",
+      "description": "Score: 25 | Comments: 13 | Posted by",
+      "url": "https://pixelart.studio/",
+      "publishedAt": "2026-12-25T12:15:46.306Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "9wvpc",
+      "title": "Object shot down by Finland \"highly likely\" a Russian cruise missile",
+      "description": "Score: 211 | Comments: 162 | Posted by Sami_Lehtinen",
+      "url": "https://yle.fi/a/74-20264001",
+      "publishedAt": "2026-12-25T11:44:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Sami_Lehtinen",
+      "tags": []
+    },
+    {
+      "id": "371wdg",
+      "title": "Oil prices to fall in 2027 as Middle East exports return",
+      "description": "Score: 7 | Comments: 0 | Posted by tosh",
+      "url": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294",
+      "publishedAt": "2026-12-25T11:42:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "o83d8h",
+      "title": "Trying Nuance Audio's Glasses",
+      "description": "Score: 6 | Comments: 0 | Posted by edent",
+      "url": "https://www.bentasker.co.uk/posts/blog/general/trying-nuance-audio-glasses.html",
+      "publishedAt": "2026-12-25T11:39:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "edent",
+      "tags": []
+    },
+    {
+      "id": "ri7507",
+      "title": "Show HN: Open-source Pixel Art games harness",
+      "description": "Score: 25 | Comments: 13 | Posted by legocoder",
+      "url": "https://pixelart.studio/",
+      "publishedAt": "2026-12-25T11:34:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "legocoder",
+      "tags": []
+    },
+    {
+      "id": "35l5bi",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "description": "Score: 9 | Comments: 0 | Posted by frostbyte64",
+      "url": "https://japan.kfc.co.jp/news_release/8208",
+      "publishedAt": "2026-12-25T11:12:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "frostbyte64",
+      "tags": []
+    },
+    {
+      "id": "qipsoe",
+      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
+      "description": "Score: 57 | Comments: 35 | Posted by kermatt",
+      "url": "https://regolith-desktop.com/",
+      "publishedAt": "2026-12-25T06:44:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kermatt",
+      "tags": []
+    },
+    {
+      "id": "oki0t8",
+      "title": "Evenlab, a new color space",
+      "description": "Score: 72 | Comments: 22 | Posted by hn-aarvin",
+      "url": "https://meetevenlab.vercel.app/",
+      "publishedAt": "2026-12-25T05:54:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hn-aarvin",
+      "tags": []
+    },
+    {
+      "id": "1snqqh",
+      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+      "description": "Score: 916 | Comments: 301 | Posted by pr337h4m",
+      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+      "publishedAt": "2026-12-25T05:34:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pr337h4m",
+      "tags": []
+    },
+    {
+      "id": "ou326",
+      "title": "Windows 3.1 source code from OS/2 leaked",
+      "description": "Score: 124 | Comments: 31 | Posted by khangaroo",
+      "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+      "publishedAt": "2026-12-25T04:43:34.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "khangaroo",
+      "tags": []
+    },
+    {
+      "id": "t6oqw5",
+      "title": "Broadcom WPS RCE Exploit to the Askey RTF3505VW (Movistar)",
+      "description": "Score: 25 | Comments: 1 | Posted by Ionavel",
+      "url": "https://github.com/Ionavel/WPSplinter-askey",
+      "publishedAt": "2026-12-25T03:09:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Ionavel",
+      "tags": []
+    },
+    {
+      "id": "p078nm",
+      "title": "Anacron was backdoored, what now",
+      "description": "Score: 125 | Comments: 85 | Posted by todsacerdoti",
+      "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "publishedAt": "2026-12-25T03:05:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "vl0grm",
+      "title": "What's New in Ruby 4.1",
+      "description": "Score: 208 | Comments: 77 | Posted by nithinbekal",
+      "url": "https://nithinbekal.com/posts/ruby-4-1/",
+      "publishedAt": "2026-12-25T02:58:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nithinbekal",
+      "tags": []
+    },
+    {
+      "id": "rbat3l",
+      "title": "Zerotier Data Security Incident",
+      "description": "Score: 146 | Comments: 57 | Posted by deepspace",
+      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+      "publishedAt": "2026-12-25T02:49:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "deepspace",
+      "tags": []
+    },
+    {
+      "id": "9fii7w",
+      "title": "Meta's legal exposure for spammy ads isn't going away quickly",
+      "description": "Score: 93 | Comments: 23 | Posted by hn_acker",
+      "url": "https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm",
+      "publishedAt": "2026-12-25T01:04:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hn_acker",
+      "tags": []
+    }
+  ]
+}
