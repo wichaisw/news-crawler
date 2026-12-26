@@ -3,6 +3,270 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "m85pxq",
+      "title": "Evil Attractor States in LLMs",
+      "description": "Score: 221 | Comments: 139 | Posted by crab2",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "publishedAt": "2026-12-25T23:17:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "crab2",
+      "tags": []
+    },
+    {
+      "id": "nvz8iy",
+      "title": "150 Years of the Telephone",
+      "description": "Score: 112 | Comments: 35 | Posted by sohkamyung",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "publishedAt": "2026-12-25T22:34:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sohkamyung",
+      "tags": []
+    },
+    {
+      "id": "7ol21",
+      "title": "End of an Era",
+      "description": "Score: 536 | Comments: 474 | Posted by czottmann",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "publishedAt": "2026-12-25T21:29:57.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "czottmann",
+      "tags": []
+    },
+    {
+      "id": "ts6jgo",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "description": "Score: 468 | Comments: 709 | Posted by",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "publishedAt": "2026-12-25T20:36:43.172Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "p212l9",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "description": "Score: 194 | Comments: 122 | Posted by aiNohY6g",
+      "url": "https://github.com/daedlock/hyperbox",
+      "publishedAt": "2026-12-25T20:26:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aiNohY6g",
+      "tags": []
+    },
+    {
+      "id": "1qyhfv",
+      "title": "I Built a Ruby Compiler",
+      "description": "Score: 163 | Comments: 95 | Posted by azhenley",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "publishedAt": "2026-12-25T20:05:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "azhenley",
+      "tags": []
+    },
+    {
+      "id": "ctk59z",
+      "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+      "description": "Score: 408 | Comments: 262 | Posted by enraged_camel",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "publishedAt": "2026-12-25T19:58:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "enraged_camel",
+      "tags": []
+    },
+    {
+      "id": "5mgs9a",
+      "title": "Hy4.1 Flash",
+      "description": "Score: 180 | Comments: 51 | Posted by tosh",
+      "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+      "publishedAt": "2026-12-25T19:50:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "t7c86",
+      "title": "Freenet 1.0freenet.org",
+      "description": "Score: 1220 | Comments: 424 | Posted by",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "publishedAt": "2026-12-25T18:36:43.170Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "50arx5",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "description": "Score: 190 | Comments: 23 | Posted by tosh",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "htwvns",
+      "title": "Challenging projects every programmer should try (2019)",
+      "description": "Score: 215 | Comments: 100 | Posted by azhenley",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "publishedAt": "2026-12-25T18:26:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "azhenley",
+      "tags": []
+    },
+    {
+      "id": "t7c86",
+      "title": "Freenet 1.0",
+      "description": "Score: 1221 | Comments: 424 | Posted by theanonymousone",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "theanonymousone",
+      "tags": []
+    },
+    {
+      "id": "6fx7bs",
+      "title": "What makes a quantum programming language?",
+      "description": "Score: 55 | Comments: 10 | Posted by todsacerdoti",
+      "url": "https://abhamra.com/blog/what-makes-a-quantum-pl/",
+      "publishedAt": "2026-12-25T17:59:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "lgdjyk",
+      "title": "World's largest telescope dome perform its first half-turn",
+      "description": "Score: 135 | Comments: 64 | Posted by Tomte",
+      "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+      "publishedAt": "2026-12-25T17:57:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Tomte",
+      "tags": []
+    },
+    {
+      "id": "ulkxmz",
+      "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+      "description": "Score: 83 | Comments: 11 | Posted by johnnysilicio",
+      "url": "https://github.com/italianconcerto/roguelm",
+      "publishedAt": "2026-12-25T17:48:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "johnnysilicio",
+      "tags": []
+    },
+    {
+      "id": "sll412",
+      "title": "Leonard Bernstein – What is a Melody? [video]",
+      "description": "Score: 136 | Comments: 16 | Posted by thunderbong",
+      "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+      "publishedAt": "2026-12-25T17:44:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thunderbong",
+      "tags": []
+    },
+    {
+      "id": "b0zluz",
+      "title": "How Google builds a data center supply chain AI platform with ADK and MCP",
+      "description": "Score: 73 | Comments: 6 | Posted by saikatsg",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "publishedAt": "2026-12-25T17:35:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "saikatsg",
+      "tags": []
+    },
+    {
+      "id": "nqqpwk",
+      "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+      "description": "Score: 85 | Comments: 23 | Posted by watersb1323",
+      "url": "https://rejigged.app/",
+      "publishedAt": "2026-12-25T16:49:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "watersb1323",
+      "tags": []
+    },
+    {
+      "id": "mtsquv",
+      "title": "Inference Cooperative",
+      "description": "Score: 388 | Comments: 134 | Posted by ntnsndr",
+      "url": "https://docs.inference.coop/",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ntnsndr",
+      "tags": []
+    },
+    {
+      "id": "yncf0w",
+      "title": "Found a backdoor on my NixOS laptop",
+      "description": "Score: 610 | Comments: 483 | Posted by aendruk",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "publishedAt": "2026-12-25T14:59:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aendruk",
+      "tags": []
+    },
+    {
+      "id": "z7d1yg",
+      "title": "Post-Millennium Problem 1",
+      "description": "Score: 156 | Comments: 64 | Posted by lokicik",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "publishedAt": "2026-12-25T14:11:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lokicik",
+      "tags": []
+    },
+    {
+      "id": "helvbf",
+      "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "description": "Score: 197 | Comments: 65 | Posted by vegetable",
+      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "publishedAt": "2026-12-25T14:05:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vegetable",
+      "tags": []
+    },
+    {
+      "id": "dab68a",
+      "title": "A programmable 3D Christmas tree with 1000 lights inspired by Matt Parker",
+      "description": "Score: 53 | Comments: 6 | Posted by filips123",
+      "url": "https://progklub.si/news/programmable-christmas-tree/",
+      "publishedAt": "2026-12-25T13:50:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "filips123",
+      "tags": []
+    },
+    {
+      "id": "pricsi",
+      "title": "The Grug Brained Developer (2022)",
+      "description": "Score: 681 | Comments: 210 | Posted by tosh",
+      "url": "https://grugbrain.dev/",
+      "publishedAt": "2026-12-25T13:35:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "tosh",
+      "tags": []
+    },
+    {
       "id": "gx8cbo",
       "title": "Opus disagreed with my decisions changed my project and lied about it",
       "description": "Score: 32 | Comments: 4 | Posted by kyzo",
@@ -33,6 +297,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "kmds89",
+      "title": "The Teletext Museum",
+      "description": "Score: 77 | Comments: 24 | Posted by reqo",
+      "url": "https://teletext.mb21.co.uk/",
+      "publishedAt": "2026-12-25T12:03:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "reqo",
       "tags": []
     },
     {
@@ -91,6 +366,28 @@
       "tags": []
     },
     {
+      "id": "i6b1l5",
+      "title": "A V.92 software modem that connects to real modems, plus the BBS",
+      "description": "Score: 90 | Comments: 18 | Posted by rmoriz",
+      "url": "https://github.com/D-Modem",
+      "publishedAt": "2026-12-25T10:52:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rmoriz",
+      "tags": []
+    },
+    {
+      "id": "qasdf1",
+      "title": "C-Portify: USB-B to USB-C conversion kit",
+      "description": "Score: 232 | Comments: 73 | Posted by CTOSian",
+      "url": "https://github.com/1c3d1v3r/C-Portify",
+      "publishedAt": "2026-12-25T09:12:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "CTOSian",
+      "tags": []
+    },
+    {
       "id": "qipsoe",
       "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
       "description": "Score: 57 | Comments: 35 | Posted by kermatt",
@@ -132,6 +429,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "khangaroo",
+      "tags": []
+    },
+    {
+      "id": "mm5xjs",
+      "title": "A proposal for a new KDE design system",
+      "description": "Score: 258 | Comments: 127 | Posted by luyu_wu",
+      "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "publishedAt": "2026-12-25T04:38:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "luyu_wu",
       "tags": []
     },
     {
