@@ -36,6 +36,17 @@
       "tags": []
     },
     {
+      "id": "xr8uxh",
+      "title": "Roughly Here: Finds where you are from network delay alone",
+      "description": "Score: 327 | Comments: 136 | Posted by theanonymousone",
+      "url": "https://roughlyhere.com/",
+      "publishedAt": "2026-12-25T20:55:43.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "theanonymousone",
+      "tags": []
+    },
+    {
       "id": "ts6jgo",
       "title": "Ask HN: What fiction books have you been reading in 2026?",
       "description": "Score: 468 | Comments: 709 | Posted by",
@@ -88,6 +99,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "tosh",
+      "tags": []
+    },
+    {
+      "id": "z5oc90",
+      "title": "CosyAI: Cooperative Self-Hosting",
+      "description": "Score: 150 | Comments: 43 | Posted by layer8",
+      "url": "https://cosyai.org/cooperative-self-hosting/",
+      "publishedAt": "2026-12-25T19:23:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "layer8",
+      "tags": []
+    },
+    {
+      "id": "mp4css",
+      "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
+      "description": "Score: 189 | Comments: 46 | Posted by ejboy",
+      "url": "https://github.com/bazelbuild/bazel/issues/32824",
+      "publishedAt": "2026-12-25T19:02:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ejboy",
       "tags": []
     },
     {
@@ -388,6 +421,17 @@
       "tags": []
     },
     {
+      "id": "68qslx",
+      "title": "Rethinking the Linux desktop as a terminal multiplexer",
+      "description": "Score: 85 | Comments: 37 | Posted by orhunp",
+      "url": "https://ratspace.io/",
+      "publishedAt": "2026-12-25T08:42:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "orhunp",
+      "tags": []
+    },
+    {
       "id": "qipsoe",
       "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
       "description": "Score: 57 | Comments: 35 | Posted by kermatt",
@@ -495,6 +539,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "hn_acker",
+      "tags": []
+    },
+    {
+      "id": "l1zx3n",
+      "title": "ClassicTraffic – traffic camera timelapses from across the United States",
+      "description": "Score: 8 | Comments: 0 | Posted by classictraffic",
+      "url": "https://classictraffic.fyi/",
+      "publishedAt": "2026-12-25T00:23:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "classictraffic",
       "tags": []
     }
   ]

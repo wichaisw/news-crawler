@@ -3,6 +3,127 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "2cirtl",
+      "title": "The Art of the Holzhausen",
+      "description": "Score: 61 | Comments: 15 | Posted by flannery",
+      "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+      "publishedAt": "2026-12-26T23:19:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "flannery",
+      "tags": []
+    },
+    {
+      "id": "ht3vp5",
+      "title": "State of Obsidian 2026",
+      "description": "Score: 180 | Comments: 97 | Posted by kepano",
+      "url": "https://obsidian.md/2026/",
+      "publishedAt": "2026-12-26T21:54:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kepano",
+      "tags": []
+    },
+    {
+      "id": "2k5uwi",
+      "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+      "description": "Score: 179 | Comments: 42 | Posted by dguard",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "publishedAt": "2026-12-26T21:18:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dguard",
+      "tags": []
+    },
+    {
+      "id": "o0jee0",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "description": "Score: 205 | Comments: 62 | Posted by rdmuser",
+      "url": "https://ukpirateradio.co.uk/",
+      "publishedAt": "2026-12-26T20:44:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rdmuser",
+      "tags": []
+    },
+    {
+      "id": "alk896",
+      "title": "C/C++: Faster Than Light Compiler",
+      "description": "Score: 181 | Comments: 158 | Posted by magoghm",
+      "url": "https://rysana.com/ftlc",
+      "publishedAt": "2026-12-26T20:23:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "magoghm",
+      "tags": []
+    },
+    {
+      "id": "csrvd3",
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "description": "Score: 382 | Comments: 30 | Posted by ndr",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "publishedAt": "2026-12-26T20:01:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ndr",
+      "tags": []
+    },
+    {
+      "id": "wc1u9j",
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "description": "Score: 207 | Comments: 86 | Posted by acossta",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "publishedAt": "2026-12-26T17:35:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "dgb3sb",
+      "title": "My blog does not have DNSSEC any more",
+      "description": "Score: 100 | Comments: 71 | Posted by ndr",
+      "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+      "publishedAt": "2026-12-26T16:48:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ndr",
+      "tags": []
+    },
+    {
+      "id": "c4ubkr",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "description": "Score: 1079 | Comments: 422 | Posted by ksec",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "publishedAt": "2026-12-26T16:19:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ksec",
+      "tags": []
+    },
+    {
+      "id": "6rh5rr",
+      "title": "How BART (Balanced Routing Tables) works",
+      "description": "Score: 52 | Comments: 27 | Posted by todsacerdoti",
+      "url": "https://gaissmai.github.io/bart/",
+      "publishedAt": "2026-12-26T16:00:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "vteuq6",
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "description": "Score: 414 | Comments: 419 | Posted by JohnHammersley",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "publishedAt": "2026-12-26T14:51:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "JohnHammersley",
+      "tags": []
+    },
+    {
       "id": "so7tve",
       "title": "London's facial recognition cameras blur the lines between security and privacy",
       "description": "Score: 41 | Comments: 14 | Posted by cisc",
@@ -55,6 +176,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "dankamongmen",
+      "tags": []
+    },
+    {
+      "id": "q0iqwm",
+      "title": "Moonotype: A font that runs Lua",
+      "description": "Score: 103 | Comments: 17 | Posted by namjh",
+      "url": "https://moonotype.jross.dev/",
+      "publishedAt": "2026-12-26T08:22:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "namjh",
       "tags": []
     },
     {
@@ -124,6 +256,17 @@
       "tags": []
     },
     {
+      "id": "i09sj6",
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "description": "Score: 240 | Comments: 71 | Posted by geox",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "publishedAt": "2026-12-26T06:07:48.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "geox",
+      "tags": []
+    },
+    {
       "id": "9mf00e",
       "title": "OpenPOL: An open project to build an AI that belongs to everyone",
       "description": "Score: 8 | Comments: 1 | Posted by lume-opeonpol",
@@ -176,6 +319,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "exploraz",
+      "tags": []
+    },
+    {
+      "id": "5f20jv",
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "description": "Score: 330 | Comments: 77 | Posted by geox",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "publishedAt": "2026-12-26T00:31:37.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "geox",
       "tags": []
     },
     {
