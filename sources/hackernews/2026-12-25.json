@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "43kl8d",
+      "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+      "description": "Score: 3 | Comments: 0 | Posted by Kerrick",
+      "url": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+      "publishedAt": "2026-12-25T23:54:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Kerrick",
+      "tags": []
+    },
+    {
       "id": "m85pxq",
       "title": "Evil Attractor States in LLMs",
       "description": "Score: 221 | Comments: 139 | Posted by crab2",
@@ -22,6 +33,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "sohkamyung",
+      "tags": []
+    },
+    {
+      "id": "mu2ce5",
+      "title": "Fsend – Computer-to-computer file transfer",
+      "description": "Score: 41 | Comments: 24 | Posted by rickcarlino",
+      "url": "https://github.com/polius/fsend",
+      "publishedAt": "2026-12-25T21:47:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rickcarlino",
       "tags": []
     },
     {
@@ -242,6 +264,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "ntnsndr",
+      "tags": []
+    },
+    {
+      "id": "6dmkue",
+      "title": "Simulating audio effects with SPICE (2013)",
+      "description": "Score: 12 | Comments: 2 | Posted by _Microft",
+      "url": "https://hforsten.com/simulating-audio-effects-with-spice.html",
+      "publishedAt": "2026-12-25T15:44:31.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "_Microft",
+      "tags": []
+    },
+    {
+      "id": "u1vwi8",
+      "title": "Got a New Phone? Here's How to Melt Your Old One with Thermite",
+      "description": "Score: 24 | Comments: 15 | Posted by zdw",
+      "url": "https://theintercept.com/2026/12/25/how-to-erase-data-destroy-old-phone/",
+      "publishedAt": "2026-12-25T15:34:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
       "tags": []
     },
     {
@@ -528,6 +572,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "deepspace",
+      "tags": []
+    },
+    {
+      "id": "f5aj3i",
+      "title": "Everything I know about arithmetic tensor geometry",
+      "description": "Score: 192 | Comments: 51 | Posted by u1hcw9nx",
+      "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+      "publishedAt": "2026-12-25T02:05:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "u1hcw9nx",
       "tags": []
     },
     {

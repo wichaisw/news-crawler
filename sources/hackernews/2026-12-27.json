@@ -3,6 +3,72 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "2tf2m1",
+      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "description": "Score: 524 | Comments: 368 | Posted by rot33",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "publishedAt": "2026-12-27T23:05:55.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rot33",
+      "tags": []
+    },
+    {
+      "id": "yfenlj",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "description": "Score: 621 | Comments: 106 | Posted by matthewmatthew",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "publishedAt": "2026-12-27T16:51:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matthewmatthew",
+      "tags": []
+    },
+    {
+      "id": "nl1079",
+      "title": "Model_Citizens: 40th Chaos Communication Congress",
+      "description": "Score: 286 | Comments: 132 | Posted by sebastian_z",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "publishedAt": "2026-12-27T15:05:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sebastian_z",
+      "tags": []
+    },
+    {
+      "id": "buq7aw",
+      "title": "Pulling up the ladder, locking down the future",
+      "description": "Score: 1586 | Comments: 659 | Posted by joshstrange",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "publishedAt": "2026-12-27T15:02:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "joshstrange",
+      "tags": []
+    },
+    {
+      "id": "en7tt4",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "description": "Score: 416 | Comments: 87 | Posted by _mpn_",
+      "url": "https://tinyapps.org/",
+      "publishedAt": "2026-12-27T13:45:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "_mpn_",
+      "tags": []
+    },
+    {
+      "id": "j01341",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "description": "Score: 423 | Comments: 329 | Posted by acossta",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "publishedAt": "2026-12-27T13:29:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "acossta",
+      "tags": []
+    },
+    {
       "id": "khwkhc",
       "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)iacr.org",
       "description": "Score: 99 | Comments: 26 | Posted by",
@@ -40,6 +106,17 @@
       "title": "He was one of the World's most wanted men. So he bought a west African country",
       "description": "Score: 5 | Comments: 0 | Posted by bryanrasmussen",
       "url": "https://unwall.app/www.economist.com/interactive/1843/2026/09/18/cocaine-trafficking-sierra-leone",
+      "publishedAt": "2026-12-27T10:48:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bryanrasmussen",
+      "tags": []
+    },
+    {
+      "id": "t2pkfq",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "description": "Score: 373 | Comments: 193 | Posted by bryanrasmussen",
+      "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
       "publishedAt": "2026-12-27T10:48:46.000Z",
       "source": "hackernews",
       "sourceName": "Hacker News",
