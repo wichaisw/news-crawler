@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-29",
+  "source": "theverge",
+  "articles": [
+    {
+      "id": "pkk8s",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "description": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there [&#8230;]",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Brad Bourque",
+      "tags": []
+    },
+    {
+      "id": "9kkd50",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "description": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously [&#8230;]",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Allison Johnson",
+      "tags": []
+    },
+    {
+      "id": "vfftn3",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it [&#8230;]",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Jess Weatherbed",
+      "tags": []
+    },
+    {
+      "id": "rah02v",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "description": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Allison Johnson",
+      "tags": []
+    },
+    {
+      "id": "cm0wru",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "description": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech [&#8230;]",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Lauren Feiner",
+      "tags": []
+    },
+    {
+      "id": "gvj2tc",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "description": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging [&#8230;]",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Meredith HaggertyAndrew WebsterCharles Pulliam-MooreMarina Galperina",
+      "tags": []
+    },
+    {
+      "id": "7ocfpg",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and [&#8230;]",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "publishedAt": "2026-12-29T11:11:29.000Z",
+      "source": "theverge",
+      "sourceName": "The Verge",
+      "author": "Jess Weatherbed",
+      "tags": []
+    }
+  ]
+}

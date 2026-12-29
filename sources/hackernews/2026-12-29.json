@@ -1,0 +1,215 @@
+{
+  "date": "2026-12-29",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "qbqhlt",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "description": "Score: 113 | Comments: 51 | Posted by acossta",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "ec5utt",
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "description": "Score: 52 | Comments: 6 | Posted by hedgehog0",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "publishedAt": "2026-12-29T13:22:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hedgehog0",
+      "tags": []
+    },
+    {
+      "id": "rdhtho",
+      "title": "Langlands reciprocity for GLₙ over number fields and Grand Riemann Hypothesis",
+      "description": "Score: 69 | Comments: 22 | Posted by eab-",
+      "url": "https://github.com/constantterm/gln",
+      "publishedAt": "2026-12-29T11:58:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "eab-",
+      "tags": []
+    },
+    {
+      "id": "m0z1w1",
+      "title": "Terry A. Davis",
+      "description": "Score: 21 | Comments: 5 | Posted by Purplestein",
+      "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+      "publishedAt": "2026-12-29T11:56:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Purplestein",
+      "tags": []
+    },
+    {
+      "id": "4won5n",
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "description": "Score: 337 | Comments: 196 | Posted by g0xA52A2A",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "publishedAt": "2026-12-29T11:37:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "g0xA52A2A",
+      "tags": []
+    },
+    {
+      "id": "qky2wj",
+      "title": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science",
+      "description": "Score: 7 | Comments: 0 | Posted by jayhoon",
+      "url": "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+      "publishedAt": "2026-12-29T11:25:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jayhoon",
+      "tags": []
+    },
+    {
+      "id": "7ocfpg",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "description": "Score: 260 | Comments: 97 | Posted by frabjoused",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "frabjoused",
+      "tags": []
+    },
+    {
+      "id": "97dsrl",
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "description": "Score: 145 | Comments: 41 | Posted by vincengomes",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "publishedAt": "2026-12-29T10:54:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "vincengomes",
+      "tags": []
+    },
+    {
+      "id": "w3i92e",
+      "title": "Anthropic has lost the plot",
+      "description": "Score: 50 | Comments: 5 | Posted by Anon84",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "publishedAt": "2026-12-29T10:49:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anon84",
+      "tags": []
+    },
+    {
+      "id": "m0jppu",
+      "title": "Weight-loss drugs could slow ageing process, say scientists",
+      "description": "Score: 42 | Comments: 37 | Posted by giuliomagnifico",
+      "url": "https://www.theguardian.com/science/2026/dec/28/weight-loss-drugs-could-slow-ageing-process-say-scientists",
+      "publishedAt": "2026-12-29T10:28:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "giuliomagnifico",
+      "tags": []
+    },
+    {
+      "id": "44u0iw",
+      "title": "rm -rf /usr (2011)",
+      "description": "Score: 133 | Comments: 62 | Posted by frostbyte64",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "publishedAt": "2026-12-29T05:28:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "frostbyte64",
+      "tags": []
+    },
+    {
+      "id": "2d5bw8",
+      "title": "32Silicon – Run 32-bit Mac apps on Apple Silicon without Rosetta",
+      "description": "Score: 54 | Comments: 18 | Posted by Diraan",
+      "url": "https://github.com/JacksonDam/32Silicon",
+      "publishedAt": "2026-12-29T05:21:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Diraan",
+      "tags": []
+    },
+    {
+      "id": "nbhg6h",
+      "title": "Every \"rogue AI\" incident was prompted to go rogue",
+      "description": "Score: 400 | Comments: 203 | Posted by razorbeamz",
+      "url": "https://emeraldbook.org/news/dec-2526-2/",
+      "publishedAt": "2026-12-29T04:13:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "razorbeamz",
+      "tags": []
+    },
+    {
+      "id": "uarc62",
+      "title": "Gratitude in the Time of Private Equity",
+      "description": "Score: 131 | Comments: 57 | Posted by zdw",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "publishedAt": "2026-12-29T03:48:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
+      "tags": []
+    },
+    {
+      "id": "nxsmrj",
+      "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
+      "description": "Score: 71 | Comments: 20 | Posted by ChrisArchitect",
+      "url": "https://facebookresearch.github.io/DeFormer/",
+      "publishedAt": "2026-12-29T02:34:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ChrisArchitect",
+      "tags": []
+    },
+    {
+      "id": "kq3372",
+      "title": "OpenRouter for Uncensored Models",
+      "description": "Score: 520 | Comments: 176 | Posted by mmh0000",
+      "url": "https://openuncensored.com",
+      "publishedAt": "2026-12-29T01:30:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mmh0000",
+      "tags": []
+    },
+    {
+      "id": "k0umen",
+      "title": "Removing a fraud prevention test from Claude",
+      "description": "Score: 909 | Comments: 649 | Posted by matthieu_bl",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matthieu_bl",
+      "tags": []
+    },
+    {
+      "id": "oz27ti",
+      "title": "Humane",
+      "description": "Score: 286 | Comments: 109 | Posted by jxmorris12",
+      "url": "https://www.yanirnulman.com/humane",
+      "publishedAt": "2026-12-29T01:13:50.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jxmorris12",
+      "tags": []
+    },
+    {
+      "id": "20s6v2",
+      "title": "Inference Cooperative",
+      "description": "Score: 119 | Comments: 19 | Posted by jruohonen",
+      "url": "https://inference.coop/",
+      "publishedAt": "2026-12-29T00:18:46.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jruohonen",
+      "tags": []
+    }
+  ]
+}

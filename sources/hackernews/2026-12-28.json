@@ -3,6 +3,160 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "vmvjnd",
+      "title": "Progress in the slow removal of high memory",
+      "description": "Score: 84 | Comments: 19 | Posted by Jimmc414",
+      "url": "https://lwn.net/Articles/1111617/",
+      "publishedAt": "2026-12-28T23:09:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Jimmc414",
+      "tags": []
+    },
+    {
+      "id": "qm86rr",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "description": "Score: 298 | Comments: 59 | Posted by WaluigiBSOD",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "publishedAt": "2026-12-28T22:13:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "WaluigiBSOD",
+      "tags": []
+    },
+    {
+      "id": "z4wu91",
+      "title": "Show HN: Stem Fission, a new music source separation model",
+      "description": "Score: 135 | Comments: 36 | Posted by Reubend",
+      "url": "https://github.com/facebookresearch/stem-fission",
+      "publishedAt": "2026-12-28T21:28:47.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Reubend",
+      "tags": []
+    },
+    {
+      "id": "xbkd5j",
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "description": "Score: 1054 | Comments: 349 | Posted by prototo3",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "publishedAt": "2026-12-28T20:36:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "prototo3",
+      "tags": []
+    },
+    {
+      "id": "m7hfb9",
+      "title": "Beyond the Git bottleneck: scaling Git on any server",
+      "description": "Score: 81 | Comments: 17 | Posted by javierhonduco",
+      "url": "https://www.source.dev/journal/beyond-the-git-bottleneck",
+      "publishedAt": "2026-12-28T20:36:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "javierhonduco",
+      "tags": []
+    },
+    {
+      "id": "7m1br9",
+      "title": "Time to DeClaude",
+      "description": "Score: 1892 | Comments: 471 | Posted by hdjY28",
+      "url": "https://de-claude.net/",
+      "publishedAt": "2026-12-28T20:36:07.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hdjY28",
+      "tags": []
+    },
+    {
+      "id": "jo4bcv",
+      "title": "Linux man-pages are no longer maintained due to lack of funding",
+      "description": "Score: 920 | Comments: 410 | Posted by LawnGnome",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "publishedAt": "2026-12-28T20:16:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "LawnGnome",
+      "tags": []
+    },
+    {
+      "id": "95z7y3",
+      "title": "The Mind of a DeepSeek Engineer",
+      "description": "Score: 773 | Comments: 359 | Posted by airhangerf15",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "publishedAt": "2026-12-28T19:51:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "airhangerf15",
+      "tags": []
+    },
+    {
+      "id": "n52a58",
+      "title": "Old cRPGs on a Cheap Plastic Handheld",
+      "description": "Score: 128 | Comments: 40 | Posted by hakunin",
+      "url": "https://max.engineer/miyoo-flip-crpgs",
+      "publishedAt": "2026-12-28T19:48:43.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hakunin",
+      "tags": []
+    },
+    {
+      "id": "s42g31",
+      "title": "What will enter the public domain in 2027?",
+      "description": "Score: 532 | Comments: 195 | Posted by ChrisArchitect",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "publishedAt": "2026-12-28T19:39:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ChrisArchitect",
+      "tags": []
+    },
+    {
+      "id": "gto36l",
+      "title": "Mosquito biting preferences at a large music festival",
+      "description": "Score: 227 | Comments: 127 | Posted by bookofjoe",
+      "url": "https://journals.plos.org/plosntds/article?id=10.1371/journal.pntd.0014875",
+      "publishedAt": "2026-12-28T19:36:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bookofjoe",
+      "tags": []
+    },
+    {
+      "id": "5ccn2d",
+      "title": "Major breach of Ansible's official registry",
+      "description": "Score: 627 | Comments: 176 | Posted by geerlingguy",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "geerlingguy",
+      "tags": []
+    },
+    {
+      "id": "c2gl2c",
+      "title": "Claymation with Three.js",
+      "description": "Score: 917 | Comments: 153 | Posted by _doctor_love",
+      "url": "https://github.com/fournarin/claymation",
+      "publishedAt": "2026-12-28T16:52:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "_doctor_love",
+      "tags": []
+    },
+    {
+      "id": "vaudrz",
+      "title": "QBasically",
+      "description": "Score: 284 | Comments: 103 | Posted by mysterydip",
+      "url": "https://www.qbasically.com/",
+      "publishedAt": "2026-12-28T15:40:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mysterydip",
+      "tags": []
+    },
+    {
       "id": "4ohp6i",
       "title": "Why you can't get into big marathons anymore",
       "description": "Score: 19 | Comments: 38 | Posted by fidrelity",
@@ -33,6 +187,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "vu9nib",
+      "title": "ESPC386: An ESP32-Powered PC Emulator",
+      "description": "Score: 54 | Comments: 17 | Posted by shuss",
+      "url": "https://unixism.net/2026/12/espc386-an-esp32-powered-pc-emulator/",
+      "publishedAt": "2026-12-28T13:47:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "shuss",
       "tags": []
     },
     {
@@ -88,6 +253,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "tiangolo",
+      "tags": []
+    },
+    {
+      "id": "y65rwx",
+      "title": "Sinclair's Mysterious Japanese Laptop",
+      "description": "Score: 47 | Comments: 12 | Posted by rbanffy",
+      "url": "https://nemanjatrifunovic.substack.com/p/sinclairs-mysterious-japanese-laptop",
+      "publishedAt": "2026-12-28T12:41:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rbanffy",
       "tags": []
     },
     {
@@ -157,6 +333,17 @@
       "tags": []
     },
     {
+      "id": "kvyj58",
+      "title": "Medical Imaging: How X-Ray, CT, Ultrasound, Pet and MRI Work",
+      "description": "Score: 67 | Comments: 35 | Posted by Diraan",
+      "url": "https://iamtechartist.com/medical-imaging/",
+      "publishedAt": "2026-12-28T10:18:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Diraan",
+      "tags": []
+    },
+    {
       "id": "yj38i2",
       "title": "NetHack 5.0.1",
       "description": "Score: 124 | Comments: 36 | Posted by paraiuspau",
@@ -165,6 +352,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "paraiuspau",
+      "tags": []
+    },
+    {
+      "id": "gcbga",
+      "title": "Milk and Cookies: An Abstract Algebra",
+      "description": "Score: 58 | Comments: 4 | Posted by oersted",
+      "url": "https://xorvoid.com/milk_and_cookies.html",
+      "publishedAt": "2026-12-28T09:13:51.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "oersted",
       "tags": []
     },
     {

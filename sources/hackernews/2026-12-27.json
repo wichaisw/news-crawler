@@ -14,6 +14,28 @@
       "tags": []
     },
     {
+      "id": "c020vu",
+      "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+      "description": "Score: 90 | Comments: 50 | Posted by kklemon",
+      "url": "https://github.com/kklemon/gpucc",
+      "publishedAt": "2026-12-27T22:56:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kklemon",
+      "tags": []
+    },
+    {
+      "id": "phf41s",
+      "title": "DOS64SMP – x86-64 DOS Extender",
+      "description": "Score: 81 | Comments: 7 | Posted by userbinator",
+      "url": "https://github.com/TheWhiteAmbit/dos64smp",
+      "publishedAt": "2026-12-27T21:19:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "userbinator",
+      "tags": []
+    },
+    {
       "id": "yfenlj",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "description": "Score: 621 | Comments: 106 | Posted by matthewmatthew",
@@ -168,6 +190,17 @@
       "tags": []
     },
     {
+      "id": "yiybbw",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "description": "Score: 131 | Comments: 75 | Posted by jaypatelani",
+      "url": "https://yespress.io/netbsd",
+      "publishedAt": "2026-12-27T08:02:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jaypatelani",
+      "tags": []
+    },
+    {
       "id": "j3kvmn",
       "title": "OSMates, Parallels Alternative for macOS",
       "description": "Score: 14 | Comments: 1 | Posted by aquir",
@@ -297,6 +330,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "fivebuckshop",
+      "tags": []
+    },
+    {
+      "id": "pzbhqu",
+      "title": "Lockfree Programming: A Mental Model",
+      "description": "Score: 186 | Comments: 53 | Posted by ibobev",
+      "url": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
+      "publishedAt": "2026-12-27T02:22:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ibobev",
       "tags": []
     }
   ]
