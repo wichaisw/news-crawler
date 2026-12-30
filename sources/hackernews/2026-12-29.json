@@ -3,6 +3,204 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "t4uzbd",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "description": "Score: 318 | Comments: 26 | Posted by notfried",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "publishedAt": "2026-12-29T23:33:38.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "notfried",
+      "tags": []
+    },
+    {
+      "id": "jexf6o",
+      "title": "Why is everyone making the same game?",
+      "description": "Score: 625 | Comments: 433 | Posted by chungusman",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "publishedAt": "2026-12-29T22:09:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "chungusman",
+      "tags": []
+    },
+    {
+      "id": "xle3ep",
+      "title": "String operations are evil",
+      "description": "Score: 213 | Comments: 108 | Posted by BoppreH",
+      "url": "https://boppreh.com/strings",
+      "publishedAt": "2026-12-29T21:29:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "BoppreH",
+      "tags": []
+    },
+    {
+      "id": "ebf88j",
+      "title": "A 26-year-old glibc bug that gives you root without a passwordwakefield.co",
+      "description": "Score: 1217 | Comments: 536 | Posted by",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "publishedAt": "2026-12-29T20:48:58.855Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "brb109",
+      "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "description": "Score: 264 | Comments: 42 | Posted by agusnicco",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "publishedAt": "2026-12-29T20:17:47.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "agusnicco",
+      "tags": []
+    },
+    {
+      "id": "7lsvgn",
+      "title": "5.4M Solar Panels",
+      "description": "Score: 135 | Comments: 66 | Posted by marklit",
+      "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+      "publishedAt": "2026-12-29T20:13:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "marklit",
+      "tags": []
+    },
+    {
+      "id": "ebf88j",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "description": "Score: 1218 | Comments: 537 | Posted by MrFinch",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "publishedAt": "2026-12-29T20:01:30.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "MrFinch",
+      "tags": []
+    },
+    {
+      "id": "symi63",
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "description": "Score: 239 | Comments: 144 | Posted by layer8",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "publishedAt": "2026-12-29T19:14:09.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "layer8",
+      "tags": []
+    },
+    {
+      "id": "2pde0r",
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "description": "Score: 232 | Comments: 79 | Posted by usdogu",
+      "url": "https://pentester.ca/blog/troomi",
+      "publishedAt": "2026-12-29T19:11:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "usdogu",
+      "tags": []
+    },
+    {
+      "id": "ellk7a",
+      "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+      "description": "Score: 160 | Comments: 22 | Posted by kpdyer",
+      "url": "https://github.com/kpdyer/dualcoll",
+      "publishedAt": "2026-12-29T17:38:47.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "kpdyer",
+      "tags": []
+    },
+    {
+      "id": "62c450",
+      "title": "TexFont: A font that typesets LaTeX",
+      "description": "Score: 123 | Comments: 15 | Posted by behnamoh",
+      "url": "https://theblazehen.github.io/texfont/",
+      "publishedAt": "2026-12-29T17:13:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "behnamoh",
+      "tags": []
+    },
+    {
+      "id": "6bfmic",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "description": "Score: 343 | Comments: 54 | Posted by giuliomagnifico",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "publishedAt": "2026-12-29T17:06:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "giuliomagnifico",
+      "tags": []
+    },
+    {
+      "id": "z4wifc",
+      "title": "Europe's Electricity, Live",
+      "description": "Score: 808 | Comments: 371 | Posted by plurby",
+      "url": "https://380kv.eu/",
+      "publishedAt": "2026-12-29T16:56:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "plurby",
+      "tags": []
+    },
+    {
+      "id": "ruhc6y",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "description": "Score: 283 | Comments: 38 | Posted by freelaptops",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "publishedAt": "2026-12-29T16:30:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "freelaptops",
+      "tags": []
+    },
+    {
+      "id": "tlq533",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "description": "Score: 560 | Comments: 140 | Posted by CostasSarantino",
+      "url": "https://github.com/simeronAI/marlin",
+      "publishedAt": "2026-12-29T15:45:09.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "CostasSarantino",
+      "tags": []
+    },
+    {
+      "id": "aslr9q",
+      "title": "The next wave of software innovation will come from removing layers",
+      "description": "Score: 331 | Comments: 204 | Posted by theanonymousone",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "publishedAt": "2026-12-29T15:33:56.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "theanonymousone",
+      "tags": []
+    },
+    {
+      "id": "sfj80h",
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "description": "Score: 220 | Comments: 101 | Posted by JohnLeitch",
+      "url": "https://john-leitch.github.io/win31.html",
+      "publishedAt": "2026-12-29T15:16:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "JohnLeitch",
+      "tags": []
+    },
+    {
+      "id": "ykqrkc",
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "description": "Score: 974 | Comments: 431 | Posted by mudil",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "publishedAt": "2026-12-29T14:26:54.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mudil",
+      "tags": []
+    },
+    {
       "id": "qbqhlt",
       "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "description": "Score: 113 | Comments: 51 | Posted by acossta",
@@ -22,6 +220,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "hedgehog0",
+      "tags": []
+    },
+    {
+      "id": "67wb8u",
+      "title": "Building a Statically Typed Shell",
+      "description": "Score: 79 | Comments: 23 | Posted by crowdhailer",
+      "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+      "publishedAt": "2026-12-29T13:15:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "crowdhailer",
       "tags": []
     },
     {
@@ -58,6 +267,17 @@
       "tags": []
     },
     {
+      "id": "d4bj06",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "description": "Score: 148 | Comments: 38 | Posted by champike",
+      "url": "https://github.com/colombo-77/trapman",
+      "publishedAt": "2026-12-29T11:30:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "champike",
+      "tags": []
+    },
+    {
       "id": "qky2wj",
       "title": "The Only Way That Math Will Survive AI Is by Becoming an Experimental Science",
       "description": "Score: 7 | Comments: 0 | Posted by jayhoon",
@@ -66,6 +286,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "jayhoon",
+      "tags": []
+    },
+    {
+      "id": "kra8jl",
+      "title": "Why is it so hard to buy things that work? (2022)",
+      "description": "Score: 66 | Comments: 38 | Posted by mitxela",
+      "url": "https://danluu.com/nothing-works/",
+      "publishedAt": "2026-12-29T11:16:11.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mitxela",
       "tags": []
     },
     {
@@ -113,6 +344,17 @@
       "tags": []
     },
     {
+      "id": "67su75",
+      "title": "An image diffusion model inside a font",
+      "description": "Score: 53 | Comments: 7 | Posted by mortenjorck",
+      "url": "https://glyphs.maxbridgland.com/",
+      "publishedAt": "2026-12-29T06:07:01.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mortenjorck",
+      "tags": []
+    },
+    {
       "id": "44u0iw",
       "title": "rm -rf /usr (2011)",
       "description": "Score: 133 | Comments: 62 | Posted by frostbyte64",
@@ -135,6 +377,28 @@
       "tags": []
     },
     {
+      "id": "pn7ws",
+      "title": "EWM – Emacs Wayland Manager",
+      "description": "Score: 181 | Comments: 19 | Posted by long____cat",
+      "url": "https://codeberg.org/ezemtsov/ewm",
+      "publishedAt": "2026-12-29T05:16:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "long____cat",
+      "tags": []
+    },
+    {
+      "id": "mp0gl2",
+      "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+      "description": "Score: 130 | Comments: 60 | Posted by imshuhao",
+      "url": "https://melb.now/",
+      "publishedAt": "2026-12-29T05:12:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "imshuhao",
+      "tags": []
+    },
+    {
       "id": "nbhg6h",
       "title": "Every \"rogue AI\" incident was prompted to go rogue",
       "description": "Score: 400 | Comments: 203 | Posted by razorbeamz",
@@ -154,6 +418,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "zdw",
+      "tags": []
+    },
+    {
+      "id": "7vnikw",
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "description": "Score: 181 | Comments: 40 | Posted by titusblair",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "publishedAt": "2026-12-29T03:36:59.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "titusblair",
+      "tags": []
+    },
+    {
+      "id": "lr0erb",
+      "title": "A rare look inside the shuttered San Francisco Centre mall",
+      "description": "Score: 115 | Comments: 106 | Posted by MrEricSir",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "publishedAt": "2026-12-29T03:28:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "MrEricSir",
       "tags": []
     },
     {

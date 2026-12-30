@@ -36,6 +36,28 @@
       "tags": []
     },
     {
+      "id": "337fzm",
+      "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
+      "description": "Score: 7 | Comments: 3 | Posted by bookofjoe",
+      "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+      "publishedAt": "2026-12-27T20:21:44.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "bookofjoe",
+      "tags": []
+    },
+    {
+      "id": "rv80gb",
+      "title": "ARMing Java: digging into an obscure hardware JVM",
+      "description": "Score: 52 | Comments: 9 | Posted by mands",
+      "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+      "publishedAt": "2026-12-27T17:39:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mands",
+      "tags": []
+    },
+    {
       "id": "yfenlj",
       "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "description": "Score: 621 | Comments: 106 | Posted by matthewmatthew",
@@ -88,6 +110,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "acossta",
+      "tags": []
+    },
+    {
+      "id": "2v5wjh",
+      "title": "Ttf.wtf – Lying with Ligatures",
+      "description": "Score: 65 | Comments: 35 | Posted by beepp",
+      "url": "https://ttf.wtf/",
+      "publishedAt": "2026-12-27T13:18:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "beepp",
       "tags": []
     },
     {

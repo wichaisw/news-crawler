@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-30",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "vm8l38",
+      "title": "The end of coding, and the beginning of doing",
+      "description": "Score: 30 | Comments: 27 | Posted by Fizzadar",
+      "url": "https://pointlessramblings.com/posts/on-the-end-of-coding-and-the-beginning-of-doing/",
+      "publishedAt": "2026-12-30T12:57:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Fizzadar",
+      "tags": []
+    },
+    {
+      "id": "5b1srk",
+      "title": "1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives",
+      "description": "Score: 8 | Comments: 1 | Posted by rebeccapowell",
+      "url": "https://www.youtube.com/watch?v=JqJ159pngY8",
+      "publishedAt": "2026-12-30T12:53:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rebeccapowell",
+      "tags": []
+    },
+    {
+      "id": "ewaz7b",
+      "title": "Claude is refusing to do a ton of math now",
+      "description": "Score: 8 | Comments: 1 | Posted by ki4jgt",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "publishedAt": "2026-12-30T12:10:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ki4jgt",
+      "tags": []
+    },
+    {
+      "id": "ortw9i",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "description": "Score: 113 | Comments: 74 | Posted by hubraumhugo",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "publishedAt": "2026-12-30T10:37:45.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hubraumhugo",
+      "tags": []
+    },
+    {
+      "id": "2fm3kv",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "description": "Score: 112 | Comments: 40 | Posted by matt_d",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "publishedAt": "2026-12-30T07:55:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "matt_d",
+      "tags": []
+    },
+    {
+      "id": "rsrw1s",
+      "title": "Show HN:Immortal Chess",
+      "description": "Score: 10 | Comments: 1 | Posted by hadiaminiv",
+      "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+      "publishedAt": "2026-12-30T07:42:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hadiaminiv",
+      "tags": []
+    },
+    {
+      "id": "tq19ep",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "description": "Score: 521 | Comments: 344 | Posted by",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "publishedAt": "2026-12-30T06:48:58.855Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "qx0op7",
+      "title": "Beating Neural Nets with Code",
+      "description": "Score: 169 | Comments: 64 | Posted by piyh",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "publishedAt": "2026-12-30T06:35:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "piyh",
+      "tags": []
+    },
+    {
+      "id": "wvm304",
+      "title": "Beating Super Mario Bros. In Under 1 Minute",
+      "description": "Score: 77 | Comments: 38 | Posted by 33a",
+      "url": "https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/",
+      "publishedAt": "2026-12-30T05:06:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "33a",
+      "tags": []
+    },
+    {
+      "id": "3a0cm5",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "description": "Score: 791 | Comments: 307 | Posted by fireflysentinel",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "fireflysentinel",
+      "tags": []
+    },
+    {
+      "id": "9zru8r",
+      "title": "ChatGPT is not your friend",
+      "description": "Score: 229 | Comments: 257 | Posted by ykgoon",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "publishedAt": "2026-12-30T01:09:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ykgoon",
+      "tags": []
+    }
+  ]
+}
