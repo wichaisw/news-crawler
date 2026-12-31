@@ -3,6 +3,182 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "shw3ji",
+      "title": "Cryptographic Algorithm Transitions",
+      "description": "Score: 635 | Comments: 388 | Posted by jacobedawson",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jacobedawson",
+      "tags": []
+    },
+    {
+      "id": "sgm04j",
+      "title": "Running Windows NT on a PlayStation 2",
+      "description": "Score: 104 | Comments: 81 | Posted by zdw",
+      "url": "https://rgsilva.com/blog/ps2-nt/",
+      "publishedAt": "2026-12-30T22:37:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "zdw",
+      "tags": []
+    },
+    {
+      "id": "ky5ng2",
+      "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+      "description": "Score: 216 | Comments: 80 | Posted by ledoge",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "publishedAt": "2026-12-30T22:10:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ledoge",
+      "tags": []
+    },
+    {
+      "id": "h8hs7c",
+      "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+      "description": "Score: 189 | Comments: 57 | Posted by nickdrozd",
+      "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+      "publishedAt": "2026-12-30T22:09:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nickdrozd",
+      "tags": []
+    },
+    {
+      "id": "a3w9t1",
+      "title": "RSS is the modern web at a more sensible pace",
+      "description": "Score: 453 | Comments: 192 | Posted by speckx",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "publishedAt": "2026-12-30T20:12:23.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "speckx",
+      "tags": []
+    },
+    {
+      "id": "nyakyy",
+      "title": "Terminal Graphics Kit",
+      "description": "Score: 199 | Comments: 114 | Posted by Rezo",
+      "url": "https://www.tgk.dev/",
+      "publishedAt": "2026-12-30T19:51:05.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Rezo",
+      "tags": []
+    },
+    {
+      "id": "ik0kn2",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "description": "Score: 160 | Comments: 56 | Posted by coloneltcb",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "publishedAt": "2026-12-30T18:58:40.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "coloneltcb",
+      "tags": []
+    },
+    {
+      "id": "g534rh",
+      "title": "SpaceX used Anthropic AI to train Grok",
+      "description": "Score: 540 | Comments: 429 | Posted by mraniki",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "publishedAt": "2026-12-30T18:09:34.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "mraniki",
+      "tags": []
+    },
+    {
+      "id": "k2l569",
+      "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+      "description": "Score: 348 | Comments: 290 | Posted by duhast",
+      "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+      "publishedAt": "2026-12-30T17:52:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "duhast",
+      "tags": []
+    },
+    {
+      "id": "6acum0",
+      "title": "Withings' reverses banning GrapheneOS after pressure",
+      "description": "Score: 266 | Comments: 79 | Posted by privacyishuman",
+      "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+      "publishedAt": "2026-12-30T17:30:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "privacyishuman",
+      "tags": []
+    },
+    {
+      "id": "6tv0q3",
+      "title": "Down the USB-C rabbit hole",
+      "description": "Score: 471 | Comments: 275 | Posted by speckx",
+      "url": "https://chuck.is/usb-c/",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "speckx",
+      "tags": []
+    },
+    {
+      "id": "4uddq",
+      "title": "Ladybird is now available for Windows",
+      "description": "Score: 1214 | Comments: 560 | Posted by frabjoused",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "frabjoused",
+      "tags": []
+    },
+    {
+      "id": "ynkwhp",
+      "title": "Vegetables are now half as nutritious than 60 years ago?",
+      "description": "Score: 436 | Comments: 206 | Posted by Tomte",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "publishedAt": "2026-12-30T16:38:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Tomte",
+      "tags": []
+    },
+    {
+      "id": "gwcowj",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "description": "Score: 1085 | Comments: 232 | Posted by jonathanhuang",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "publishedAt": "2026-12-30T16:38:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jonathanhuang",
+      "tags": []
+    },
+    {
+      "id": "1zti0k",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "description": "Score: 636 | Comments: 179 | Posted by idempotent_",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "idempotent_",
+      "tags": []
+    },
+    {
+      "id": "azj2z7",
+      "title": "Debunking the cats vs. snakes response time myth",
+      "description": "Score: 130 | Comments: 111 | Posted by pombo",
+      "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+      "publishedAt": "2026-12-30T14:28:52.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pombo",
+      "tags": []
+    },
+    {
       "id": "vm8l38",
       "title": "The end of coding, and the beginning of doing",
       "description": "Score: 30 | Comments: 27 | Posted by Fizzadar",
@@ -47,6 +223,17 @@
       "tags": []
     },
     {
+      "id": "npfsi3",
+      "title": "Why I love Julia",
+      "description": "Score: 222 | Comments: 112 | Posted by ndr",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "publishedAt": "2026-12-30T09:22:20.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ndr",
+      "tags": []
+    },
+    {
       "id": "2fm3kv",
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
       "description": "Score: 112 | Comments: 40 | Posted by matt_d",
@@ -55,6 +242,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "matt_d",
+      "tags": []
+    },
+    {
+      "id": "l6uey6",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "description": "Score: 125 | Comments: 169 | Posted by andsoitis",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "publishedAt": "2026-12-30T07:44:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "andsoitis",
       "tags": []
     },
     {
@@ -121,6 +319,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "ykgoon",
+      "tags": []
+    },
+    {
+      "id": "dzouwy",
+      "title": "Oooops they did it again [video]",
+      "description": "Score: 139 | Comments: 57 | Posted by ndmrs",
+      "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+      "publishedAt": "2026-12-30T00:04:58.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ndmrs",
       "tags": []
     }
   ]

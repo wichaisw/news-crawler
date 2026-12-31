@@ -47,6 +47,17 @@
       "tags": []
     },
     {
+      "id": "mnetpg",
+      "title": "Spooky False Sharing at a Distance",
+      "description": "Score: 70 | Comments: 3 | Posted by todsacerdoti",
+      "url": "https://orlp.net/blog/spooky-false-sharing/",
+      "publishedAt": "2026-12-27T18:05:04.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
       "id": "rv80gb",
       "title": "ARMing Java: digging into an obscure hardware JVM",
       "description": "Score: 52 | Comments: 9 | Posted by mands",

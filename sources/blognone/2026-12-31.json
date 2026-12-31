@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-31",
+  "source": "blognone",
+  "articles": [
+    {
+      "id": "152520 at https://www.blognone.com",
+      "title": "แบงก์ชาติสิงคโปร์รายงาน Maybank ถูกแฮกเพราะมี API บางส่วนไม่ตรวจ 2-Factor",
+      "description": "แบงก์ชาติสิงคโปร์รายงาน Maybank ถูกแฮกเพราะมี API บางส่วนไม่ตรวจ 2-Factor Body Monetary Authority of Singapore (MAS) ธนาคารกลางสิงคโปร์",
+      "url": "https://www.blognone.com/node/152520",
+      "publishedAt": "2026-12-31T12:41:38.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152518 at https://www.blognone.com",
+      "title": "NSA ประกาศเพิ่มให้ย้ายไปใช้การเข้ารหัสทนคอมพิวเตอร์ควอนตัม หรืออย่างน้อยให้ใช้ P-384 หรือ P-521",
+      "description": "NSA ประกาศเพิ่มให้ย้ายไปใช้การเข้ารหัสทนคอมพิวเตอร์ควอนตัม หรืออย่างน้อยให้ใช้ P-384 หรือ P-521 Body NSA ออกประกาศเสริมจาก",
+      "url": "https://www.blognone.com/node/152518",
+      "publishedAt": "2026-12-31T05:06:21.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152517 at https://www.blognone.com",
+      "title": "Mozilla บอกว่ากฎหมายดิจิทัลของ EU ทำให้ Firefox มีผู้ใช้งานเพิ่มขึ้นถึง 8 ล้านคน",
+      "description": "Mozilla บอกว่ากฎหมายดิจิทัลของ EU ทำให้ Firefox มีผู้ใช้งานเพิ่มขึ้นถึง 8 ล้านคน Body Anthony Enzor-DeMeo ซีอีโอ Mozilla",
+      "url": "https://www.blognone.com/node/152517",
+      "publishedAt": "2026-12-31T04:45:05.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152516 at https://www.blognone.com",
+      "title": "Anthropic ยอมรับ ถูกคนร้ายพยายามเจาะระบบแบบ Google ช่วงคริสต์มาสเหมือนกัน แต่ไม่พบข้อมูลใดหลุดออกไป",
+      "description": "Anthropic ยอมรับ ถูกคนร้ายพยายามเจาะระบบแบบ Google ช่วงคริสต์มาสเหมือนกัน แต่ไม่พบข้อมูลใดหลุดออกไป Body Reuters",
+      "url": "https://www.blognone.com/node/152516",
+      "publishedAt": "2026-12-31T04:16:19.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152515 at https://www.blognone.com",
+      "title": "เผย SpaceX ใช้ผลลัพธ์จาก Claude มาฝึกฝน Grok AI อีกที - Elon Musk โต้ บอกทั้งหมดจบลงด้วยดีแล้ว",
+      "description": "เผย SpaceX ใช้ผลลัพธ์จาก Claude มาฝึกฝน Grok AI อีกที - Elon Musk โต้ บอกทั้งหมดจบลงด้วยดีแล้ว Body New York Times อ้างแหล่งข่าวใน SpaceX ว่าในอดีต",
+      "url": "https://www.blognone.com/node/152515",
+      "publishedAt": "2026-12-31T03:36:44.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152514 at https://www.blognone.com",
+      "title": "พบซอร์สโค้ดของ Windows 3.1 หลุดออกสู่อินเทอร์เน็ต คอมไพล์ได้ รันได้จริง",
+      "description": "พบซอร์สโค้ดของ Windows 3.1 หลุดออกสู่อินเทอร์เน็ต คอมไพล์ได้ รันได้จริง Body ในวันคริสต์มาสที่ผ่านมา มีซอร์สโค้ดของ Windows 3.1 ถูกอัพโหลดขึ้น",
+      "url": "https://www.blognone.com/node/152514",
+      "publishedAt": "2026-12-31T03:06:56.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    }
+  ]
+}
