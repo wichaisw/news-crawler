@@ -3,6 +3,182 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "vcn8gm",
+      "title": "Open Problems in History",
+      "description": "Score: 198 | Comments: 53 | Posted by whythismatters",
+      "url": "https://historyproblems.com/about",
+      "publishedAt": "2026-12-31T22:28:34.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "whythismatters",
+      "tags": []
+    },
+    {
+      "id": "2jsdzk",
+      "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+      "description": "Score: 204 | Comments: 154 | Posted by EA-3167",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "publishedAt": "2026-12-31T22:05:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "EA-3167",
+      "tags": []
+    },
+    {
+      "id": "7ids35",
+      "title": "Claude Shannon: Scientific Aspects of Juggling (1993) [pdf]",
+      "description": "Score: 64 | Comments: 12 | Posted by gregsadetsky",
+      "url": "https://www.jonglage.net/theorie/notation/siteswap-avancee/refs/Claude%20Shannon%20-%20Scientific%20Aspects%20of%20Juggling.pdf",
+      "publishedAt": "2026-12-31T22:05:00.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gregsadetsky",
+      "tags": []
+    },
+    {
+      "id": "ouglhk",
+      "title": "Fil-C Forks",
+      "description": "Score: 136 | Comments: 6 | Posted by pizlonator",
+      "url": "https://fil-c.org/forks",
+      "publishedAt": "2026-12-31T21:41:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "pizlonator",
+      "tags": []
+    },
+    {
+      "id": "bm76oq",
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "description": "Score: 140 | Comments: 23 | Posted by momentmaker",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "publishedAt": "2026-12-31T21:37:17.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "momentmaker",
+      "tags": []
+    },
+    {
+      "id": "djglqe",
+      "title": "Grok 5",
+      "description": "Score: 1102 | Comments: 760 | Posted by jdoliner",
+      "url": "https://spacexsi.com/news/grok-5",
+      "publishedAt": "2026-12-31T20:43:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jdoliner",
+      "tags": []
+    },
+    {
+      "id": "sc56th",
+      "title": "Humans will walk on the Moon again before HS2 is finished",
+      "description": "Score: 132 | Comments: 190 | Posted by speckx",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "publishedAt": "2026-12-31T19:26:24.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "speckx",
+      "tags": []
+    },
+    {
+      "id": "wt8hzt",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "description": "Score: 782 | Comments: 169 | Posted by rzk",
+      "url": "https://thelastshelf.org/",
+      "publishedAt": "2026-12-31T19:19:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "rzk",
+      "tags": []
+    },
+    {
+      "id": "6ulnuy",
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "description": "Score: 211 | Comments: 282 | Posted by holler",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "publishedAt": "2026-12-31T19:00:02.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "holler",
+      "tags": []
+    },
+    {
+      "id": "6dunex",
+      "title": "Bliss lies on the other side of boredom",
+      "description": "Score: 194 | Comments: 39 | Posted by saikatsg",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "publishedAt": "2026-12-31T18:36:08.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "saikatsg",
+      "tags": []
+    },
+    {
+      "id": "9ows8s",
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "description": "Score: 946 | Comments: 244 | Posted by jasondavies",
+      "url": "https://river.ai/river-1-base",
+      "publishedAt": "2026-12-31T18:35:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jasondavies",
+      "tags": []
+    },
+    {
+      "id": "d44l3y",
+      "title": "Open Source is Not Nough: Doug Moen on Curv and STEPS",
+      "description": "Score: 46 | Comments: 3 | Posted by todsacerdoti",
+      "url": "https://alexalejandre.com/interviews/doug-moen/",
+      "publishedAt": "2026-12-31T16:03:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "todsacerdoti",
+      "tags": []
+    },
+    {
+      "id": "bamwf5",
+      "title": "Changing one word flips AI detector Pangram's verdict from 100% AI to human",
+      "description": "Score: 50 | Comments: 17 | Posted by lokicik",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "publishedAt": "2026-12-31T15:09:57.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lokicik",
+      "tags": []
+    },
+    {
+      "id": "ianzgx",
+      "title": "ChatGPT Desktop uploads local code with training and analytics off",
+      "description": "Score: 1432 | Comments: 492 | Posted by ff00rr",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "publishedAt": "2026-12-31T15:01:25.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ff00rr",
+      "tags": []
+    },
+    {
+      "id": "uch19r",
+      "title": "FreeBSD Is Ready for 2038",
+      "description": "Score: 71 | Comments: 47 | Posted by Brajeshwar",
+      "url": "https://vivianvoss.net/blog/freebsd-2038",
+      "publishedAt": "2026-12-31T14:10:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Brajeshwar",
+      "tags": []
+    },
+    {
+      "id": "k56kg8",
+      "title": "\"Good Enough\" Local Inference on Mac",
+      "description": "Score: 274 | Comments: 155 | Posted by nwcs",
+      "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+      "publishedAt": "2026-12-31T14:04:36.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nwcs",
+      "tags": []
+    },
+    {
       "id": "ki5jq2",
       "title": "9,502 programming languages in one self-reproducing loop",
       "description": "Score: 6 | Comments: 0 | Posted by ghuntley",
@@ -124,6 +300,17 @@
       "tags": []
     },
     {
+      "id": "1oc1lf",
+      "title": "When Dennis Hopper learned his father faked his death to spy in WWII",
+      "description": "Score: 67 | Comments: 9 | Posted by thunderbong",
+      "url": "https://faroutmagazine.co.uk/day-dennis-hopper-found-out-his-father-faked-his-death/",
+      "publishedAt": "2026-12-31T08:51:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "thunderbong",
+      "tags": []
+    },
+    {
       "id": "y2yve1",
       "title": "Claude Sift Beacon Evidence",
       "description": "Score: 693 | Comments: 266 | Posted by jacquesm",
@@ -198,6 +385,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "rzk",
+      "tags": []
+    },
+    {
+      "id": "v6fs0u",
+      "title": "A new generation of futexes",
+      "description": "Score: 68 | Comments: 9 | Posted by Georgelemental",
+      "url": "https://lwn.net/Articles/1102988/",
+      "publishedAt": "2026-12-31T05:56:41.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Georgelemental",
+      "tags": []
+    },
+    {
+      "id": "go5xx1",
+      "title": "Espix: A small Unix-like operating system for the ESP32",
+      "description": "Score: 111 | Comments: 24 | Posted by sohkamyung",
+      "url": "https://github.com/RoanBrand/espix",
+      "publishedAt": "2026-12-31T05:17:39.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sohkamyung",
       "tags": []
     },
     {

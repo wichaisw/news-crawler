@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "source": "blognone",
+  "articles": [
+    {
+      "id": "152523 at https://www.blognone.com",
+      "title": "พบบั๊กใน ChatGPT Desktop ส่งโค้ดที่ยังไม่ commit ไปเซิร์ฟเวอร์ OpenAI - OpenAI ยอมรับและแก้ไขแล้ว",
+      "description": "พบบั๊กใน ChatGPT Desktop ส่งโค้ดที่ยังไม่ commit ไปเซิร์ฟเวอร์ OpenAI - OpenAI ยอมรับและแก้ไขแล้ว Body Mooth สตาร์ทอัปด้านความปลอดภัย AI",
+      "url": "https://www.blognone.com/node/152523",
+      "publishedAt": "2027-01-01T04:26:09.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    },
+    {
+      "id": "152522 at https://www.blognone.com",
+      "title": "เปิดตัว Grok 5 สถานะเบต้า ประสิทธิภาพสูงระดับโมเดล frontier ด้วยต้นทุนที่ต่ำกว่า",
+      "description": "เปิดตัว Grok 5 สถานะเบต้า ประสิทธิภาพสูงระดับโมเดล frontier ด้วยต้นทุนที่ต่ำกว่า Body SpaceXSI เปิดตัว Grok 5",
+      "url": "https://www.blognone.com/node/152522",
+      "publishedAt": "2027-01-01T03:37:29.000Z",
+      "source": "blognone",
+      "sourceName": "Blognone",
+      "author": "Blognone",
+      "tags": []
+    }
+  ]
+}

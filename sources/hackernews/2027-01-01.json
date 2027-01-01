@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-01",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "g5qrtk",
+      "title": "localhost has automatic subdomainscharemza.name",
+      "description": "Score: 165 | Comments: 41 | Posted by",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "publishedAt": "2027-01-01T13:40:10.633Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "g5qrtk",
+      "title": "localhost has automatic subdomains",
+      "description": "Score: 170 | Comments: 42 | Posted by michalc",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "publishedAt": "2027-01-01T12:46:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "michalc",
+      "tags": []
+    },
+    {
+      "id": "ytu4gn",
+      "title": "I no longer recommend Julia",
+      "description": "Score: 18 | Comments: 10 | Posted by fanf2",
+      "url": "https://yuri.is/not-julia/",
+      "publishedAt": "2027-01-01T12:42:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "fanf2",
+      "tags": []
+    },
+    {
+      "id": "h54gnj",
+      "title": "How not to release historic source code (2024)",
+      "description": "Score: 40 | Comments: 12 | Posted by michalpleban",
+      "url": "https://www.os2museum.com/wp/how-not-to-release-historic-source-code/",
+      "publishedAt": "2027-01-01T12:23:28.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "michalpleban",
+      "tags": []
+    },
+    {
+      "id": "dswkxl",
+      "title": "HasardOS Minimal embedded Linux base with a static Rust PID 1 and A/B updates",
+      "description": "Score: 3 | Comments: 1 | Posted by jorgeandrecastr",
+      "url": "https://github.com/jorgeandrecastro/HasardOS",
+      "publishedAt": "2027-01-01T11:16:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jorgeandrecastr",
+      "tags": []
+    },
+    {
+      "id": "shy21o",
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "description": "Score: 30 | Comments: 13 | Posted by anchit555",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "publishedAt": "2027-01-01T10:46:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "anchit555",
+      "tags": []
+    },
+    {
+      "id": "gdmj1b",
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "description": "Score: 177 | Comments: 54 | Posted by felineflock",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "publishedAt": "2027-01-01T08:13:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "felineflock",
+      "tags": []
+    },
+    {
+      "id": "rs7kgz",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabledgithub.com/openai",
+      "description": "Score: 710 | Comments: 162 | Posted by",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "publishedAt": "2027-01-01T07:40:10.633Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "rs7kgz",
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "description": "Score: 711 | Comments: 164 | Posted by aiunpacks",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "publishedAt": "2027-01-01T07:21:10.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "aiunpacks",
+      "tags": []
+    },
+    {
+      "id": "kn2w21",
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "description": "Score: 45 | Comments: 5 | Posted by photofold3d",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "publishedAt": "2027-01-01T06:00:27.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "photofold3d",
+      "tags": []
+    },
+    {
+      "id": "xfd0us",
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "description": "Score: 338 | Comments: 101 | Posted by Jimmc414",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "publishedAt": "2027-01-01T05:54:22.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Jimmc414",
+      "tags": []
+    },
+    {
+      "id": "chdbtg",
+      "title": "The Joy of Kintsugi",
+      "description": "Score: 98 | Comments: 26 | Posted by Curiositry",
+      "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+      "publishedAt": "2027-01-01T04:28:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Curiositry",
+      "tags": []
+    },
+    {
+      "id": "wt8hzt",
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archivethelastshelf.org",
+      "description": "Score: 780 | Comments: 169 | Posted by",
+      "url": "https://thelastshelf.org/",
+      "publishedAt": "2027-01-01T03:40:10.634Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "s80yax",
+      "title": "Keeping SSH keys off my laptop",
+      "description": "Score: 172 | Comments: 80 | Posted by taubek",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "publishedAt": "2027-01-01T01:13:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "taubek",
+      "tags": []
+    },
+    {
+      "id": "do04vu",
+      "title": "The $25B Eigenvector (2006) [pdf]",
+      "description": "Score: 101 | Comments: 36 | Posted by jxmorris12",
+      "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+      "publishedAt": "2027-01-01T00:33:49.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "jxmorris12",
+      "tags": []
+    }
+  ]
+}

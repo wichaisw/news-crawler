@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "k5khk9",
+      "title": "40C3: The (Esperanto) ET-SoC-1 talk [video]",
+      "description": "Score: 11 | Comments: 2 | Posted by sxzygz",
+      "url": "https://media.ccc.de/v/40c3-2633-the-ultimate-et-soc-1-talk",
+      "publishedAt": "2026-12-28T23:34:29.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "sxzygz",
+      "tags": []
+    },
+    {
       "id": "vmvjnd",
       "title": "Progress in the slow removal of high memory",
       "description": "Score: 84 | Comments: 19 | Posted by Jimmc414",
@@ -242,6 +253,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "machinestein",
+      "tags": []
+    },
+    {
+      "id": "9ksc57",
+      "title": "End-to-End Encryption Is Not the End of the Story: Signal, WhatsApp [video]",
+      "description": "Score: 156 | Comments: 38 | Posted by dverlaeckt80",
+      "url": "https://media.ccc.de/v/40c3-2718-end-to-end-encryption-is-not-the-end-of-the-story-security-and-privacy-issues-in-signal-whatsapp-co",
+      "publishedAt": "2026-12-28T14:56:43.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "dverlaeckt80",
       "tags": []
     },
     {
@@ -495,6 +517,17 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "ircompute",
+      "tags": []
+    },
+    {
+      "id": "1909zr",
+      "title": "1950s television – 6 channels, live streaming",
+      "description": "Score: 55 | Comments: 18 | Posted by ggm",
+      "url": "https://1950stelevision.com/",
+      "publishedAt": "2026-12-28T03:33:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ggm",
       "tags": []
     },
     {
