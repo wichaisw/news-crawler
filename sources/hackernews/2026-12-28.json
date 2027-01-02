@@ -179,6 +179,17 @@
       "tags": []
     },
     {
+      "id": "ridwhv",
+      "title": "Vim flaw allows Linux, macOS command execution when opening files",
+      "description": "Score: 291 | Comments: 77 | Posted by wondersky",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "publishedAt": "2026-12-28T19:09:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wondersky",
+      "tags": []
+    },
+    {
       "id": "blfly1",
       "title": "The stubborn genius of Theodore Major",
       "description": "Score: 96 | Comments: 19 | Posted by worik",

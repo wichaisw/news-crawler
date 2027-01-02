@@ -3,6 +3,17 @@
   "source": "hackernews",
   "articles": [
     {
+      "id": "swbgw6",
+      "title": "My 250-kilowatt home radar system",
+      "description": "Score: 114 | Comments: 12 | Posted by beala",
+      "url": "https://beala.substack.com/p/my-250-kilowatt-home-radar-system",
+      "publishedAt": "2026-12-30T23:56:19.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "beala",
+      "tags": []
+    },
+    {
       "id": "shw3ji",
       "title": "Cryptographic Algorithm Transitions",
       "description": "Score: 635 | Comments: 388 | Posted by jacobedawson",
@@ -91,6 +102,17 @@
       "tags": []
     },
     {
+      "id": "k0vpb5",
+      "title": "3D printing: How we print our own server parts",
+      "description": "Score: 185 | Comments: 87 | Posted by _____k",
+      "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
+      "publishedAt": "2026-12-30T18:55:50.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "_____k",
+      "tags": []
+    },
+    {
       "id": "g534rh",
       "title": "SpaceX used Anthropic AI to train Grok",
       "description": "Score: 540 | Comments: 429 | Posted by mraniki",
@@ -176,6 +198,28 @@
       "source": "hackernews",
       "sourceName": "Hacker News",
       "author": "idempotent_",
+      "tags": []
+    },
+    {
+      "id": "db66he",
+      "title": "Fonts Can Do What?",
+      "description": "Score: 32 | Comments: 0 | Posted by Bluestein",
+      "url": "https://techiavellian.com/fonts-can-do-what",
+      "publishedAt": "2026-12-30T16:18:18.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Bluestein",
+      "tags": []
+    },
+    {
+      "id": "t17wiz",
+      "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+      "description": "Score: 5 | Comments: 1 | Posted by hellojomp",
+      "url": "https://hellojomp.com/sdf/",
+      "publishedAt": "2026-12-30T15:30:57.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "hellojomp",
       "tags": []
     },
     {

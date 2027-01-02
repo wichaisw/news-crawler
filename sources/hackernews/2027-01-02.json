@@ -1,0 +1,193 @@
+{
+  "date": "2027-01-02",
+  "source": "hackernews",
+  "articles": [
+    {
+      "id": "rlya1m",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Eraacm.org",
+      "description": "Score: 24 | Comments: 13 | Posted by",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "publishedAt": "2027-01-02T12:12:58.976Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "5pxu3n",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepiepewdiepie.com",
+      "description": "Score: 83 | Comments: 54 | Posted by",
+      "url": "https://data.pewdiepie.com/",
+      "publishedAt": "2027-01-02T12:12:58.973Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "irnq29",
+      "title": "3D cutaway of the USS Enterprise (NCC-1701-D)",
+      "description": "Score: 9 | Comments: 2 | Posted by NKosmatos",
+      "url": "https://42-decks.vercel.app/",
+      "publishedAt": "2027-01-02T12:08:03.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "NKosmatos",
+      "tags": []
+    },
+    {
+      "id": "5pxu3n",
+      "title": "Ajax is a fine-tuned Qwen 3.5 9B from pewdiepie",
+      "description": "Score: 85 | Comments: 57 | Posted by wiradikusuma",
+      "url": "https://data.pewdiepie.com/",
+      "publishedAt": "2027-01-02T11:58:16.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "wiradikusuma",
+      "tags": []
+    },
+    {
+      "id": "rlya1m",
+      "title": "Teaching Novice Computing and Programming in the Agentic AI Era",
+      "description": "Score: 24 | Comments: 13 | Posted by nemoniac",
+      "url": "https://cacm.acm.org/opinion/teaching-novice-computing-and-programming-in-the-agentic-ai-era/",
+      "publishedAt": "2027-01-02T11:48:35.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "nemoniac",
+      "tags": []
+    },
+    {
+      "id": "nf0rqt",
+      "title": "Diffusion models embedded in SVG file",
+      "description": "Score: 10 | Comments: 1 | Posted by daveytea",
+      "url": "https://twitter.com/daveytea/status/2139314403984244843",
+      "publishedAt": "2027-01-02T10:56:12.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "daveytea",
+      "tags": []
+    },
+    {
+      "id": "j5oeg4",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weightsubf.dev",
+      "description": "Score: 131 | Comments: 40 | Posted by",
+      "url": "https://font.subf.dev/?v=8",
+      "publishedAt": "2027-01-02T09:12:58.976Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "j5oeg4",
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "description": "Score: 132 | Comments: 41 | Posted by gpessia",
+      "url": "https://font.subf.dev/?v=8",
+      "publishedAt": "2027-01-02T08:15:53.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "gpessia",
+      "tags": []
+    },
+    {
+      "id": "8dzy9y",
+      "title": "Blood language: More sweat and tears than proper benchmarkinggist.github.com",
+      "description": "Score: 413 | Comments: 154 | Posted by",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "publishedAt": "2027-01-02T06:12:58.973Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "8dzy9y",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "description": "Score: 415 | Comments: 155 | Posted by ai_critic",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "publishedAt": "2027-01-02T05:49:21.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "ai_critic",
+      "tags": []
+    },
+    {
+      "id": "onlkc2",
+      "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
+      "description": "Score: 55 | Comments: 28 | Posted by Jimmc414",
+      "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+      "publishedAt": "2027-01-02T04:43:15.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Jimmc414",
+      "tags": []
+    },
+    {
+      "id": "qrrf9t",
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "description": "Score: 218 | Comments: 77 | Posted by virgilvox",
+      "url": "https://ghost.hack.build",
+      "publishedAt": "2027-01-02T04:13:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "virgilvox",
+      "tags": []
+    },
+    {
+      "id": "vow9kq",
+      "title": "Stewart Brand has diednytimes.com",
+      "description": "Score: 628 | Comments: 110 | Posted by",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "publishedAt": "2027-01-02T03:12:58.972Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "Anonymous",
+      "tags": []
+    },
+    {
+      "id": "vow9kq",
+      "title": "Stewart Brand has died",
+      "description": "Score: 628 | Comments: 110 | Posted by loganfrederick",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "publishedAt": "2027-01-02T02:42:33.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "loganfrederick",
+      "tags": []
+    },
+    {
+      "id": "jun0n8",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "description": "Score: 358 | Comments: 192 | Posted by p-s-v",
+      "url": "https://www.petervijeh.com/projects/iran-strike",
+      "publishedAt": "2027-01-02T01:59:26.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "p-s-v",
+      "tags": []
+    },
+    {
+      "id": "j61oso",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "description": "Score: 320 | Comments: 161 | Posted by simonw",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "publishedAt": "2027-01-02T01:14:47.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "simonw",
+      "tags": []
+    },
+    {
+      "id": "lnoyb4",
+      "title": "OpenAudible has been discontinued",
+      "description": "Score: 89 | Comments: 42 | Posted by lousando",
+      "url": "https://openaudible.org/",
+      "publishedAt": "2027-01-02T00:52:42.000Z",
+      "source": "hackernews",
+      "sourceName": "Hacker News",
+      "author": "lousando",
+      "tags": []
+    }
+  ]
+}
